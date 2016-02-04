@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<Catalog>
+    <CMoverFlock id="Fly2">
+        <HeightMap value="Air"/>
+        <PathMode value="Flying"/>
+    </CMoverFlock>
+    <CMoverFlock id="FlyLow">
+        <HeightMap value="Glide"/>
+    </CMoverFlock>
+    <CMoverFlock id="FlyLow2">
+        <HeightMap value="Glide"/>
+        <PathMode value="Flying"/>
+    </CMoverFlock>
+    <CMoverAvoid id="Ground2">
+        <PlacementArray index="Prevent">
+            <Bits index="GroundNoSpawn" value="1"/>
+        </PlacementArray>
+    </CMoverAvoid>
+</Catalog>

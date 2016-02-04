@@ -1,0 +1,509 @@
+Abil/Name/ART=ART
+Abil/Name/PowerBoost=Power Boost
+Abil/Name/Propel=Propel
+Abil/Name/SecurityGateDiagonalULBR2=Security Gate Diagonal ULBR 200pc
+Abil/Name/SecurityGateDiagonalULBRLowered2=Security Gate Diagonal ULBR Lowered 200pc
+Abil/Name/SecurityGateStraightHorizontalBF2=Security Gate Straight Horizontal BF 150pc
+Abil/Name/SecurityGateStraightHorizontalBF22=Security Gate Straight Horizontal BF 250pc
+Abil/Name/SecurityGateStraightHorizontalBFLowered2=Security Gate Straight Horizontal BF Lowered 150pc
+Abil/Name/SecurityGateStraightHorizontalBFLowered22=Security Gate Straight Horizontal BF Lowered 250pc
+Abil/Name/SecurityGateStraightVerticalLF2=SecurityGateStraightVerticalLF (Unnamed) 150pc
+Abil/Name/SecurityGateStraightVerticalLFLowered2=SecurityGateStraightVerticalLFLowered (Unnamed) 150pc
+Abil/Name/Switch=Switch
+Abil/Name/ThrowEssence=Throw Essence
+Abil/Name/TimeShift=Time Shift
+Abil/Name/attack=Attack
+Abil/Name/attackGround=attackGround
+Abil/Name/icebanelearn=icebanelearn
+Abil/Name/stop2=Stop Copy
+Abil/TargetMessage/attack2=Select target to attack
+Behavior/Name/BanelingExplode=Explode
+Behavior/Name/IceBaneLeveling=IceBane Leveling
+Behavior/Name/PowerBoostLevel03=Power Boost Level 3
+Behavior/Name/PowerBoostLevel1=Power Boost Level 1
+Behavior/Name/PowerBoostLevel2=Power Boost Level 2
+Behavior/Name/playerNotCollidewithUnits=playerNotCollidewithUnits
+Behavior/Name/switchSlabPutUpInit=switchSlabPutUpInit
+Behavior/Tooltip/PowerBoostLevel03=This unit moves 80% more quickly on land while under the effects of power boost.
+Behavior/Tooltip/PowerBoostLevel1=This unit moves 20% more quickly on land while under the effects of power boost.
+Behavior/Tooltip/PowerBoostLevel2=This unit moves 40% more quickly on land while under the effects of power boost.
+Button/Name/ART=ART
+Button/Name/ARTswitch=Switch
+Button/Name/Heal=Level Up
+Button/Name/PowerBoost=Power Boost
+Button/Name/Propel=Propel
+Button/Name/ThrowEssence=Throw Essence
+Button/Name/TimeShift=Time Shift
+Button/Tooltip/ART=Advanced Reviving Technique.<n/>With this soul magnet technique you can revive a baneling at your current position.<n/><c val="33CBE6">Level 1:</c> 12s cooldown, 20 energy. <n/><c val="33CBE6">Level 2:</c> 6.5s cooldown, 10 energy.<n/>
+Button/Tooltip/ARTswitch=The ice baneling twists its soul magnetic energy in order to switch the direction the saved baneling is revived at.
+Button/Tooltip/Attack2=Orders selected units to move to the target point, fighting nearby enemies along the way. Targeting a unit with the Attack command orders that it be attacked until it is destroyed.
+Button/Tooltip/CritterFemaleUrsadakLarge=Females of this species differ markedly from the more aggressive males.
+Button/Tooltip/CritterKarakFemale2=Females of this species are far less impressive than the males that compete for their attention.
+Button/Tooltip/CritterPillarHostile=Sheep
+Button/Tooltip/CritterUrsadakCalfSmall=Benign creature that sautees well with butter.
+Button/Tooltip/CritterUrsadakCalfSmallMinimapVis=Benign creature that sautees well with butter.
+Button/Tooltip/CrittersmallMotherShip=Benign creature that sautees well with butter.
+Button/Tooltip/DarkTemplarNoAttack=Deadly warrior-assassin. Cloak renders the unit invisible to enemies without detection. Can transform into an Archon.<n/><n/><c val="ffff8a">Can attack ground units.</c>
+Button/Tooltip/Heal=Levels up your character.
+Button/Tooltip/IceBaneling=Loves sliding around on ice.
+Button/Tooltip/IceBanelingTimeShadow=Loves sliding around on ice.
+Button/Tooltip/InvisibleIceMover=General-purpose infantry.<n/><n/><c val="#ColorAttackInfo">Can attack ground and air units.</c>
+Button/Tooltip/LavaPlatform=General-purpose infantry.<n/><n/><c val="#ColorAttackInfo">Can attack ground and air units.</c>
+Button/Tooltip/Marine2=General-purpose infantry.<n/><n/><c val="#ColorAttackInfo">Can attack ground and air units.</c>
+Button/Tooltip/Move2=Orders selected units to move to the target area or follow the target unit. Moving units will not engage enemies.
+Button/Tooltip/MoveHoldPosition2=Orders selected units to stay where they are and attack enemies that are within range. Units will neither chase down enemies nor move to engage.
+Button/Tooltip/MovePatrol2=Orders selected units to patrol between their current position and the target area. Units will attack enemies and move to engage nearby enemies.
+Button/Tooltip/PhoenixLow=Air-superiority fighter.<n/><n/><c val="ffff8a">Can attack air units.</c>
+Button/Tooltip/PowerBoost=The baneling modifies its inner chemicals to give a temporary land speed boost at the cost of its health.<n/><c val="33CBE6">Level 1:</c> 20% boost, 50 health lost<n/><c val="33CBE6">Level 2:</c> 40% boost, 40 health lost<n/><c val="33CBE6">Level 3:</c> 80% boost, 30 health lost
+Button/Tooltip/Propel=The baneling generates creep below its feet to allow a faster movement speed on ice.<n/>
+Button/Tooltip/Stop2=Orders selected units to cancel all orders and stop moving.
+Button/Tooltip/ThrowEssence=The baneling embeds a small portion of its essence in a multi-dimensional ring which can be used to save dead banelings. The essence can only be thrown while sliding. <n/><c val="33CBE6">Level 1:</c> 30s cooldown, 5 range. <n/><c val="33CBE6">Level 2:</c> 20s cooldown, 8 range.<n/><c val="33CBE6">Level 3:</c> 10s cooldown, 12 range.<n/><c val="33CBE6">Level 4:</c> 1s cooldown, 14 range.<n/><n/>
+Button/Tooltip/TimeShift=The Ice Baneling is able to move into its past while remaining in the present. <n/><c val="33CBE6">Level 1:</c> 30s cooldown, 40 energy. <n/><c val="33CBE6">Level 2:</c> 10s cooldown, 10 energy.
+Button/Tooltip/Ufo=Ultimate Protoss vessel. Can use Vortex and Mass Recall. Cloaks nearby units and structures.  <n/><n/><c val="ffff8a">Can attack ground and air units.</c>
+Button/Tooltip/jumper=This is the Xel'Naga Artifact that you've been asked to retrieve.
+Button/Tooltip/jumper2=This is the Xel'Naga Artifact that you've been asked to retrieve.
+Button/Tooltip/largerpredator=Anti-infantry specialist that deals area damage with each attack.<n/><n/><c val="#ColorAttackInfo">Can attack ground units.</c>
+DocInfo/Author=DeltaV
+DocInfo/DescLong=You are an ice baneling, and once again, you and your friends find yourselves stuck in a mysterious land of snow and ice. Try to escape!<n/><n/>Co-op ice escape. 5 or more players recommended.<n/><n/>Warning: Some challenges may be intensely difficult.<n/><n/>Join the SC2 group "Ice Baneling Escape"!
+DocInfo/DescShort=5-10
+DocInfo/HowToPlayAdvanced00=Learn to identify the different types of ice. There is normal ice, no-turn ice, reverse ice, and super ice.
+DocInfo/HowToPlayAdvanced01=You can constantly right click on the same position of ice to slide in a circle.
+DocInfo/HowToPlayAdvanced02=Studying a pattern BEFORE you charge in will often save your life.
+DocInfo/HowToPlayAdvanced03=Help your team and communicate. Some challenges require precise team co-ordination.
+DocInfo/HowToPlayAdvanced04=To escape, complete the final challenge. The final challenge only shows up at the end.
+DocInfo/HowToPlayBasic00=On most levels only one member of your team needs to reach the finish to complete a challenge.
+DocInfo/HowToPlayBasic01=Teamwork is essential. You can rescue your teammates by touching their revive circle.
+DocInfo/HowToPlayBasic02=To escape you must complete all the challenges in a random order while always keeping one member of your team alive.
+DocInfo/HowToPlayWinning00=Using skill and teamwork, the team of ice banelings must complete all the challenges in a random order.
+DocInfo/Name=Ice Baneling Escape 2
+DocInfo/PatchNote001=v1.0. Have fun!
+DocInfo/PatchNote002=Extreme Difficulty button not working hotfix.
+DocInfo/PatchNote003=Several bugs fixed, including:
+DocInfo/PatchNote004=
+DocInfo/PatchNote005=- Finish beacons flying in the air on some levels.
+DocInfo/PatchNote006=- 'Neutral Unit' showing in minimal ui mode when selecting another baneling.
+DocInfo/PatchNote007=- Grass on super ice lvl14 broken.
+DocInfo/PatchNote008=- Lava platform not coming back when everyone on the far side is dead.
+DocInfo/PatchNote009=- Going back in time from super ice to non-super makes the baneling skid when it shouldn't.
+DocInfo/PatchNote010=- The zealot on the caterpillar level is back from holiday.
+DocInfo/PatchNote011=- Minor level adjustments.
+DocInfo/PatchNote012=- Fixed some bugs with time shift.
+DocInfo/PatchNote013=- Level order change on Extreme difficulty.
+DocInfo/PatchNote014=- Korean translation by soulgaint and 비사량.
+DocInfo/PatchNote015=- Ice Banelings now recieve a 5% creep speed bonus on land. (Does not affect the 50% bonus speed on ice)
+DocInfo/PatchNote016=
+DocInfo/PatchNote017=- Fixed the death/revive bug which was introduced with an SC2 patch.
+DocInfo/PatchNote018=Rock the Cabinet contest this weekend! If you enjoy Ice Baneling Escape 2 please vote for it!
+DocInfo/PatchNote019=- Additional level on the ART ability.
+DocInfo/PatchNote020=- Secret
+DocInfo/Website=http://icebanelingescape.com
+LoadingScreen/Help0001=Hint: You can use Ctrl+Shift+F to follow your baneling if you prefer not to have to move your camera. This is especially useful on reverse ice.
+LoadingScreen/Help01=You can use Ctrl+Shift+F to follow your baneling if you prefer not to have to move your camera. This can be especially useful on reverse ice.
+LoadingScreen/Help02=When thrown from ice, the Throw Essence ability can be used to save dead banelings from a distance. It can also be used to save yourself.
+LoadingScreen/Help03=The ART, Advanced Reviving Technique, can be used to revive a dead baneling at  your current position.
+LoadingScreen/Help04=While ART is active, you can use the Switch ability to push revived banelings in the opposite direction from you.
+LoadingScreen/Help05=If you prefer a higher viewing angle you can use the -camera command to allow one.
+LoadingScreen/Subtitle= 
+LoadingScreen/TextBody=Join the SC2 group "Ice Baneling Escape"!<n/><c val="64F9F9">www.IceBanelingEscape.com</c><n/><n/><n/><c val="00FF00">Instructions:</c></c><n/>Stay off the snow!<n/>Dodge deadly looking objects.<n/>When on ice, click somewhere to turn in that direction.<n/>To revive a friendly baneling, touch their revive circle.<n/>Remember to level up your baneling! Each ability is very useful.<n/><n/><n/><c val="00FF00">Teamwork:</c><n/>The better your teamwork is, the better chance you have of surviving.<n/><n/><n/><c val="00FF00">To Escape:</c><n/>Complete every challenge, whilst always keeping at least one member of your team alive.<n/><n/>GL, HF!
+LoadingScreen/Title= 
+MapInfo/Player00/Name=Neutral
+MapInfo/Player01/Name=Player 1
+MapInfo/Player02/Name=Player 2
+MapInfo/Player03/Name=Player 3
+MapInfo/Player04/Name=Player 4
+MapInfo/Player05/Name=Player 5
+MapInfo/Player06/Name=Player 6
+MapInfo/Player07/Name=Player 7
+MapInfo/Player08/Name=Player 8
+MapInfo/Player09/Name=Player 9
+MapInfo/Player10/Name=Player 10
+MapInfo/Player11/Name=Hostile
+MapInfo/Player12/Name=Hostile
+MapInfo/Player13/Name=Player 13
+MapInfo/Player14/Name=Player 14
+MapInfo/Player15/Name=Hostile
+Param/Expression/36726967=~A~
+Param/Expression/8361D293=~A~
+Param/Expression/8679371E=~A~
+Param/Expression/8E7E90BE=~A~
+Param/Expression/D0F58743=~A~
+Param/Expression/D810B21C=~A~
+Param/Value/01A7CE57=
+Param/Value/0310A6E7=
+Param/Value/03DCC77D= slipped into a problem.
+Param/Value/0481458A=<n/>Deaths: 
+Param/Value/04E1A951=Type -commands for a list of commands.
+Param/Value/050E42EC=<s val="MercenaryPanelHireButton"><c val="00FF00">You were revived by 
+Param/Value/0510C48B=<s val="ModLeftSize
+Param/Value/0525B034=It was an ice way to die 
+Param/Value/052B8C13= 
+Param/Value/071E5F15=Bonuses
+Param/Value/09894845=.
+Param/Value/09F723C0=
+Param/Value/0B200BE4= exploded.
+Param/Value/0B5DD8B1=<c val="00FF00">Normal Speed</c>
+Param/Value/0E0253B4=Kicking of 
+Param/Value/0E56DE35= votes to kick 
+Param/Value/0E5726D1=lightswitch index exceeds MAX_LIGHT_SWITCH_INDEX
+Param/Value/0E88DC8D=CatapultIceBaneling: Setting height:
+Param/Value/0F7C9A10=
+Param/Value/109C625A=.
+Param/Value/11ABD779=MAX_LAVA_PLATFORM_INDEX exceeded.
+Param/Value/11B11E74=<s val="ModLeftSize
+Param/Value/11DBCB08=Retire.
+Param/Value/12E0127D=Close
+Param/Value/13E38F3D=<n/><c val="00FF00">Normal </c><c val="00FF00">Normal</c>: 
+Param/Value/13E9F9B8=None
+Param/Value/1457BC77=<c val="C30100">Speedy!</c>
+Param/Value/14C4847E=Bold">Player</s>
+Param/Value/1747C2AC=
+Param/Value/1769576C= votes to kick 
+Param/Value/17C0385B=<n/><n/>
+Param/Value/17E01443=0:00:00
+Param/Value/18E503A6=
+Param/Value/194D9F2B=
+Param/Value/1BCA3DA6=Individual Stats
+Param/Value/1BFA3025=
+Param/Value/1C2A9EB0=Bold">Revives</s>
+Param/Value/1CABFAA9=pLAYER 2 more revives
+Param/Value/1D66617C=!gniog erew yeht erehw kool t'ndid 
+Param/Value/1E7CDFC1=Both
+Param/Value/1FD133FF=Minimap commands enabled.
+Param/Value/20556F8B=
+Param/Value/20C62403= was sizzled!
+Param/Value/20E111FA=Meeheehee!
+Param/Value/216C19C9=!sizzled was
+Param/Value/2181D320=<s val="ModCenterSize24Bold">Commands</s><n/><n/>-commands             >> Displays this list of commands.<n/><n/>-follow, -f                     >> Turns auto-follow on/off (Hotkey: SPACE)<n/><n/>-ui                                   >> Switches between normal UI mode and minimal UI mode.<n/><n/>-select                       >> Turns auto selection of your baneling upon revival.<n/><n/>-d                                    >> Deselects all currently selected units.<n/><n/>-kick                             >> Votes to kick the selected player.<n/><n/>-cancel                      >> Cancels all your previous kick votes.<n/><n/>-switch                     >> Enables/Disables automatic Switch (reverse saving)<n/>                                              when using the ART ability.<n/><n/>-timer, -t                  >> Shows/hides the current game's timer.<n/><n/>-sb                                >> Shows/hides the scoreboard.<n/><n/>-minimap, -m        >> Shows/hides the minimap.<n/><n/>-mmc                         >> Disables/Enables issuing commands via the minimap.<n/><n/>-cc                                >> Shows/hides the command card.<n/><n/>-stats                         >> Shows/hides the stats window.<n/><n/>-altHotkeys           >> Changes the hotkey for ART Switch to X so that you can set <n/>                                           WASD to your camera scrolling in your hotkey profile.<n/><n/>-camera                  >> Enables/disables a higher viewing angle for the camera.
+Param/Value/21FB8850= got stepped on.
+Param/Value/220C8D87=A Lyote owned 
+Param/Value/23B82DB1=<s val="ModLeftSize
+Param/Value/24795442=
+Param/Value/26AB12D2=Credits
+Param/Value/26B736E3=th challenge!</c></s>
+Param/Value/26D58297=www.IceBanelingEscape.com
+Param/Value/28C4A195= die to way ice an was It
+Param/Value/29AE7DDD=15
+Param/Value/2A8D78AF=
+Param/Value/2AC83B56=
+Param/Value/2AEAA4AE=CatapultIceBaneling: Setting height to groundheight: 
+Param/Value/2AF7B4BE=Poor 
+Param/Value/2C49EB7B=
+Param/Value/2F93859B=Close
+Param/Value/311DF894=<c val="7ADEEF">GG. Game over!</c>
+Param/Value/3236966B=Bold">Deaths</s>
+Param/Value/34053B13=.</c></s>
+Param/Value/356B1398=Timer
+Param/Value/35A0CFD4=Normal
+Param/Value/35C90DD4=Normal
+Param/Value/35CAF209=Bold">Level</s>
+Param/Value/36A31713=pLAYER 2
+Param/Value/36A3E0D4=<n/>Speed: 
+Param/Value/386AB94D=
+Param/Value/387AE96F=Players in Team
+Param/Value/3887223E=Select Difficulty
+Param/Value/3A34BCA6=
+Param/Value/3A71CC69=<n/><c val="00FF00">Normal </c><c val="FF0000">Speedy</c>: 
+Param/Value/3A86783B=
+Param/Value/3BEC0BCB= is no more.
+Param/Value/3C7E903E=Revives
+Param/Value/3CBEFA66= 
+Param/Value/3D4BCDB1=.on stepped got 
+Param/Value/3E06718A=slabSwitch index exceeds MAX_SLAB_SWITCH_INDEX
+Param/Value/3E718BBA=Kicking 
+Param/Value/3F1BD765=There are now 
+Param/Value/413E46F3=Var set to 
+Param/Value/41E9282A=
+Param/Value/42D6D94B=Unknown
+Param/Value/4375AA3C=Swing start point cannot be in same position as swing end point.
+Param/Value/43FF8180=
+Param/Value/449D19C8=
+Param/Value/45A51760=
+Param/Value/4613D1CB=Var set to 
+Param/Value/468EB92F=pLAYER 2 slow
+Param/Value/480EABC6=Unknown
+Param/Value/4A832B89=Challenge: 
+Param/Value/4C70B492=
+Param/Value/4D1B15E2=<s val="ModLeftSize16Bold">Fastest Escapes by Difficulty:</s><n/><n/><c val="00FF00">Normal </c><c val="00FF00">Normal</c>: <n/><c val="00FF00">Normal </c><c val="FF0000">Speedy</c>: <n/><c val="FF0000">Extreme</c> <c val="00FF00">Normal</c>: <n/><c val="FF0000">Extreme Speedy</c>: 
+Param/Value/50F0F519=!</c></s>
+Param/Value/5148C1CB=
+Param/Value/51F929BC=Top Teams of:
+Param/Value/53343165=</n>
+Param/Value/534EF443= 
+Param/Value/5381263A=Website
+Param/Value/53E31564=Team Stats
+Param/Value/543CEA59=<c val="00FF00">Normal</c>
+Param/Value/54616472=
+Param/Value/54AF11DE=was canceled.
+Param/Value/55B3772E=Var set to 
+Param/Value/55B74ECF=<n/><n/>
+Param/Value/573B8A88=
+Param/Value/57E670D9=<c val="FF0000">Speedy</c>
+Param/Value/580AF4CD=
+Param/Value/58AD27F8=Speedy
+Param/Value/59970CA9=
+Param/Value/59D6BF6D=Challenges Completed
+Param/Value/5A5C38E4=0
+Param/Value/5B530019=<c val="7ADEEF">Victory in 
+Param/Value/5EFB1BE8=
+Param/Value/61BE71DC=Challenge: 1/28
+Param/Value/61F1D2DC=Normal
+Param/Value/6348354E=<s val="ModLeftSize
+Param/Value/64A373D4=Var set to 
+Param/Value/66A85A45=
+Param/Value/66B76C94=<s val="MercenaryPanelHireButton"><c val="00FF00">You revived yourself!</c></s>
+Param/Value/67E3CB2D= slipped into a problem.
+Param/Value/686AAC7B=Top 10 Teams of 
+Param/Value/6AA8F555=
+Param/Value/6E2BA09F=
+Param/Value/6EFFBBE9=Turns camera auto-follow on/off.<n/>[<c val="FFFFFF">SPACE</c>]
+Param/Value/6F0644E0=Rev2
+Param/Value/6F54935C=<n/><n/>
+Param/Value/70A427AD=.arachnid an by bumped got 
+Param/Value/70D56916=
+Param/Value/70E7ECCE=Top 10 Teams of 
+Param/Value/736AB7CC=<c val="C30100">Speedy</c>
+Param/Value/737FE109= is no more.
+Param/Value/74DB2A04=<c val="FFff00">Instructions:</c><n/>Stay off the cold snow — it kills you.<n/>Dodge deadly looking objects and creatures.<n/>To revive a friendly baneling, touch their revive circle.<n/>Remember to level up your baneling. Each ability you learn can be very useful.<n/>To gain levels for more abilities, pick up a chrono (the green rectangular objects), or complete a challenge.<n/><n/><n/><c val="FFff00">Teamwork:</c><n/>The better your teamwork is, the better chance you have of surviving.<n/>In unity there is strength!<n/>If you're an experienced player, please be nice to newbs and help them out :)<n/><n/><n/><c val="FFFF00">Types of Ice:</c><n/><c val="00FFFF">Normal Ice: </c>You can turn on this ice. Click in the same spot to do a circle.<n/><c val="00FFFF">No-turn Ice:</c> You can't turn on this ice. Once you enter it you will travel in a straight line until leaving it.<n/><c val="00FFFF">Reverse Ice: </c>You can turn on this ice but will turn the opposite direction to where you click. (Your baneling will  turn AWAY from wherever you click)<n/><n/><n/><c val="FFFF00">Your objective:</c> <n/>Escape! To escape you must complete all the challenges in a (semi) random order, whilst always keeping at least one member of your team alive. The final challenge  occurs after all the other challenges.<n/><n/><n/>
+Param/Value/76767CF2=<c val="00FF00"> Normal</c>
+Param/Value/768AB0C6=
+Param/Value/76CE05CD=.lizard peaceful a by stomped got 
+Param/Value/76F41F65=
+Param/Value/7770266B=
+Param/Value/7854873B=<c val="00FF00">Normal Difficulty</c>
+Param/Value/78DBE087=New personal best escape: 
+Param/Value/799F54CB=CatapultIceBaneling1: Setting height:
+Param/Value/7BB2AE5E=YOU ESCAPED!
+Param/Value/7BEBAD82=<s val="MercenaryPanelHireButton"> revived you!</s>
+Param/Value/7D3A7BE0=Select Speed
+Param/Value/7FD1D59D=<n/><n/>
+Param/Value/808DB048=
+Param/Value/810EADB2=
+Param/Value/81855893=Normal
+Param/Value/82A94C5F= exploded.
+Param/Value/83BA6B57=<n/>Bonus Level-Ups: 
+Param/Value/84E1AA90= 
+Param/Value/869F438B=
+Param/Value/872ED5A8=.over-walked got 
+Param/Value/88909734=
+Param/Value/89697F53=Reverse saving is now switched on.
+Param/Value/898D94C7=
+Param/Value/89DBDA8F= got squashed by something large.
+Param/Value/8A59BE83=.
+Param/Value/8C4A96EA=<s val="ModCenterSize40Bold">What will you do?</s>
+Param/Value/8F1231F0=Difficulty: 
+Param/Value/8F6F64F2=
+Param/Value/911652BB=.
+Param/Value/9238BCB8=
+Param/Value/93346967=
+Param/Value/939270FD=
+Param/Value/93EB7AFF=
+Param/Value/943AEBEB=
+Param/Value/946D7595=
+Param/Value/9479F2F1=<c val="7ADEEF">You've escaped!</c>
+Param/Value/9589FE91=
+Param/Value/95AB8B66= got slashed.
+Param/Value/960151C1=Escape Time
+Param/Value/962CA70D=<c val="35F63A">Normal</c>
+Param/Value/97016CAA= couldn't handle the cold.
+Param/Value/98BB8EA5=
+Param/Value/9A5C9E84=
+Param/Value/9AD056FA=Fastest Escape Time
+Param/Value/9C236A34=<n/><c val="FF0000">Extreme Speedy</c>: 
+Param/Value/9C557762=No point named: 
+Param/Value/9CCFF71C=Difficulty: 
+Param/Value/9D9BD74B=Extreme
+Param/Value/9DAFE1B5=.slashed got 
+Param/Value/9F3487C9=Created by <c val="00FFFF">DeltaVelocity</c>.<n/><n/>Weather by <c val="00FFFF">DarlD</c>.<n/><n/><c val="FFFF00">Music:</c><n/><c val="00FFFF">m4rt3z</c> - Tribal Fusion <n/><c val="00FFFF">Blizzard</c> - Lost Viking (SC2 music)<n/><c val="00FFFF">Kvaleoun</c> - Life is Strike<n/><c val="00FFFF">DJ Epsilon</c> - Raving Melodies<n/><c val="00FFFF">DST</c> - DatBeat<n/><c val="00FFFF">DST</c> - GreenSky<n/><n/><n/><c val="FFFF00">Thanks to:</c><n/><c val="00FFFF">SC2Mapster</c> community.<n/><c val="00FFFF">Everyone</c> who helps with testing!
+Param/Value/9F8835DA=<n/><n/>
+Param/Value/A05282E2=stoneInlaySwitch index exceeds MAX_STONE_INLAY_SWITCH_INDEX
+Param/Value/A05D6A5F=
+Param/Value/A1980BAC=<c val="FF0000">Extreme</c>
+Param/Value/A1D430F3=<n/>Speed: 
+Param/Value/A2D5E2AF=<s val="ModCenterSize16">Commands</s>
+Param/Value/A33A1B6B=.large something by squashed got 
+Param/Value/A3DFA45E=
+Param/Value/A4FC5B1A=
+Param/Value/A51D2D83=Rev
+Param/Value/A60C9254=Debug option set to 
+Param/Value/A6825BB7=
+Param/Value/A692CBF6=Commands
+Param/Value/A8231AA8=
+Param/Value/A8239B6A=Game time too long.
+Param/Value/A83C919D= got stomped by a peaceful lizard.
+Param/Value/AB01835A=
+Param/Value/ABA81C86=Normal
+Param/Value/AC0137E3=<s val="MercenaryPanelHireButton">
+Param/Value/AC06DB11=
+Param/Value/AD139DE6=Deaths
+Param/Value/AF43500B=
+Param/Value/AF88D1AA=Normal
+Param/Value/B07A6AAA=, 
+Param/Value/B1AFEE24=pLAYER 2
+Param/Value/B21C6842=Help
+Param/Value/B2D84CA2=Both
+Param/Value/B360CAAE=There are now 
+Param/Value/B3876D61=Cannot fall to a height higher than current unit height.
+Param/Value/B3A5F372=<c val="00FF00">Normal Speed</c>
+Param/Value/B7845704=FINAL CHALLENGE!
+Param/Value/B842F596=
+Param/Value/B8572CC3=<n/>Revives: 
+Param/Value/B85CA7A9=<c val="7ADEEF">Victory in 
+Param/Value/B918EBAF=It was an ice way to die 
+Param/Value/B966615F=
+Param/Value/B9CE4AE3=<n/>Revives: 
+Param/Value/BA78F7A1=</c>
+Param/Value/BAA050ED=<s val="ModCenterSize28">Try Again!</s>
+Param/Value/BAF1E26A=
+Param/Value/BBE7F66A=<n/><n/>
+Param/Value/BDF4CD56= got bumped by an arachnid.
+Param/Value/BE6CD7F8=</c>
+Param/Value/BEF3412D=
+Param/Value/BF54811B=Speed: 
+Param/Value/BF589D7E=
+Param/Value/C27EB284=Var set to 
+Param/Value/C463A600=Auto select enabled.
+Param/Value/C49907AD= (Left)
+Param/Value/C5405F29=
+Param/Value/C54B00A6=...
+Param/Value/C7551D2B=
+Param/Value/C8AADFD9=
+Param/Value/C99A823B=
+Param/Value/C9D72426=
+Param/Value/C9FAE2C8=
+Param/Value/CBA66AF9=
+Param/Value/CBFA1C59=</s>
+Param/Value/CC4CC826=<n/><n/>
+Param/Value/CDC92919=<n/>Deaths: 
+Param/Value/CE008656=
+Param/Value/CE505F51=
+Param/Value/CE76C7F1=Extreme
+Param/Value/CEC5732E=Debug real set to 
+Param/Value/CF54106A=
+Param/Value/CFC06738=
+Param/Value/D02E0CB3=
+Param/Value/D09137C7= / 
+Param/Value/D17670AF= got run-over.
+Param/Value/D47DB668=.over-run got 
+Param/Value/D529CAA4= COMPLETE!</c>
+Param/Value/D530AE8A=Everyone Here
+Param/Value/D6207CF1=<n/>Level-Ups: 
+Param/Value/D67EBB88=
+Param/Value/D70FFF6E=
+Param/Value/D84C73FF=All-time Stats
+Param/Value/D973A911=<n/><n/>
+Param/Value/DA8C5B44=All-time Stats
+Param/Value/DAA06C67=Auto select disabled.
+Param/Value/DB930122=Units on map: 
+Param/Value/DB9BD399=<n/><n/>
+Param/Value/DBBA0688=Rev3
+Param/Value/DEC7509B=
+Param/Value/DF13D64F=None
+Param/Value/DF144EAA=Challenges Completed (Team)
+Param/Value/DFEB5C13=
+Param/Value/E024DD3B=Normal
+Param/Value/E1593347=No point named: 
+Param/Value/E47FFDE0=
+Param/Value/E56D54FB=Times <n/>Escaped
+Param/Value/E5BF37AD=Basics
+Param/Value/E5E1FF13=
+Param/Value/E9215E52=Cannot turn on that ice.
+Param/Value/EA943505=Speedy
+Param/Value/EAE696A3=Var set to 
+Param/Value/EB9F4C68=
+Param/Value/EBC9F402=
+Param/Value/ECD2C325=Difficulty: 
+Param/Value/ED6572D0=Minimap commands disabled.
+Param/Value/ED821BFB=Challenges Completed (Self)
+Param/Value/EDD99BE8=which. way's what know didn't 
+Param/Value/EDE62237=in 10 seconds... type -cancel to cancel your vote.
+Param/Value/EE73F23A=Speedy
+Param/Value/EED098B5= got walked-over.
+Param/Value/EF1F3227= owned Lyote A
+Param/Value/F0A99C2A=
+Param/Value/F0F92255=<c val="35F63A">Normal</c>
+Param/Value/F1B4327F=No point named: 
+Param/Value/F372CE62=Extreme
+Param/Value/F4B67017=<c val="7ADEEF">CHALLENGE 
+Param/Value/F73E32E4=<s val="ModLeftSize16Bold">Fastest Escapes by Difficulty</s><n/><n/>
+Param/Value/F74C5C7C=
+Param/Value/F76646F8=
+Param/Value/F818F1C0= exploded.
+Param/Value/F8A2ABAB=Reverse saving is now switched off.
+Param/Value/F90A2DA3=<n/><c val="FF0000">Extreme</c> <c val="00FF00">Normal</c>: 
+Param/Value/FA7838A9=<c val="35F63A">Normal!</c>
+Param/Value/FAA5D20F=<s val="MercenaryPanelHireButton"><c val="00FF00">You have been revived by 
+Param/Value/FB4CCE21=.
+Param/Value/FE28C863=Level: 
+Param/Value/FE6902A3=<c val="C30100">Extreme</c>
+Param/Value/FF10B7C4=<s val="MercenaryPanelHireButton"><c val="ffFF00">Received an extra level-up for finishing the 
+Param/Value/FF4D254F=
+Param/Value/FFA425B1=Stats
+Param/Value/FFFE9BE6=.exploded 
+RequirementNode/Tooltip/GTE3215068160CountBehaviorIceBaneLevelingCompleteOnlyAtUnit2=Required level: 2
+Unit/IceBane/Info=check
+Unit/Name/Baneling2=Baneling
+Unit/Name/Beacon_ZergSmall2=Revive Circle
+Unit/Name/DarkTemplarNoAttack=Dark Templar NoAttack
+Unit/Name/ForceFieldWall=ForceFieldWallHorizontal
+Unit/Name/ForceFieldWallHorizLONG=ForceFieldWallHorizLONG
+Unit/Name/IceBaneling=Ice Baneling
+Unit/Name/IceBaneling2=Ice Baneling Facing
+Unit/Name/IceBanelingTimeShadow=Ice Baneling Time Shadow
+Unit/Name/IceTerrainFlatMoving=Ice Terrain Flat Moving
+Unit/Name/InvisibleIceMover=Invisible Ice Mover
+Unit/Name/KarakFemale2=Female Karak Small
+Unit/Name/LavaPlatform=LavaPlatform
+Unit/Name/Marine2=Force Turn Arrow
+Unit/Name/MonlythForceFieldStatue2=Monlyth Statue NOFOOTPRINT
+Unit/Name/PhoenixLow=PhoenixLow
+Unit/Name/PillarHostile=PillarHostile
+Unit/Name/PortalDestination=Portal Destination
+Unit/Name/SecurityGateDiagonalULBR2=Security Gate 200pc
+Unit/Name/SecurityGateDiagonalULBR2Lowered=Security Gate 200pc
+Unit/Name/SecurityGateStraightHorizontalBF2=Security Gate 150pc
+Unit/Name/SecurityGateStraightHorizontalBF22=Security Gate 250pc
+Unit/Name/SecurityGateStraightHorizontalBF22Lowered=Security Gate 250pc
+Unit/Name/SecurityGateStraightHorizontalBF2Lowered=Security Gate 150pc
+Unit/Name/SecurityGateStraightVerticalLF2=Security Gate Vertical 150pc
+Unit/Name/SecurityGateStraightVerticalLFLowered2=Security Gate Vertical 150pc lowered
+Unit/Name/ShapeTorus2=Torus2
+Unit/Name/ShapeTorus22=Torus22
+Unit/Name/ShapeTorus222=Torus222
+Unit/Name/ShapeTorus23=Torus
+Unit/Name/ShapeTorus232=Torus
+Unit/Name/ShapeTorus24=Torus
+Unit/Name/ShapeTorus3=Torus3
+Unit/Name/ShapeTorus4=Torus4
+Unit/Name/Ufo=Ufo
+Unit/Name/UrsadakCalfSmall=Ursadak Calf Small
+Unit/Name/UrsadakCalfSmallMinimapVis=Ursadak Calf Small MinimapVis
+Unit/Name/UrsadakFemale=Female Ursadak
+Unit/Name/UrsadakFemaleLarge=Female Ursadak Large
+Unit/Name/UrsadakFemaleSmall=Female Ursadak Small
+Unit/Name/WarpGate=portalWarp
+Unit/Name/XelNagaTowerHighlightTooltip=
+Unit/Name/Zealot=ZealotN
+Unit/Name/catapult1=catapult1
+Unit/Name/catapult12=catapult2
+Unit/Name/catapult122=catapult3
+Unit/Name/catapult1222=catapult4
+Unit/Name/catapult12222=catapult5
+Unit/Name/catapult122222=catapult6
+Unit/Name/catapult1222222=catapult7
+Unit/Name/catapult12222222=catapult7_1
+Unit/Name/catapult122223=catapult5_1
+Unit/Name/catapult13=catapult8
+Unit/Name/iceRingComponent=iceRingComponent
+Unit/Name/jumper=jumper
+Unit/Name/largerpredator=larger predator
+Unit/Name/slabSwitch=slabSwitch
+Unit/Name/smallMotherShip=smallMotherShip
+Unit/Name/spikes=spikes
+Unit/Name/vortexART=vortexART
+Unit/Name/vortexSmallART=Torus Copy
+Variant001/ModeDesc=Co-operative Ice Escape. Complete all challenges to escape.
+Variant001/ModeName=Ice Escape (Co-op)
+Weapon/Name/VolatileBurst2=Volatile Burst Copy
+e_cmdNotSupportedPlaceholder=Cannot turn on that ice.
+e_cmdYouCantIssueCommandsToThatUnit=Can't do that right now.
+map_by_DeltaVelocity_AKA_DeltaV_d3ltav3locity@gmail.com=

@@ -1,0 +1,490 @@
+Abil/Name/ART=견인=견인
+Abil/Name/PowerBoost=Power Boost=촉진
+Abil/Name/Propel=Propel=급가속
+Abil/Name/SecurityGateDiagonalULBR2=Security Gate Diagonal ULBR 200pc
+Abil/Name/SecurityGateDiagonalULBRLowered2=Security Gate Diagonal ULBR Lowered 200pc
+Abil/Name/SecurityGateStraightHorizontalBF2=Security Gate Straight Horizontal BF 150pc
+Abil/Name/SecurityGateStraightHorizontalBF22=Security Gate Straight Horizontal BF 250pc
+Abil/Name/SecurityGateStraightHorizontalBFLowered2=Security Gate Straight Horizontal BF Lowered 150pc
+Abil/Name/SecurityGateStraightHorizontalBFLowered22=Security Gate Straight Horizontal BF Lowered 250pc
+Abil/Name/SecurityGateStraightVerticalLF2=SecurityGateStraightVerticalLF (Unnamed) 150pc
+Abil/Name/SecurityGateStraightVerticalLFLowered2=SecurityGateStraightVerticalLFLowered (Unnamed) 150pc
+Abil/Name/Switch=Switch=진로교체
+Abil/Name/ThrowEssence=Throw Essence=정수투척
+Abil/Name/TimeShift=되감기
+Abil/Name/attack=Attack=공격
+Abil/Name/attackGround=수색 이동
+Abil/Name/icebanelearn=icebanelearn
+Abil/Name/stop2=Stop Copy
+Abil/TargetMessage/attack2=Select target to attack
+Behavior/Name/BanelingExplode=Explode
+Behavior/Name/IceBaneLeveling=IceBane Leveling
+Behavior/Name/PowerBoostLevel03=촉진 3레벨
+Behavior/Name/PowerBoostLevel1=촉진 1레벨
+Behavior/Name/PowerBoostLevel2=촉진 2레벨
+Behavior/Name/playerNotCollidewithUnits=playerNotCollidewithUnits
+Behavior/Name/switchSlabPutUpInit=switchSlabPutUpInit
+Behavior/Tooltip/PowerBoostLevel03=촉진의 효과가 지속되는 동안 유닛의 이동 속도가 굳은 땅 위에서 80% 더 빨라집니다.
+Behavior/Tooltip/PowerBoostLevel1=촉진의 효과가 지속되는 동안 유닛의 이동 속도가 굳은 땅 위에서 20% 더 빨라집니다.
+Behavior/Tooltip/PowerBoostLevel2=촉진의 효과가 지속되는 동안 유닛의 이동 속도가 굳은 땅 위에서 40% 더 빨라집니다.
+Button/Name/ART=견인
+Button/Name/ARTswitch=진로교체
+Button/Name/Heal=레벨 업
+Button/Name/PowerBoost=촉진
+Button/Name/Propel=급가속
+Button/Name/ThrowEssence=정수투척
+Button/Name/TimeShift=되감기
+Button/Tooltip/ART=고급 구조 기법<n/>영혼을 끌어당기는 힘으로써 시작지점이 아닌 유닛의 현재 위치에 맹독충을 부활시킵니다.
+Button/Tooltip/ARTswitch=얼음 맹독충이 끌어당김의 에너지를 뒤틀어 부활한 맹독충이 향하는 방향을 반대로 합니다.
+Button/Tooltip/Attack2=Orders selected units to move to the target point, fighting nearby enemies along the way. Targeting a unit with the Attack command orders that it be attacked until it is destroyed.
+Button/Tooltip/CritterFemaleUrsadakLarge=Females of this species differ markedly from the more aggressive males.
+Button/Tooltip/CritterKarakFemale2=Females of this species are far less impressive than the males that compete for their attention.
+Button/Tooltip/CritterPillarHostile=Sheep
+Button/Tooltip/CritterUrsadakCalfSmall=Benign creature that sautees well with butter.
+Button/Tooltip/CritterUrsadakCalfSmallMinimapVis=Benign creature that sautees well with butter.
+Button/Tooltip/CrittersmallMotherShip=Benign creature that sautees well with butter.
+Button/Tooltip/DarkTemplarNoAttack=Deadly warrior-assassin. Cloak renders the unit invisible to enemies without detection. Can transform into an Archon.<n/><n/><c val="ffff8a">Can attack ground units.</c>
+Button/Tooltip/Heal=캐릭터의 스킬 레벨을 높입니다.
+Button/Tooltip/IceBaneling=얼음 위에서 이리저리 미끄러지길 좋아한답니다.
+Button/Tooltip/IceBanelingTimeShadow=얼음 위에서 이리저리 미끄러지길 좋아한답니다.
+Button/Tooltip/IceTerrainFlatMoving=General-purpose infantry.<n/><n/><c val="#ColorAttackInfo">Can attack ground and air units.</c>
+Button/Tooltip/InvisibleIceMover=General-purpose infantry.<n/><n/><c val="#ColorAttackInfo">Can attack ground and air units.</c>
+Button/Tooltip/LavaPlatform=General-purpose infantry.<n/><n/><c val="#ColorAttackInfo">Can attack ground and air units.</c>
+Button/Tooltip/Marine2=General-purpose infantry.<n/><n/><c val="#ColorAttackInfo">Can attack ground and air units.</c>
+Button/Tooltip/Move2=Orders selected units to move to the target area or follow the target unit. Moving units will not engage enemies.
+Button/Tooltip/MoveHoldPosition2=Orders selected units to stay where they are and attack enemies that are within range. Units will neither chase down enemies nor move to engage.
+Button/Tooltip/MovePatrol2=Orders selected units to patrol between their current position and the target area. Units will attack enemies and move to engage nearby enemies.
+Button/Tooltip/PhoenixLow=Air-superiority fighter.<n/><n/><c val="ffff8a">Can attack air units.</c>
+Button/Tooltip/PowerBoost=맹독충이 체력을 댓가로 신진대사 구조를 일시적으로 재구성해 육상에서의 속력을 높입니다.<n/><c val="33CBE6">1레벨:</c> 20% 가속, 체력 50 소모<n/><c val="33CBE6">2레벨:</c> 40% 가속, 체력 40 소모<n/><c val="33CBE6">3레벨:</c> 80% 가속, 체력 30 소모
+Button/Tooltip/Propel=맹독충이 발 아래 점막을 생성하여 빙상에서 더 빠르게 이동할 수 있게 합니다.<n/>
+Button/Tooltip/Stop2=Orders selected units to cancel all orders and stop moving.
+Button/Tooltip/ThrowEssence=맹독충이 자신의 정수를 일부 떼어내어 죽은 맹독충을 부활시킬 다차원 링에 담습니다. 정수는 빙판 위에서만 발사됩니다. <n/><c val="33CBE6">1레벨:</c> 재사용 대기시간 30초, 사거리 5 <n/><c val="33CBE6">2레벨:</c> 재사용 대기시간 20초, 사거리 8<n/><c val="33CBE6">3레벨:</c> 재사용 대기시간 10초, 사거리 12<n/><c val="33CBE6">4레벨:</c> 재사용 대기시간 1초, 사거리 14<n/><n/>
+Button/Tooltip/TimeShift=맹독충이 직전의 자신의 위치로 거슬러 올라갑니다. <n/><c val="33CBE6">1레벨:</c> 재사용 대기시간 30초, 에너지 40 소모. <n/><c val="33CBE6">2레벨:</c> 재사용 대기시간 10초, 에너지 10 소모.
+Button/Tooltip/Ufo=Ultimate Protoss vessel. Can use Vortex and Mass Recall. Cloaks nearby units and structures.  <n/><n/><c val="ffff8a">Can attack ground and air units.</c>
+Button/Tooltip/jumper=This is the Xel'Naga Artifact that you've been asked to retrieve.
+Button/Tooltip/jumper2=This is the Xel'Naga Artifact that you've been asked to retrieve.
+Button/Tooltip/largerpredator=Anti-infantry specialist that deals area damage with each attack.<n/><n/><c val="#ColorAttackInfo">Can attack ground units.</c>
+DocInfo/Author=DeltaV
+DocInfo/DescLong=다시 한 번 신비한 얼음 세계에 불시착한 얼음 맹독충이 되어 동료들과 함께 탈출을 시도합니다.<n/><n/>협동 빙판탈출. 5명 이상 권장.<n/><n/>(경고) 몇몇 스테이지는 굉장히 어려우며 혈압 상승을 유발합니다.<n/><n/>그룹: starcraft://group/3/5478
+DocInfo/DescShort=3-10
+DocInfo/HowToPlayAdvanced00=각각 다른 빙판을 구분해야 합니다. 보통 빙판, 직진 빙판, 거꾸로 빙판, 초고속 빙판이 있습니다.
+DocInfo/HowToPlayAdvanced01=빙판 위에서 같은 지점을 계속 우클릭하면 한 자리에 머물러 맴돌 수 있습니다.
+DocInfo/HowToPlayAdvanced02=우선 뛰어들고 보기보다는 지형과 장애물의 패턴을 이해하고 가는 편이 쉽습니다.
+DocInfo/HowToPlayAdvanced03=팀원을 돕고 의사소통해야 합니다. 몇몇 스테이지는 정확한 협동이 요구됩니다.
+DocInfo/HowToPlayAdvanced04=최종 스테이지를 완료하면 승리합니다. 최종 스테이지는 항상 마지막에만 나옵니다.
+DocInfo/HowToPlayBasic00=일반적으로는 한 스테이지를 깨려면 팀원 중 한 명만 결승점에 도달하면 됩니다.
+DocInfo/HowToPlayBasic01=팀워크가 필수입니다. 부활 표식에 닿으면 팀원을 구할 수 있습니다.
+DocInfo/HowToPlayBasic02=항상 최소 1명은 살아 있어야 하며 탈출까지 무작위로 나오는 모든 스테이지를 깨는 것이 목적입니다.
+DocInfo/HowToPlayWinning00=스킬과 팀워크를 살려 무작위로 나타나는 모든 스테이지를 전부 완료해야 합니다. 결코 쉬운 일이 아닙니다.
+DocInfo/Name=맹독충의 빙판탈출 2
+DocInfo/PatchNote001=v1.0 - Have fun!
+LoadingScreen/Help0001=(힌트) Ctrl+Shift+F를 누르면 화면이 특정 유닛에 고정됩니다. 리버스 빙판에서 특히 유용합니다.
+LoadingScreen/Help01=(힌트) Ctrl+Shift+F를 누르면 화면이 특정 유닛에 고정됩니다. 리버스 빙판에서 특히 유용합니다.
+LoadingScreen/Help02=빙판 위에서 정수투척을 사용하면 정수가 미끄러져 날아가서 멀리 있는 죽은 맹독충을 살릴 수 있습니다. 정수투척으로 자기 자신을 부활시킬 수도 있습니다.
+LoadingScreen/Help03=견인을 쓰면, 살리려는 맹독충을 죽었던 자리에 바로 부활시킬 수 있습니다.
+LoadingScreen/Help04=견인이 활성화된 동안에는 진로교체 능력을 사용해서, 부활한 맹독충이 바라보는 방향이 반대가 되게 할 수 있습니다.
+LoadingScreen/Help05=카메라 각도를 더 많이 높이고 싶으면 -camera를 입력하세요.
+LoadingScreen/Subtitle=<c val="7ADEEF">By DeltaVelocity</c>
+LoadingScreen/TextBody=Join the SC2 group "Ice Baneling Escape"!<n/><c val="64F9F9">www.IceBanelingEscape.com</c><n/><n/>그룹 "빙판탈출"이나 채널로 오셔서 같이 즐기세요.<n/><n/><n/><c val="FFFF00">기본 설명:</c></c><n/>눈밭에 들어가지 말고 생물들과 부딪히지 않게 피하세요.<n/>위험하게 생긴 장애물을 피해 다니세요.<n/>부활 표식에 닿으면 죽은 팀원을 살릴 수 있습니다.<n/>레벨업하는 걸 잊지 마세요. 능력 하나 하나가 굉장히 유용합니다.<n/><n/><n/><c val="FFFF00">팀워크:</c><n/>팀워크가 좋아야 살아남을 확률이 높아집니다.<n/>하나이기에 우리는 강하다!<n/>숙련된 플레이어 분들은 초보 분들을 잘 도와 주세요.<n/><n/><n/><c val="FFFF00">탈출:</c><n/>항상 최소 1명은 살아 있어야 하며 스테이지를 전부 깨면 승리합니다.<n/><n/>GL, HF!
+LoadingScreen/Title=<c val="33CBE6">맹독충의 빙판탈출 2</c>
+MapInfo/Player00/Name=중립
+MapInfo/Player01/Name=플레이어 1
+MapInfo/Player02/Name=플레이어 2
+MapInfo/Player03/Name=플레이어 3
+MapInfo/Player04/Name=플레이어 4
+MapInfo/Player05/Name=플레이어 5
+MapInfo/Player06/Name=플레이어 6
+MapInfo/Player07/Name=플레이어 7
+MapInfo/Player08/Name=플레이어 8
+MapInfo/Player09/Name=플레이어 9
+MapInfo/Player10/Name=플레이어 10
+MapInfo/Player11/Name=적대
+MapInfo/Player12/Name=적대
+MapInfo/Player13/Name=플레이어 13
+MapInfo/Player14/Name=플레이어 14
+MapInfo/Player15/Name=적대
+Param/Expression/36726967=~A~
+Param/Expression/8361D293=~A~
+Param/Expression/8679371E=~A~
+Param/Expression/8E7E90BE=~A~
+Param/Expression/D0F58743=~A~
+Param/Expression/D810B21C=~A~
+Param/Value/01A7CE57=
+Param/Value/0310A6E7=
+Param/Value/03DCC77D=이(가) 위기를 맞이했습니다.
+Param/Value/0481458A=<n/>죽은 횟수: 
+Param/Value/04E1A951=-commands를 입력하면 사용 가능한 명령어를 볼 수 있습니다.
+Param/Value/050E42EC=<s val="MercenaryPanelHireButton"><c val="00FF00">
+Param/Value/0510C48B=<s val="ModLeftSize
+Param/Value/0525B034=빙판길에서 미끄러져 비명횡사하는
+Param/Value/052B8C13= 
+Param/Value/071E5F15=보너스 획득
+Param/Value/09894845=.
+Param/Value/09F723C0=
+Param/Value/0B200BE4=이(가) 터져 버렸습니다.
+Param/Value/0B5DD8B1=<c val="00FF00">보통 속도</c>
+Param/Value/0E0253B4= 
+Param/Value/0E56DE35=표 - 
+Param/Value/0E5726D1=lightswitch index exceeds MAX_LIGHT_SWITCH_INDEX
+Param/Value/0E88DC8D=CatapultIceBaneling: Setting height:
+Param/Value/0F7C9A10=
+Param/Value/109C625A=.
+Param/Value/11ABD779=MAX_LAVA_PLATFORM_INDEX exceeded.
+Param/Value/11B11E74=<s val="ModLeftSize
+Param/Value/11DBCB08=포기
+Param/Value/12E0127D=닫기
+Param/Value/13E38F3D=<n/><c val="00FF00">보통 </c><c val="00FF00">보통</c>: 
+Param/Value/13E9F9B8=없음
+Param/Value/1457BC77=<c val="C30100">빠름!</c>
+Param/Value/14C4847E=Bold">플레이어</s>
+Param/Value/1747C2AC=
+Param/Value/1769576C=표 - 
+Param/Value/17C0385B=<n/><n/>
+Param/Value/17E01443=0:00:00
+Param/Value/18E503A6=
+Param/Value/194D9F2B=
+Param/Value/1BCA3DA6=개인별 통계
+Param/Value/1BFA3025=
+Param/Value/1C2A9EB0=Bold">살린 횟수</s>
+Param/Value/1CABFAA9=pLAYER 2 more revives
+Param/Value/1D66617C=!다니습봤 못 처미 지는가나지 로디어 이들석녀 그 는씨
+Param/Value/1E7CDFC1=모두
+Param/Value/1FD133FF=미니맵 명령 활성화.
+Param/Value/20556F8B=
+Param/Value/20C62403=이(가) 술 취했나 봅니다!
+Param/Value/20E111FA=므헤헤!
+Param/Value/216C19C9=!봅니다 취했나 술 이(가)
+Param/Value/2181D320=<s val="ModCenterSize24Bold">명령어</s><n/><n/>-commands             >> 명령어 목록을 표시합니다.<n/><n/>-follow, -f                     >> 화면 자동 따라가기 기능을 켜고 끕니다. (단축키: 스페이스 바)<n/><n/>-ui                                   >> 인터페이스를 최소화 / 최소화 해제합니다.<n/><n/>-select                       >> 내 맹독충이 부활하면 자동으로 선택되게 합니다.<n/><n/>-d                                    >> 지금 선택되어 있는 유닛을 모두 선택 해제합니다.<n/><n/>-kick                             >> 선택한 플레이어를 추방합니다.<n/><n/>-cancel                      >> 추방 투표를 취소합니다.<n/><n/>-switch                     >> 진로교체 자동 사용을 활성화 / 비활성화합니다.<n/><n/>-timer, -t                  >> 게임 시계를 켜고 끕니다.<n/><n/>-sb                                >> 스코어보드를 켜고 끕니다.<n/><n/>-minimap, -m        >> 미니맵을 켜고 끕니다.<n/><n/>-mmc                         >> 미니맵 클릭으로 유닛에게 명령이 내려지는 것을 방지하는 기능을 켜고 끕니다.<n/><n/>-cc                                >> 명령창을 켜고 끕니다.<n/><n/>-stats                         >> 통계 창을 켜고 끕니다.<n/><n/>-altHotkeys           >> WASD를 스크롤 단축키로 쓸 수 있도록 진로교체의 단축키를 X로 바꿉니다.<n/><n/>-camera                  >> 카메라 각도 한계를 해제 / 잠금 설정합니다.
+Param/Value/21FB8850=이(가) 밟혔습니다.
+Param/Value/220C8D87=리요테한테 털리는 
+Param/Value/23B82DB1=<s val="ModLeftSize
+Param/Value/24795442=
+Param/Value/26AB12D2=제작 참여
+Param/Value/26B736E3=번째 스테이지를 클리어한 보상으로 레벨이 1 올랐습니다.</c></s>
+Param/Value/26D58297=www.IceBanelingEscape.com
+Param/Value/28C4A195= 비명횡사하는 미끄러져 빙판길에서
+Param/Value/29AE7DDD=15
+Param/Value/2A8D78AF=
+Param/Value/2AC83B56=
+Param/Value/2AEAA4AE=CatapultIceBaneling: Setting height to groundheight: 
+Param/Value/2AF7B4BE=불쌍한 
+Param/Value/2C49EB7B=
+Param/Value/2F93859B=닫기
+Param/Value/311DF894=<c val="7ADEEF">GG. 게임 오버!</c>
+Param/Value/3236966B=Bold">죽은 횟수</s>
+Param/Value/34053B13=의 도움으로 부활했습니다.</c></s>
+Param/Value/356B1398=시계
+Param/Value/35A0CFD4=보통
+Param/Value/35C90DD4=보통
+Param/Value/35CAF209=Bold">레벨</s>
+Param/Value/36A31713=pLAYER 2
+Param/Value/36A3E0D4=<n/>속도: 
+Param/Value/386AB94D=
+Param/Value/387AE96F=팀원 목록
+Param/Value/3887223E=난이도 선택
+Param/Value/3A34BCA6=
+Param/Value/3A71CC69=<n/><c val="00FF00">보통 </c><c val="FF0000">빠름</c>: 
+Param/Value/3A86783B=
+Param/Value/3BEC0BCB=은(는) 이제 세상에 없습니다.
+Param/Value/3C7E903E=살린 횟수
+Param/Value/3CBEFA66= 
+Param/Value/3D4BCDB1=.밟혔습니다 이(가)
+Param/Value/3E06718A=slabSwitch index exceeds MAX_SLAB_SWITCH_INDEX
+Param/Value/3E718BBA=강제 퇴장 -
+Param/Value/3F1BD765=추방 찬성 
+Param/Value/413E46F3=Var set to 
+Param/Value/41E9282A=
+Param/Value/42D6D94B=Unknown
+Param/Value/4375AA3C=날리기 시작 지점은 도착 지점과 같을 수 없습니다.
+Param/Value/43FF8180=
+Param/Value/449D19C8=
+Param/Value/45A51760=
+Param/Value/4613D1CB=Var set to 
+Param/Value/468EB92F=pLAYER 2 slow
+Param/Value/480EABC6=Unknown
+Param/Value/4A832B89=스테이지: 
+Param/Value/4C70B492=
+Param/Value/4D1B15E2=<s val="ModLeftSize16Bold">난이도별 탈출 최단 기록:</s><n/><n/><c val="00FF00">보통 </c><c val="00FF00">보통</c>: <n/><c val="00FF00">보통 </c><c val="FF0000">빠름</c>: <n/><c val="FF0000">극한</c> <c val="00FF00">보통</c>: <n/><c val="FF0000">극한 빠름</c>: 
+Param/Value/50F0F519=의 도움으로 살아났습니다!</c></s>
+Param/Value/5148C1CB=
+Param/Value/51F929BC=만난 최상위 팀:
+Param/Value/53343165=</n>
+Param/Value/534EF443= 
+Param/Value/5381263A=웹사이트
+Param/Value/53E31564=팀 통계
+Param/Value/543CEA59=<c val="00FF00">보통</c>
+Param/Value/54616472=
+Param/Value/54AF11DE=님에 대한 추방이 취소되었습니다.
+Param/Value/55B3772E=Var set to 
+Param/Value/55B74ECF=<n/><n/>
+Param/Value/573B8A88=
+Param/Value/57E670D9=<c val="FF0000">빠름</c>
+Param/Value/580AF4CD=
+Param/Value/58AD27F8=빠름
+Param/Value/59970CA9=
+Param/Value/59D6BF6D=스테이지</n>클리어
+Param/Value/5A5C38E4=0
+Param/Value/5B530019=<c val="7ADEEF">잠시 후 게임을 승리합니다... 
+Param/Value/5EFB1BE8=
+Param/Value/61BE71DC=스테이지: 1/28
+Param/Value/61F1D2DC=보통
+Param/Value/6348354E=<s val="ModLeftSize
+Param/Value/64A373D4=Var set to 
+Param/Value/66A85A45=
+Param/Value/66B76C94=<s val="MercenaryPanelHireButton"><c val="00FF00">자기 자신을 부활시켰습니다!</c></s>
+Param/Value/67E3CB2D=이(가) 위기를 맞이했습니다.
+Param/Value/686AAC7B=최상위 10팀 - 
+Param/Value/6AA8F555=
+Param/Value/6E2BA09F=
+Param/Value/6EFFBBE9=화면 고정을 활성화 / 비활성화합니다.<n/>[<c val="FFFFFF">스페이스 바</c>]
+Param/Value/6F0644E0=Rev2
+Param/Value/6F54935C=<n/><n/>
+Param/Value/70A427AD=.부딪혔습니다 녀석이랑 같은 거미 이(가)
+Param/Value/70D56916=
+Param/Value/70E7ECCE=최상위 10팀 - 
+Param/Value/736AB7CC=<c val="C30100">빠름</c>
+Param/Value/737FE109=은(는) 이제 세상에 없습니다.
+Param/Value/74DB2A04=<c val="FFff00">기본 설명:</c><n/>눈밭에 들어가면 죽습니다.<n/>닿으면 죽을 것 같은 위험하게 생긴 녀석들을 피하세요.<n/>부활 표식을 건드리면 죽은 팀원을 살릴 수 있습니다.<n/>레벨업하는 걸 잊지 마세요. 능력 하나 하나가 굉장히 유용합니다.<n/>레벨을 높이려면 스테이지를 직접 깨거나 보너스(초록색 정사면체)를 먹어야 합니다.<n/><n/><n/><c val="FFff00">팀워크:</c><n/>팀워크가 좋아야 살아남을 확률이 높아집니다.<n/>하나이기에 우리는 강하다!<n/>숙련된 플레이어 분들은 초보 분들을 잘 도와 주세요.<n/><n/><n/><c val="FFFF00">빙판의 종류:</c><n/><c val="00FFFF">일반 빙판: </c>마음대로 방향 전환하며 미끄러질 수 있습니다. 같은 지점을 계속 우클릭하면 한 자리에 머물러 맴돕니다.<n/><c val="00FFFF">직진 빙판:</c> 방향을 바꿀 수 없습니다. 한 번 진입하면 빠져나갈 때까지 직진합니다.<n/><c val="00FFFF">거꾸로 빙판: </c>방향을 전환할 수 있지만 클릭한 지점의 반대 방향으로 꺾습니다.<n/><n/><n/><c val="FFFF00">게임 목표:</c> <n/>탈출. 항상 최소 1명은 살아 있어야 하며 탈출까지 반무작위로 섞여 나오는 스테이지를 전부 깨야 합니다. 최종 스테이지는 항상 마지막에만 나옵니다.
+Param/Value/76767CF2=<c val="00FF00"> 보통</c>
+Param/Value/768AB0C6=
+Param/Value/76CE05CD=.죽었습니다 깔려 발에 동물 한가로운 이(가)
+Param/Value/76F41F65=
+Param/Value/7770266B=
+Param/Value/7854873B=<c val="00FF00">보통 난이도</c>
+Param/Value/78DBE087=빙판탈출 클리어 - 개인 신기록: 
+Param/Value/799F54CB=CatapultIceBaneling1: Setting height:
+Param/Value/7BB2AE5E=탈출 성공!
+Param/Value/7BEBAD82=<s val="MercenaryPanelHireButton">씨가 당신을 살렸습니다!</s>
+Param/Value/7D3A7BE0=속도 선택
+Param/Value/7FD1D59D=<n/><n/>
+Param/Value/808DB048=
+Param/Value/810EADB2=
+Param/Value/81855893=보통
+Param/Value/82A94C5F=이(가) 터져 버렸습니다.
+Param/Value/83BA6B57=<n/>보너스 레벨업: 
+Param/Value/84E1AA90= 
+Param/Value/869F438B=
+Param/Value/872ED5A8=.짓밟혔습니다 씨는
+Param/Value/88909734=
+Param/Value/89697F53=이제 견인 대상의 진로가 반대를 향합니다.
+Param/Value/898D94C7=
+Param/Value/89DBDA8F=은(는) 뭔가 커다란 것에게 찌부러졌습니다.
+Param/Value/8A59BE83=.
+Param/Value/8C4A96EA=<s val="ModCenterSize40Bold">계속하시겠습니까?</s>
+Param/Value/8F1231F0=난이도: 
+Param/Value/8F6F64F2=
+Param/Value/911652BB=.
+Param/Value/9238BCB8=
+Param/Value/93346967=
+Param/Value/939270FD=
+Param/Value/93EB7AFF=
+Param/Value/943AEBEB=
+Param/Value/946D7595=
+Param/Value/9479F2F1=<c val="7ADEEF">탈출했습니다!</c>
+Param/Value/9589FE91=
+Param/Value/95AB8B66=은(는) 두 동강이 났습니다.
+Param/Value/960151C1=탈출까지 걸린 시간
+Param/Value/962CA70D=<c val="35F63A">보통</c>
+Param/Value/97016CAA=은(는) 추위를 견디지 못했습니다.
+Param/Value/98BB8EA5=
+Param/Value/9A5C9E84=
+Param/Value/9AD056FA=탈출 최단 기록
+Param/Value/9C236A34=<n/><c val="FF0000">극한 빠름</c>: 
+Param/Value/9C557762=No point named: 
+Param/Value/9CCFF71C=난이도: 
+Param/Value/9D9BD74B=극한
+Param/Value/9DAFE1B5=.났습니다 동강이 두 은(는)
+Param/Value/9F3487C9=제작 <c val="00FFFF">DeltaVelocity</c>.<n/><n/>날씨 디자인 <c val="00FFFF">DarlD</c>.<n/>한국어 번역: <c val="00FFFF">soulgaint</c> / <c val="00FFFF">비사량</c> <n/><n/><c val="FFFF00">음악:</c><n/><c val="00FFFF">m4rt3z</c> - Tribal Fusion <n/><c val="00FFFF">블리자드</c> - 길 잃은 바이킹<n/><c val="00FFFF">Kvaleoun</c> - Life is Strike<n/><c val="00FFFF">DJ Epsilon</c> - Raving Melodies<n/><c val="00FFFF">DST</c> - DatBeat<n/><c val="00FFFF">DST</c> - GreenSky<n/><n/><n/><c val="FFFF00">Thanks to:</c><n/><c val="00FFFF">SC2Mapster</c> community.<n/><c val="00FFFF">Everyone</c> who helps with testing!
+Param/Value/9F8835DA=<n/><n/>
+Param/Value/A05282E2=stoneInlaySwitch index exceeds MAX_STONE_INLAY_SWITCH_INDEX
+Param/Value/A05D6A5F=
+Param/Value/A1980BAC=<c val="FF0000">극한</c>
+Param/Value/A1D430F3=<n/>속도: 
+Param/Value/A2D5E2AF=명령어
+Param/Value/A33A1B6B=.찌부러졌습니다 것에게 커다란 뭔가 은(는)
+Param/Value/A3DFA45E=
+Param/Value/A4FC5B1A=
+Param/Value/A51D2D83=Rev
+Param/Value/A60C9254=Debug option set to 
+Param/Value/A6825BB7=
+Param/Value/A692CBF6=명령어
+Param/Value/A8231AA8=
+Param/Value/A8239B6A=게임 시간이 너무 깁니다.
+Param/Value/A83C919D=이(가) 한가로운 동물 발에 깔려 죽었습니다.
+Param/Value/AB01835A=
+Param/Value/ABA81C86=보통
+Param/Value/AC0137E3=<s val="MercenaryPanelHireButton">
+Param/Value/AC06DB11=
+Param/Value/AD139DE6=죽은 횟수
+Param/Value/AF43500B=
+Param/Value/AF88D1AA=보통
+Param/Value/B07A6AAA=, 
+Param/Value/B1AFEE24=pLAYER 2
+Param/Value/B21C6842=도움말
+Param/Value/B2D84CA2=모두
+Param/Value/B360CAAE=추방 찬성 
+Param/Value/B3876D61=유닛의 현재 위치보다 높은 곳에 떨어질 수 없습니다.
+Param/Value/B3A5F372=<c val="00FF00">보통 속도</c>
+Param/Value/B7845704=최종 스테이지!
+Param/Value/B842F596=
+Param/Value/B8572CC3=<n/>살린 횟수: 
+Param/Value/B85CA7A9=<c val="7ADEEF">잠시 후 게임을 승리합니다... 
+Param/Value/B918EBAF=빙판길에서 비명횡사하는 
+Param/Value/B966615F=
+Param/Value/B9CE4AE3=<n/>살린 횟수: 
+Param/Value/BA78F7A1=</c>
+Param/Value/BAA050ED=<s val="ModCenterSize28">다시 도전!</s>
+Param/Value/BAF1E26A=
+Param/Value/BBE7F66A=<n/><n/>
+Param/Value/BDF4CD56=이(가) 거미 같은 녀석이랑 부딪혔습니다.
+Param/Value/BE6CD7F8=</c>
+Param/Value/BEF3412D=
+Param/Value/BF54811B=속도: 
+Param/Value/BF589D7E=
+Param/Value/C27EB284=Var set to 
+Param/Value/C463A600=자동 선택 사용함.
+Param/Value/C49907AD= (나감)
+Param/Value/C5405F29=
+Param/Value/C54B00A6=...
+Param/Value/C7551D2B=
+Param/Value/C8AADFD9=
+Param/Value/C99A823B=
+Param/Value/C9D72426=
+Param/Value/C9FAE2C8=
+Param/Value/CBA66AF9=
+Param/Value/CBFA1C59=</s>
+Param/Value/CC4CC826=<n/><n/>
+Param/Value/CDC92919=<n/>죽은 횟수: 
+Param/Value/CE008656=
+Param/Value/CE505F51=
+Param/Value/CE76C7F1=극한
+Param/Value/CEC5732E=Debug real set to 
+Param/Value/CF54106A=
+Param/Value/CFC06738=
+Param/Value/D02E0CB3=
+Param/Value/D09137C7= / 
+Param/Value/D17670AF=은(는) 치여 죽었습니다.
+Param/Value/D47DB668=.죽었습니다 치여 은(는)
+Param/Value/D529CAA4= 클리어!</c>
+Param/Value/D530AE8A=모두
+Param/Value/D6207CF1=<n/>레벨 업: 
+Param/Value/D67EBB88=
+Param/Value/D70FFF6E=
+Param/Value/D84C73FF=전체 통계
+Param/Value/D973A911=<n/><n/>
+Param/Value/DA8C5B44=전체 통계
+Param/Value/DAA06C67=자동 선택 사용 안 함.
+Param/Value/DB930122=Units on map: 
+Param/Value/DB9BD399=<n/><n/>
+Param/Value/DBBA0688=Rev3
+Param/Value/DEC7509B=
+Param/Value/DF13D64F=없음
+Param/Value/DF144EAA=스테이지 클리어 (팀)
+Param/Value/DFEB5C13=
+Param/Value/E024DD3B=보통
+Param/Value/E1593347=No point named: 
+Param/Value/E47FFDE0=
+Param/Value/E56D54FB=탈출 횟수
+Param/Value/E5BF37AD=기본 설명
+Param/Value/E5E1FF13=
+Param/Value/E9215E52=그 빙판 위에서는 꺾을 수 없습니다.
+Param/Value/EA943505=빠름
+Param/Value/EAE696A3=Var set to 
+Param/Value/EB9F4C68=
+Param/Value/EBC9F402=
+Param/Value/ECD2C325=난이도: 
+Param/Value/ED6572D0=미니맵 명령 비활성화.
+Param/Value/ED821BFB=스테이지 클리어 (직접 완주)
+Param/Value/EDD99BE8=.못했습니다 분간을 어디인지 어디가 씨는
+Param/Value/EDE62237=님이 10초 후에 추방됩니다... 투표를 취소하려면 -cancel을 입력해 주세요.
+Param/Value/EE73F23A=빠름
+Param/Value/EED098B5=씨는 짓밟혔습니다.
+Param/Value/EF1F3227= 털리는 리요테한테
+Param/Value/F0A99C2A=
+Param/Value/F0F92255=<c val="35F63A">보통</c>
+Param/Value/F1B4327F=No point named: 
+Param/Value/F372CE62=극한
+Param/Value/F4B67017=<c val="7ADEEF">스테이지 
+Param/Value/F73E32E4=<s val="ModLeftSize16Bold">최단 기록 난이도순</s><n/><n/>
+Param/Value/F74C5C7C=
+Param/Value/F76646F8=
+Param/Value/F818F1C0=이(가) 터져 버렸습니다.
+Param/Value/F8A2ABAB=견인 대상의 진로가 원래대로 앞을 향합니다.
+Param/Value/F90A2DA3=<n/><c val="FF0000">극한</c> <c val="00FF00">보통</c>: 
+Param/Value/FA7838A9=<c val="35F63A">보통!</c>
+Param/Value/FAA5D20F=<s val="MercenaryPanelHireButton"><c val="00FF00">
+Param/Value/FB4CCE21=.
+Param/Value/FE28C863=레벨: 
+Param/Value/FE6902A3=<c val="C30100">극한</c>
+Param/Value/FF10B7C4=<s val="MercenaryPanelHireButton"><c val="ffFF00">
+Param/Value/FF4D254F=
+Param/Value/FFA425B1=통계
+Param/Value/FFFE9BE6=.버렸습니다 터져 이(가)
+RequirementNode/Tooltip/GTE3215068160CountBehaviorIceBaneLevelingCompleteOnlyAtUnit2=요구 레벨: 2
+Unit/IceBane/Info=check
+Unit/Name/Baneling2=Baneling
+Unit/Name/Beacon_ZergSmall2=Revive Circle
+Unit/Name/DarkTemplarNoAttack=Dark Templar NoAttack
+Unit/Name/ForceFieldWall=ForceFieldWallHorizontal
+Unit/Name/ForceFieldWallHorizLONG=ForceFieldWallHorizLONG
+Unit/Name/IceBaneling=얼음 맹독충
+Unit/Name/IceBaneling2=Ice Baneling Facing
+Unit/Name/IceBanelingTimeShadow=Ice Baneling Time Shadow
+Unit/Name/IceTerrainFlatMoving=Ice Terrain Flat Moving
+Unit/Name/InvisibleIceMover=Invisible Ice Mover
+Unit/Name/KarakFemale2=Female Karak Small
+Unit/Name/LavaPlatform=LavaPlatform
+Unit/Name/Marine2=Force Turn Arrow
+Unit/Name/MonlythForceFieldStatue2=Monlyth Statue NOFOOTPRINT
+Unit/Name/PhoenixLow=PhoenixLow
+Unit/Name/PillarHostile=PillarHostile
+Unit/Name/PortalDestination=Portal Destination
+Unit/Name/SecurityGateDiagonalULBR2=Security Gate 200pc
+Unit/Name/SecurityGateDiagonalULBR2Lowered=Security Gate 200pc
+Unit/Name/SecurityGateStraightHorizontalBF2=Security Gate 150pc
+Unit/Name/SecurityGateStraightHorizontalBF22=Security Gate 250pc
+Unit/Name/SecurityGateStraightHorizontalBF22Lowered=Security Gate 250pc
+Unit/Name/SecurityGateStraightHorizontalBF2Lowered=Security Gate 150pc
+Unit/Name/SecurityGateStraightVerticalLF2=Security Gate Vertical 150pc
+Unit/Name/SecurityGateStraightVerticalLFLowered2=Security Gate Vertical 150pc lowered
+Unit/Name/ShapeTorus2=Torus2
+Unit/Name/ShapeTorus22=Torus22
+Unit/Name/ShapeTorus222=Torus222
+Unit/Name/ShapeTorus23=Torus
+Unit/Name/ShapeTorus232=Torus
+Unit/Name/ShapeTorus24=Torus
+Unit/Name/ShapeTorus3=Torus3
+Unit/Name/ShapeTorus4=Torus4
+Unit/Name/Ufo=Ufo
+Unit/Name/UrsadakCalfSmall=Ursadak Calf Small
+Unit/Name/UrsadakCalfSmallMinimapVis=Ursadak Calf Small MinimapVis
+Unit/Name/UrsadakFemale=Female Ursadak
+Unit/Name/UrsadakFemaleLarge=Female Ursadak Large
+Unit/Name/UrsadakFemaleSmall=Female Ursadak Small
+Unit/Name/WarpGate=portalWarp
+Unit/Name/XelNagaTowerHighlightTooltip=
+Unit/Name/Zealot=ZealotN
+Unit/Name/catapult1=catapult1
+Unit/Name/catapult12=catapult2
+Unit/Name/catapult122=catapult3
+Unit/Name/catapult1222=catapult4
+Unit/Name/catapult12222=catapult5
+Unit/Name/catapult122222=catapult6
+Unit/Name/catapult1222222=catapult7
+Unit/Name/catapult12222222=catapult7_1
+Unit/Name/catapult122223=catapult5_1
+Unit/Name/catapult13=catapult8
+Unit/Name/iceRingComponent=iceRingComponent
+Unit/Name/jumper=jumper
+Unit/Name/largerpredator=larger predator
+Unit/Name/slabSwitch=slabSwitch
+Unit/Name/smallMotherShip=smallMotherShip
+Unit/Name/spikes=spikes
+Unit/Name/vortexART=vortexART
+Unit/Name/vortexSmallART=Torus Copy
+Variant001/ModeDesc=협동형 빙판탈출. 모든 스테이지를 완료하면 탈출에 성공합니다.
+Variant001/ModeName=빙판탈출 (협동)
+Weapon/Name/VolatileBurst2=Volatile Burst Copy
+e_cmdNotSupportedPlaceholder=그 빙판 위에서는 꺾을 수 없습니다.
+e_cmdYouCantIssueCommandsToThatUnit=지금은 그렇게 할 수 없습니다.
+map_by_DeltaVelocity_AKA_DeltaV_d3ltav3locity@gmail.com=

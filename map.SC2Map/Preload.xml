@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<Preload>
+<Actor id="SYSTEM_ActorConfig"/>
+<Actor id="AgriaCrops" Variations="0"/>
+<Actor id="AgriaDebrisLarge" Variations="0"/>
+<Actor id="AgriaTree" Variations="0,1,2,3,4,5,6,7"/>
+<Actor id="AiurCurtain" Variations="0,1,2,3"/>
+<Actor id="AiurTree" Variations="0,1,2,3,4,5,6,7"/>
+<Actor id="AiurProtossBuildings" Variations="1"/>
+<Actor id="AiurProtossBuildingsSmallWrecked" Variations="0,1,2,3,4"/>
+<Actor id="AiurProtossBuildingsWrecked" Variations="0,1"/>
+<Actor id="AiurTempleBuildings" Variations="0,1,2,3,4"/>
+<Actor id="BelShirCliffGapFiller"/>
+<Actor id="TerranCliffGapFiller" Variations="1"/>
+<Actor id="BelShirCanopyTreeIsland" Variations="0,2"/>
+<Actor id="BelShirTree" Variations="0,1,2,3,7"/>
+<Actor id="Birds"/>
+<Actor id="BirdHammerRay"/>
+<Actor id="BunkerWrecked"/>
+<Actor id="Bush" Variations="0,1,2,3,4"/>
+<Actor id="CastanarHoloProjector"/>
+<Actor id="CharCrater" Variations="2"/>
+<Actor id="CharCrystal" Variations="1"/>
+<Actor id="CharCrystalHuge" Variations="0"/>
+<Actor id="CharRock" Variations="0"/>
+<Actor id="CommandCenterWrecked"/>
+<Actor id="Crate" Variations="0,1,2"/>
+<Actor id="CrystalHuge" Variations="0"/>
+<Actor id="CrystalLarge" Variations="0"/>
+<Actor id="Decal" Variations="17"/>
+<Actor id="DecalProtoss" Variations="0,3,4"/>
+<Actor id="ExhaustPipes" Variations="0,1,2,3,5,7"/>
+<Actor id="Fish"/>
+<Actor id="ForceFieldWall"/>
+<Actor id="HavenFoliage" Variations="0,1,2,3,4"/>
+<Actor id="HavenTree" Variations="0,1,2,3,4,5,6,7"/>
+<Actor id="HavenTreeDeath" Variations="0,1,2,3,4,5,6,7"/>
+<Actor id="HavenUnderbrush" Variations="0,2,3"/>
+<Actor id="KorhalBuildingWreckedSmall" Variations="0,1,2,6,9"/>
+<Actor id="MammothFossils" Variations="2,3"/>
+<Actor id="MarSaraBones" Variations="1,3"/>
+<Actor id="MarSaraCactus" Variations="1,2,4"/>
+<Actor id="MarSaraCrack" Variations="0"/>
+<Actor id="MarSaraCurtain" Variations="0,1,2,3"/>
+<Actor id="MarSaraGroundProps" Variations="0,1,4"/>
+<Actor id="MarSaraTree" Variations="0,1,2,3,4,5"/>
+<Actor id="MarSaraTreeDead" Variations="0,1,2,3,4,5"/>
+<Actor id="NewFolsomFlameGeyser" Variations="0"/>
+<Actor id="PipesCorner" Variations="1"/>
+<Actor id="PipesCorner45" Variations="1"/>
+<Actor id="PipesShort" Variations="1,2"/>
+<Actor id="PipesStack" Variations="0"/>
+<Actor id="PortZionBarrel" Variations="1"/>
+<Actor id="PowerLine" Variations="2,5"/>
+<Actor id="ProtossEnergyLine"/>
+<Actor id="RedstoneFlameGeyser" Variations="0,1,2,3"/>
+<Actor id="Rock" Variations="0,1,2,3,4,5,6,7,8,9,10"/>
+<Actor id="RockArch" Variations="0,3,4,5,8,9"/>
+<Actor id="RockTower" Variations="1,2"/>
+<Actor id="RockWaterfall" Variations="5"/>
+<Actor id="RockGiant" Variations="0,1,2,3,4,5,6,7,8,10,12,14,16,17"/>
+<Actor id="RockLarge" Variations="0,3,4,6,7,8,9,10,12,13,16,18,19,20,21,22,23"/>
+<Actor id="RockSmall" Variations="0,1,2,3,4,5,6,7,8,9,10"/>
+<Actor id="Searchlight" Variations="0,2"/>
+<Actor id="SecurityFenceDiagonal" Variations="0,1"/>
+<Actor id="SecurityFenceStraight"/>
+<Actor id="ShakurasCurtain" Variations="3"/>
+<Actor id="ShakurasTree" Variations="0,1,2"/>
+<Actor id="SignsIcons" Variations="19"/>
+<Actor id="SignsWarning" Variations="1,9,12,19,21"/>
+<Actor id="SpacePlatformGenerator" Variations="0"/>
+<Actor id="Streetlight" Variations="0"/>
+<Actor id="TempleArch" Variations="1"/>
+<Actor id="TempleStoneInlay"/>
+<Actor id="UlaanTemple" Variations="0,1"/>
+<Actor id="WolfStatueDoodad" Variations="0,1"/>
+<Actor id="WreckedSandbags" Variations="0"/>
+<Actor id="WreckedVehicles" Variations="0,1,3"/>
+<Actor id="XelNagaColumn"/>
+<Actor id="XilFoliage" Variations="3,4,5"/>
+<Actor id="CharFallingBoulder" Variations="1"/>
+<Actor id="HavenCurtain" Variations="0,1,2,3"/>
+<Actor id="KorhalBuildingDebris" Variations="0,3"/>
+<Actor id="MarSaraFoliage" Variations="1"/>
+<Actor id="IceWorldCurtain" Variations="0"/>
+<Actor id="ElectricConduitPathSmall" Variations="0"/>
+<Actor id="ZerusWaterPlant" Variations="1,7,8"/>
+<Actor id="IceWorldCrackingIce" Variations="1"/>
+<Actor id="IceRockGiant" Variations="0,3,4,5,6,7,8,9,11,12,13,14,15,16,17"/>
+<Actor id="IceRockTower" Variations="0,1,2"/>
+<Actor id="IceCave" Variations="0,1"/>
+<Actor id="BonesYeti" Variations="0,2"/>
+<Actor id="IceBlock"/>
+<Actor id="IceMiscChunks" Variations="3,4"/>
+<Actor id="IceSpikedWaves"/>
+<Actor id="IceSpikes" Variations="0,1,2"/>
+<Actor id="IceWorldAmbientCrystals" Variations="2"/>
+<Actor id="CliffGlacier" Variations="0,1"/>
+<Actor id="CliffGlacierMedium" Variations="0,1,2,3"/>
+<Actor id="CliffGlacierTall" Variations="0,1,2,3"/>
+<Actor id="IceTower" Variations="0,2"/>
+<Actor id="IceProtossBaseArch" Variations="1"/>
+<Actor id="IceWorldRock" Variations="0,1,2,3,4,5,6,7,8,9"/>
+<Actor id="IceWorldRockLarge" Variations="0,1,2,3,4,5,6,7"/>
+<Actor id="IceShearedRocks" Variations="0,2,5,6,7"/>
+<Actor id="IceShearedRocksLargeRefractive" Variations="0,1,2,3"/>
+<Actor id="IceShearedRocksUpright" Variations="0,1,3,7"/>
+<Actor id="IceBridge" Variations="0"/>
+<Actor id="IceBridgeBroken" Variations="1,2"/>
+<Actor id="InstallationRoof" Variations="7"/>
+<Actor id="ProtossSummoning"/>
+<Actor id="TerrainObjectCharDestructibleFissure"/>
+<Actor id="THorner05SZergPensCenter"/>
+<Actor id="TTosh01FlameGeyser" Variations="2"/>
+<Actor id="ValhallaCamera" Variations="2"/>
+<Actor id="IceWorldRock2"/>
+<Actor id="IceWorldRock22"/>
+<Actor id="TempleStoneInlaywAnims"/>
+<Actor id="FlamePipeShooterDouble"/>
+<Terrain id="ZhakulDasEx1"/>
+<Unit id="ChangelingZerglingWings"/>
+<Unit id="Marine"/>
+<Unit id="DarkTemplar" Variations="0,1"/>
+<Unit id="WarpGate"/>
+<Unit id="VespeneGeyser"/>
+<Unit id="BraxisAlphaDestructible1x1"/>
+<Unit id="PathingBlocker1x1"/>
+<Unit id="ShapeCapsule"/>
+<Unit id="PathingBlockerRadius1"/>
+<Unit id="DestructibleIce2x4Vertical"/>
+<Unit id="DestructibleIce2x4Horizontal"/>
+<Unit id="DestructibleIce2x6Vertical"/>
+<Unit id="DestructibleIce4x4"/>
+<Unit id="DestructibleIce6x6"/>
+<Unit id="DestructibleIceHorizontalHuge"/>
+<Unit id="Crabeetle"/>
+<Unit id="SecurityGateDiagonalBLUR"/>
+<Unit id="SecurityGateDiagonalULBR"/>
+<Unit id="SecurityGateStraightHorizontalBF"/>
+<Unit id="SecurityGateStraightHorizontal"/>
+<Unit id="SecurityGateStraightVertical"/>
+<Unit id="MonlythForceFieldStatue"/>
+<Unit id="PathingBlocker1x1Diagonal"/>
+<Unit id="UmojanLabHoloProjectorUnit"/>
+<Unit id="SecurityGateDiagonalULBR2"/>
+<Unit id="SecurityGateStraightHorizontalBF2"/>
+<Unit id="SecurityGateStraightHorizontalBF22"/>
+<Unit id="SecurityGateStraightVerticalLF2"/>
+<Unit id="DarkTemplarNoAttack" Variations="0,1"/>
+<Unit id="ForceFieldWall"/>
+<Unit id="Marine2"/>
+<Unit id="LavaPlatform"/>
+<Unit id="MonlythForceFieldStatue2"/>
+<Unit id="PortalDestination"/>
+<Unit id="catapult1"/>
+<Unit id="catapult12"/>
+<Unit id="catapult122"/>
+<Unit id="catapult1222"/>
+<Unit id="catapult122222"/>
+<Unit id="catapult1222222"/>
+<Unit id="catapult12222222"/>
+<Unit id="catapult122223"/>
+<Unit id="catapult13"/>
+<Unit id="slabSwitch" Variations="4"/>
+</Preload>

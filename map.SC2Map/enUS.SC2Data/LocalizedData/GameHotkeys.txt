@@ -1,0 +1,14 @@
+Button/Hotkey/ART=R
+Button/Hotkey/ARTswitch=W
+Button/Hotkey/ARTswitchALT=X
+Button/Hotkey/Attack2=A
+Button/Hotkey/Heal=V
+Button/Hotkey/Move2=M
+Button/Hotkey/MoveHoldPosition2=H
+Button/Hotkey/MovePatrol2=P
+Button/Hotkey/PowerBoost=T
+Button/Hotkey/Propel=F
+Button/Hotkey/Stim2=T
+Button/Hotkey/Stim22=F
+Button/Hotkey/ThrowEssence=E
+Button/Hotkey/TimeShift=Q

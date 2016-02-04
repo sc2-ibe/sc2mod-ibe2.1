@@ -1,0 +1,3 @@
+DocInfo/DescLong=Music mod used by IBE2.
+DocInfo/DescShort=None
+DocInfo/Name=IBE2Music1

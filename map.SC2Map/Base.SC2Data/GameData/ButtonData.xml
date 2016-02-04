@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<Catalog>
+    <CButton id="ART">
+        <Icon value="Assets\Textures\btn-research-terran-orbitalstrikerally.dds"/>
+        <AlertIcon value="Assets\Textures\btn-research-terran-orbitalstrikerally.dds"/>
+        <EditorCategories value="Race:Zerg"/>
+        <HotkeyAlias value=""/>
+        <Universal value="1"/>
+        <HidesForSimpleText value="0"/>
+    </CButton>
+    <CButton id="TimeShift">
+        <Icon value="Assets\Textures\btn-ability-protoss-phaseshift2.dds"/>
+        <AlertIcon value="Assets\Textures\btn-ability-protoss-phaseshift2.dds"/>
+        <EditorCategories value="Race:Zerg"/>
+        <HotkeyAlias value=""/>
+        <Universal value="1"/>
+        <HidesForSimpleText value="0"/>
+    </CButton>
+    <CButton id="ARTswitch">
+        <Icon value="switchIcon2.tga"/>
+        <AlertIcon value="switchIcon2.tga"/>
+        <EditorCategories value="Race:Zerg"/>
+        <HotkeyAlias value=""/>
+        <Universal value="1"/>
+        <HidesForSimpleText value="0"/>
+    </CButton>
+    <CButton id="HealRedirect2" parent="Heal"/>
+    <CButton id="PowerBoost">
+        <Icon value="Assets\Textures\btn-ability-zerg-rapidregeneration-color.dds"/>
+        <AlertIcon value="Assets\Textures\btn-ability-terran-stimpack-color.dds"/>
+        <EditorCategories value="Race:Zerg"/>
+        <Universal value="1"/>
+        <HidesForSimpleText value="0"/>
+    </CButton>
+    <CButton id="Propel">
+        <Icon value="Assets\Textures\btn-ability-zerg-generatecreep-color.dds"/>
+        <AlertIcon value="Assets\Textures\btn-ability-zerg-generatecreep-color.dds"/>
+        <EditorCategories value="Race:Zerg"/>
+        <Universal value="1"/>
+        <HidesForSimpleText value="0"/>
+    </CButton>
+    <CButton id="ThrowEssence">
+        <Icon value="essenceTorus2.tga"/>
+        <AlertIcon value="essenceTorus2.tga"/>
+        <EditorCategories value="Race:Zerg"/>
+        <Universal value="1"/>
+        <HidesForSimpleText value="0"/>
+    </CButton>
+</Catalog>
