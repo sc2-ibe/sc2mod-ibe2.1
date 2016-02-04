@@ -6698,7 +6698,7 @@ bool auto_gf_3C647A74_TriggerFunc(bool testConds, bool runActions) {
         Wait(lp_extraTransitTime, c_timeGame);
         SoundPlayAtPoint(SoundLink("PortalWarpOneWayArrive", -1), PlayerGroupAll(), lp_targetLocation, 0.3, 170.0, 0.0);
         libNtve_gf_CreateModelAtPoint("HybridDAttackImpact", libNtve_gf_PointWithZOffset(lp_targetLocation, 0.3));
-        libNtve_gf_SetAnimationTimeScale(libNtve_gf_ActorLastCreated(), c_animNameDefault, 0.32 / gv_PORTAL_TRANSIT_TIME);
+        // libNtve_gf_SetAnimationTimeScale(libNtve_gf_ActorLastCreated(), c_animNameDefault, 0.32 / gv_PORTAL_TRANSIT_TIME);
         libNtve_gf_KillModel(libNtve_gf_ActorLastCreated());
         Wait(gv_PORTAL_TRANSIT_TIME, c_timeGame);
         if (gv_isTeleporting[lp_player] == true) {
@@ -6746,7 +6746,7 @@ bool auto_gf_C448147F_TriggerFunc(bool testConds, bool runActions) {
     Wait(lp_extraTransitTime, c_timeGame);
     SoundPlayAtPoint(SoundLink("PortalWarpOneWayArrive", -1), PlayerGroupAll(), lp_targetLocation, 0.3, 170.0, 0.0);
     libNtve_gf_CreateModelAtPoint("HybridDAttackImpact", libNtve_gf_PointWithZOffset(lp_targetLocation, 0.3));
-    libNtve_gf_SetAnimationTimeScale(libNtve_gf_ActorLastCreated(), c_animNameDefault, 0.325 / gv_PORTAL_TRANSIT_TIME);
+    // libNtve_gf_SetAnimationTimeScale(libNtve_gf_ActorLastCreated(), c_animNameDefault, 0.325 / gv_PORTAL_TRANSIT_TIME);
     libNtve_gf_KillModel(libNtve_gf_ActorLastCreated());
     Wait(gv_PORTAL_TRANSIT_TIME, c_timeGame);
     lv_newTorusTargetPoint = PointWithOffsetPolar(lp_targetLocation, UnitGetCustomValue(lp_torus, 1) - DistanceBetweenPoints(UnitGetPosition(lp_torus), Point(UnitGetCustomValue(lp_torus, 3), UnitGetCustomValue(lp_torus, 4))), UnitGetCustomValue(lp_torus, 2));
@@ -6761,7 +6761,7 @@ bool auto_gf_C448147F_TriggerFunc(bool testConds, bool runActions) {
 void gf_TeleportHostileOrNeutral(unit lp_unit, point lp_targetLocation) {
     SoundPlayAtPoint(SoundLink("PortalWarpOneWayArrive", -1), PlayerGroupAll(), lp_targetLocation, 0.3, 170.0, 0.0);
     libNtve_gf_CreateModelAtPoint("HybridDAttackImpact", libNtve_gf_PointWithZOffset(lp_targetLocation, 0.3));
-    libNtve_gf_SetAnimationTimeScale(libNtve_gf_ActorLastCreated(), c_animNameDefault, 0.325 / gv_PORTAL_TRANSIT_TIME);
+    // libNtve_gf_SetAnimationTimeScale(libNtve_gf_ActorLastCreated(), c_animNameDefault, 0.325 / gv_PORTAL_TRANSIT_TIME);
     libNtve_gf_KillModel(libNtve_gf_ActorLastCreated());
     UnitIssueOrder(lp_unit, Order(AbilityCommand("stop", 0)), c_orderQueueReplace);
     libNtve_gf_ShowHideUnit(lp_unit, false);
