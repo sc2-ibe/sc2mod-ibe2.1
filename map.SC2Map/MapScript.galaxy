@@ -9815,10 +9815,14 @@ bool gt_initLevel_Func(bool testConds, bool runActions) {
     autoE7715399_ae = 9;
     autoE7715399_ai = 1;
     lv_n = 0;
+
+    IntLoopBegin(0, 10);
     for (; ((autoE7715399_ai >= 0) && (lv_n <= autoE7715399_ae)) || ((autoE7715399_ai <= 0) && (lv_n >= autoE7715399_ae)); lv_n += autoE7715399_ai) {
         gv_finishRegions[IntLoopCurrent()] = null;
         gv_finishingPlayers[IntLoopCurrent()] = 0;
     }
+    IntLoopEnd();
+
     IntLoopBegin(0, gv_MAX_ICE_WHEELS);
     for (; !(IntLoopDone()); IntLoopStep()) {
         gv_iceWheelAngles[IntLoopCurrent()] = 0.0;

@@ -1,0 +1,3 @@
+DocInfo/DescLong=Assets pack 1 for IBE2.<n/><n/>By DeltaV<n/>d3ltav3locity@gmail.com
+DocInfo/DescShort=None
+DocInfo/Name=IBE2_Assets1

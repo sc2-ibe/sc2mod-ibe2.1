@@ -90,11 +90,5 @@
                 <Value Id="21553" Index="9"/>
             </Default>
         </Attribute>
-        <Attribute Namespace="999" Id="3013">
-            <Default>
-                <Slot Id="9"/>
-                <Value Id="0"/>
-            </Default>
-        </Attribute>
     </Variant>
 </Attributes>
