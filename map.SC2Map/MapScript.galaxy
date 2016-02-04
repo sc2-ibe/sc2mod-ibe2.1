@@ -8759,6 +8759,14 @@ bool gt_everyoneCommands_Func(bool testConds, bool runActions) {
     if (!runActions) {
         return true;
     }
+
+    if (!GameIsOnline()) {
+        if (StringSub(StringCase(EventChatMessage(false), false), 1, 6) == "-level") {
+            gv_debugLevel = StringToInt(StringSub(StringCase(EventChatMessage(false), false), 7, 9));
+            TriggerExecute(gt_restartGame, true, false);
+        }
+    }
+
     if ((StringCase(EventChatMessage(false), false) == "-switch") || (StringCase(EventChatMessage(false), false) == "-sw")) {
         if (gv_permanentSwitchOn[EventPlayer()] == true) {
             gv_permanentSwitchOn[EventPlayer()] = false;
