@@ -424,7 +424,7 @@ void TITYwiN() {
     for (init_i = 0; init_i <= 10; init_i += 1) {
         gv_playerSettingIsEnabled[init_i].lv_leaderboard = true;
         gv_playerSettingIsEnabled[init_i].lv_leaderBoardIsMinimized = true;
-        gv_playerSettingIsEnabled[init_i].lv_ui = true;
+        gv_playerSettingIsEnabled[init_i].lv_ui = false;
         gv_playerSettingIsEnabled[init_i].lv_minimap = true;
         gv_playerSettingIsEnabled[init_i].lv_minimapCommandsEnabled = true;
         gv_playerSettingIsEnabled[init_i].lv_commandCard = true;
