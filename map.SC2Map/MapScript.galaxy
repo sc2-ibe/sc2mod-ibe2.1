@@ -6262,12 +6262,10 @@ bool auto_gf_EA2198F0_TriggerFunc(bool testConds, bool runActions) {
         }
         else {
         }
-        if (gv_inFlight[lp_player] == true) {
-            gv_skidDirection[lp_player] = lp_jumpAngle + lv_angleOffsetFromLateralOffset;
-            gv_skidSpeed[lp_player] = (0.0625 / lv_flightTime) * lv_totalDistanceAfterLatOffset;
-        }
-        else {
-        }
+        // if (gv_inFlight[lp_player] == true) {
+        //     gv_skidDirection[lp_player] = lp_jumpAngle + lv_angleOffsetFromLateralOffset;
+        //     gv_skidSpeed[lp_player] = (0.0625 / lv_flightTime) * lv_totalDistanceAfterLatOffset;
+        // }
         if ((lp_stayUpright == true) && (UnitIsAlive(gv_slideHeroes[lp_player]) == true)) {
             ActorSend(libNtve_gf_MainActorofUnit(gv_slideHeroes[lp_player]), "ModelSwap Baneling");
         }
@@ -8765,6 +8763,18 @@ bool gt_everyoneCommands_Func(bool testConds, bool runActions) {
             gv_debugLevel = StringToInt(StringSub(StringCase(EventChatMessage(false), false), 7, 9));
             TriggerExecute(gt_restartGame, true, false);
         }
+        else if (StringCase(EventChatMessage(false), false) == "-j") {
+            gf_CatapultIceBanelingToPoint(
+                EventPlayer(),
+                CameraGetTarget(EventPlayer()),
+                3.0,
+                true,
+                0.0,
+                0.0,
+                -1.0,
+                false
+            );
+        }
     }
 
     if ((StringCase(EventChatMessage(false), false) == "-switch") || (StringCase(EventChatMessage(false), false) == "-sw")) {
@@ -9120,7 +9130,9 @@ bool gt_setDifficulty_Func(bool testConds, bool runActions) {
             libNtve_gf_SetDialogItemText(gv_selectedSpeedLabel, StringExternal("Param/Value/1457BC77"), PlayerGroupAll());
         }
     }
-    Wait(1.2, c_timeReal);
+    if (GameIsOnline()) {
+        Wait(1.2, c_timeReal);
+    }
     DialogDestroy(gv_selectDifficultyDialog);
     if (lv_normalDiff >= lv_extremeDiff) {
         gv_selectedDifficulty = 1;
@@ -9131,11 +9143,12 @@ bool gt_setDifficulty_Func(bool testConds, bool runActions) {
     if (lv_normalSpeed >= lv_speedySpeed) {
         gv_selectedSpeed = 1;
         GameSetSpeedValue(c_gameSpeedNormal);
-        GameSetSpeedLocked(true);
     }
     else {
         gv_selectedSpeed = 2;
         GameSetSpeedValue(c_gameSpeedFaster);
+    }
+    if (GameIsOnline()) {
         GameSetSpeedLocked(true);
     }
     return true;
@@ -9630,7 +9643,9 @@ bool gt_gameOverCheck_Func(bool testConds, bool runActions) {
         }
     }
     if (lv_gameOver == true) {
-        Wait(5.0, c_timeGame);
+        if (GameIsOnline()) {
+            Wait(5.0, c_timeGame);
+        }
         autoA3EF7246_at = 0;
         while ((!(UnitGroupCount(UnitGroup("ShapeTorus", c_playerAny, RegionEntireMap(), UnitFilter(0, 0, 0, (1 << (c_targetFilterDead - 32)) | (1 << (c_targetFilterHidden - 32))), 0), c_unitCountAlive) == 0)) && (autoA3EF7246_at <= 10.0)) {
             Wait(0.1, c_timeGame);
@@ -9678,7 +9693,9 @@ bool gt_gameOverCheck_Func(bool testConds, bool runActions) {
             SoundtrackStop(PlayerGroupAll(), c_soundtrackCategoryMusic, false);
             SoundtrackPlay(PlayerGroupAll(), c_soundtrackCategoryMusic, "TZeratul04MusicIntro", c_soundtrackCueAny, c_soundtrackIndexAny, false);
             SoundtrackDefault(PlayerGroupAll(), c_soundtrackCategoryMusic, "Music_Silence", c_soundtrackCueAny, c_soundtrackIndexAny);
-            Wait(2.0, c_timeReal);
+            if (GameIsOnline()) {
+                Wait(2.0, c_timeReal);
+            }
             DialogCreate(820, 600, c_anchorCenter, 0, 0, true);
             DialogSetImage(DialogLastCreated(), "Assets\\Textures\\black.dds");
             gv_gameOverDialog = DialogLastCreated();
