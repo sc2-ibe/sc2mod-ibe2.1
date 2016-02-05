@@ -878,6 +878,10 @@
         <shape type="rect">
             <quad value="81.0815,210.9401,81.927,212.0466"/>
         </shape>
+        <shape type="circle">
+            <center value="64.3852,214.7885"/>
+            <radius value="1.75"/>
+        </shape>
     </region>
     <region id="30">
         <name value="lvl02Ice08"/>
@@ -4726,6 +4730,7 @@
     <region id="211">
         <name value="lvl09Region"/>
         <color value="255,255,255,255"/>
+        <invisible/>
         <shape type="rect">
             <quad value="165.1645,172.0244,203.5124,226.409"/>
         </shape>

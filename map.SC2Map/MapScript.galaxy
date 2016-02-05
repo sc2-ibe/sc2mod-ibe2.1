@@ -11593,7 +11593,7 @@ bool gt_lvl02Patrol01_Func(bool testConds, bool runActions) {
     if (!runActions) {
         return true;
     }
-    UnitSetPropertyFixed(EventUnit(), c_unitPropMovementSpeed, RandomFixed(1.0, 7.0));
+    // UnitSetPropertyFixed(EventUnit(), c_unitPropMovementSpeed, RandomFixed(1.0, 7.0));
     UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(405)), c_orderQueueReplace);
     return true;
 }
@@ -11613,7 +11613,7 @@ bool gt_lvl02Patrol02_Func(bool testConds, bool runActions) {
     if (!runActions) {
         return true;
     }
-    UnitSetPropertyFixed(EventUnit(), c_unitPropMovementSpeed, RandomFixed(3.0, 7.0));
+    // UnitSetPropertyFixed(EventUnit(), c_unitPropMovementSpeed, RandomFixed(3.0, 7.0));
     UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(404)), c_orderQueueReplace);
     return true;
 }
@@ -11633,8 +11633,8 @@ bool gt_lvl02Patrol03_Func(bool testConds, bool runActions) {
     if (!runActions) {
         return true;
     }
-    UnitSetPropertyFixed(EventUnit(), c_unitPropMovementSpeed, RandomFixed(5.0, 10.0));
-    if (RandomInt(1, 2) == 1) {
+    // UnitSetPropertyFixed(EventUnit(), c_unitPropMovementSpeed, RandomFixed(5.0, 10.0));
+    if (RandomInt(1, 1) == 1) {
         UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(416)), c_orderQueueReplace);
         UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(482)), c_orderQueueAddToEnd);
         UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(483)), c_orderQueueAddToEnd);
@@ -11700,7 +11700,7 @@ bool gt_lvl02Patrol04_Func(bool testConds, bool runActions) {
     if (!runActions) {
         return true;
     }
-    UnitSetPropertyFixed(EventUnit(), c_unitPropMovementSpeed, RandomFixed(5.0, 10.0));
+    // UnitSetPropertyFixed(EventUnit(), c_unitPropMovementSpeed, RandomFixed(5.0, 10.0));
     if (RandomInt(1, 2) == 1) {
         UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(450)), c_orderQueueReplace);
         UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(476)), c_orderQueueAddToEnd);
@@ -15503,12 +15503,12 @@ bool gt_lvl07Patrol01_Func(bool testConds, bool runActions) {
     }
     else {
     }
-    if (gf_difficultyIsExtreme()) {
-        UnitSetPropertyFixed(EventUnit(), c_unitPropMovementSpeed, RandomFixed(4.0, 9.0));
-    }
-    else {
-        UnitSetPropertyFixed(EventUnit(), c_unitPropMovementSpeed, RandomFixed(2.0, 5.0));
-    }
+    // if (gf_difficultyIsExtreme()) {
+    //     UnitSetPropertyFixed(EventUnit(), c_unitPropMovementSpeed, RandomFixed(4.0, 9.0));
+    // }
+    // else {
+    //     UnitSetPropertyFixed(EventUnit(), c_unitPropMovementSpeed, RandomFixed(2.0, 5.0));
+    // }
     return true;
 }
 
@@ -16350,12 +16350,12 @@ bool gt_lvl09Patrol05_Func(bool testConds, bool runActions) {
     if (!runActions) {
         return true;
     }
-    if (gf_difficultyIsExtreme()) {
-        UnitSetPropertyFixed(EventUnit(), c_unitPropMovementSpeed, RandomFixed(4.0, 8.0));
-    }
-    else {
-        UnitSetPropertyFixed(EventUnit(), c_unitPropMovementSpeed, RandomFixed(3.0, 5.0));
-    }
+    // if (gf_difficultyIsExtreme()) {
+    //     UnitSetPropertyFixed(EventUnit(), c_unitPropMovementSpeed, RandomFixed(4.0, 8.0));
+    // }
+    // else {
+    //     UnitSetPropertyFixed(EventUnit(), c_unitPropMovementSpeed, RandomFixed(3.0, 5.0));
+    // }
     if (RandomInt(1, 2) == 1) {
         gf_AddPointNameRangeToUnitOrders(EventUnit(), true, "lvl09Patrol05_", 1, 17, AbilityCommand("move", 0));
     }
