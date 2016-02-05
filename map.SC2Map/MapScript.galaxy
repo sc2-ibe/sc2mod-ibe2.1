@@ -2,6 +2,61 @@ include "TriggerLibs/NativeLib"
 include "Lib197EC33E"
 include "TriggerLibs/SwarmCampaignLib"
 include "TriggerLibs/SwarmCampaignDataHelperLib"
+
+const int SURFACE_NORMAL_ICE = 0;
+const int SURFACE_STRAIGHT_ICE = 1;
+const int SURFACE_REVERSE_ICE = 2;
+const int SURFACE_SUPER_FAST_ICE = 5;
+const int SURFACE_SUPER_REV_FAST_ICE = 4;
+const int SURFACE_LAND = 3;
+
+include "TextureMap"
+static int mapTextXY(int x, int y) {
+    return StringToInt(StringSub(tMap[y], x + 1, x + 1));
+}
+
+void DbgAtUnit(unit cUnit, string txt) {
+    TextTagCreate(StringToText(txt), 24, UnitGetPosition(cUnit), 1.0, true, false, PlayerGroupAll());
+    TextTagSetTime(
+        TextTagLastCreated(), 
+        c_textTagTimeDuration, 
+        5.0
+    );
+    TextTagSetColor(TextTagLastCreated(), c_textTagColorTextStart, Color(100.00, 0.00, 0.00));
+    TextTagSetColor(TextTagLastCreated(), c_textTagColorTextEnd, Color(100.00, 100.00, 100.00));
+    TextTagSetFontSize(TextTagLastCreated(), 24);
+    TextTagAttachToUnit(TextTagLastCreated(), cUnit, 1.5);
+}
+
+void DbgText(text msg) {
+    TriggerDebugOutput(1, msg, false);
+}
+
+void Dbg(string msg) {
+    DbgText(StringToText(msg));
+}
+
+void print_t(text msg) {
+    UIDisplayMessage(PlayerGroupActive(), c_messageAreaSubtitle, StringToText("DEBUG: ") + msg);
+}
+
+void print(string msg) {
+    print_t(StringToText(msg));
+}
+
+void print_i(int i) {
+    print("I: " + IntToString(i));
+}
+void print_b(bool b) {
+    print("B: " + IntToString(BoolToInt(b)));
+}
+void print_f(fixed i) {
+    print("F: " + FixedToString(i, -1));
+}
+void print_p(point p) {
+    print("X: " + FixedToString(PointGetX(p), -1) + " Y:" + FixedToString(PointGetY(p), -1));
+}
+
 bool lPtIiCM = false;
 
 void zs67xd1() {
@@ -4622,6 +4677,12 @@ void gf_evaluatePositionN(int lp_player) {
     int lv_j;
     bool lv_terrainTypeWasFound;
     int lv_terrainTypeFound;
+    fixed pointX;
+    fixed pointY;
+    int sresult;
+    int sresulttmp;
+    int x;
+    int y;
     lv_n = lp_player;
     auto662DD662_ae = 0;
     auto662DD662_ai = -1;
@@ -4695,26 +4756,44 @@ void gf_evaluatePositionN(int lp_player) {
         }
     }
     else {
-        if (TerrainTexture(UnitGetPosition(gv_slideHeroes[lv_n])) == "ZhakulDasLightRock") {
-            gf_killPlayerHeroIfVulnerable(lv_n, null);
+        pointX = PointGetX(UnitGetPosition(gv_slideHeroes[lv_n])) * 8.0;
+        pointY = PointGetY(UnitGetPosition(gv_slideHeroes[lv_n])) * 8.0;
+        sresult = mapTextXY(FloorI(pointX), FloorI(pointY));
+
+        // leave some margin?
+        if (sresult == 2) {
+            for (y = -1; y <= 1; y += 1) {
+                for (x = -1; x <= 1; x += 1) {
+                    sresulttmp = mapTextXY(
+                        FloorI( pointX + (IntToFixed(x) * 0.2) ),
+                        FloorI( pointY + (IntToFixed(y) * 0.2) )
+                    );
+                    if (sresulttmp != 2) {
+                        sresult = sresulttmp;
+                    }
+                }
+            }
         }
-        else {
-            if (TerrainTexture(UnitGetPosition(gv_slideHeroes[lv_n])) == "ZhakulDasMercuryCracks") {
-                gv_lastTerrainTypeOn[lv_n] = 0;
-            }
-            else {
-                if (TerrainTexture(UnitGetPosition(gv_slideHeroes[lv_n])) == "ZhakulDasDirtCracked") {
-                    gv_lastTerrainTypeOn[lv_n] = 1;
-                }
-                else {
-                    if (TerrainTexture(UnitGetPosition(gv_slideHeroes[lv_n])) == "ShakurasSandDark") {
-                        gv_lastTerrainTypeOn[lv_n] = 2;
-                    }
-                    else {
-                        gv_lastTerrainTypeOn[lv_n] = 3;
-                    }
-                }
-            }
+
+        if (sresult == 0 || sresult == 4 || sresult == 5 || sresult == 6) {
+            gv_lastTerrainTypeOn[lv_n] = SURFACE_LAND;
+            print("land");
+        }
+        else if (sresult == 1) {
+            gv_lastTerrainTypeOn[lv_n] = SURFACE_NORMAL_ICE;
+            print("normal ice");
+        }
+        else if (sresult == 2) {
+            gf_killPlayerHeroIfVulnerable(lv_n, null);
+            print("snow");
+        }
+        else if (sresult == 3) {
+            gv_lastTerrainTypeOn[lv_n] = SURFACE_REVERSE_ICE;
+            print("rev ice");
+        }
+        else if (sresult == 6) {
+            gv_lastTerrainTypeOn[lv_n] = SURFACE_STRAIGHT_ICE;
+            print("straight ice");
         }
     }
 }
@@ -24310,5 +24389,6 @@ void InitMap() {
     oPkcWyy();
     TITYwiN();
     lxe1RKf();
+    initTextureMap();
 }
 

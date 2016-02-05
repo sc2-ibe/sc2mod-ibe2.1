@@ -10201,6 +10201,7 @@
     <region id="457">
         <name value="lvl22Region"/>
         <color value="255,255,255,255"/>
+        <invisible/>
         <shape type="rect">
             <quad value="9.3266,8.0087,35.6984,53.315"/>
         </shape>
