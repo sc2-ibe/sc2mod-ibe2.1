@@ -9541,7 +9541,7 @@ bool gt_retireOrTryAgainButtons_Func(bool testConds, bool runActions) {
     else {
         if (EventDialogControl() == (gv_gameOverButtons.lv_Try_again)) {
             DialogControlSetVisible(gv_gameOverButtons.lv_Try_again, PlayerGroupSingle(EventPlayer()), false);
-            DialogControlSetVisible(gv_gameOverButtons.lv_Retire, PlayerGroupSingle(EventPlayer()), false);
+            // DialogControlSetVisible(gv_gameOverButtons.lv_Retire, PlayerGroupSingle(EventPlayer()), false);
             if (gv_restartTimerStarted == false) {
                 gv_restartTimerStarted = true;
                 TriggerExecute(gt_restartAfter15s, true, false);
@@ -9572,7 +9572,7 @@ bool gt_restartAfter15s_Func(bool testConds, bool runActions) {
     }
     autoDF45689C_ae = 0;
     autoDF45689C_ai = -1;
-    lv_n = 15;
+    lv_n = 5;
     for (; ((autoDF45689C_ai >= 0) && (lv_n <= autoDF45689C_ae)) || ((autoDF45689C_ai <= 0) && (lv_n >= autoDF45689C_ae)); lv_n += autoDF45689C_ai) {
         Wait(1.0, c_timeReal);
         if (true) {
@@ -9581,17 +9581,17 @@ bool gt_restartAfter15s_Func(bool testConds, bool runActions) {
         else {
         }
     }
-    auto714D640B_g = gv_currentGamePlayerGroup;
-    auto714D640B_p = 1;
-    for (; auto714D640B_p <= PlayerGroupCount(auto714D640B_g); auto714D640B_p += BoolToInt(lv_n == PlayerGroupPlayer(auto714D640B_g, auto714D640B_p))) {
-        lv_n = PlayerGroupPlayer(auto714D640B_g, auto714D640B_p);
-        if ((gv_hasSelectedAGameOverOption[lv_n] == false) && (PlayerGroupHasPlayer(gv_playersThatHaveLeft, lv_n) == false)) {
-            PlayerGroupAdd(gv_playersThatHaveLeft, lv_n);
-            GameOver(lv_n, c_gameOverDefeat, true, true);
-        }
-        else {
-        }
-    }
+    // auto714D640B_g = gv_currentGamePlayerGroup;
+    // auto714D640B_p = 1;
+    // for (; auto714D640B_p <= PlayerGroupCount(auto714D640B_g); auto714D640B_p += BoolToInt(lv_n == PlayerGroupPlayer(auto714D640B_g, auto714D640B_p))) {
+    //     lv_n = PlayerGroupPlayer(auto714D640B_g, auto714D640B_p);
+    //     if ((gv_hasSelectedAGameOverOption[lv_n] == false) && (PlayerGroupHasPlayer(gv_playersThatHaveLeft, lv_n) == false)) {
+    //         PlayerGroupAdd(gv_playersThatHaveLeft, lv_n);
+    //         GameOver(lv_n, c_gameOverDefeat, true, true);
+    //     }
+    //     else {
+    //     }
+    // }
     if (TriggerIsEnabled(gt_restartGame) == true) {
         DialogDestroy(gv_gameOverDialog);
         TriggerExecute(gt_restartGame, true, false);
@@ -9705,11 +9705,11 @@ bool gt_gameOverCheck_Func(bool testConds, bool runActions) {
             libNtve_gf_SetDialogItemStyle(DialogControlLastCreated(), "ModCenterSize64Bold", PlayerGroupAll());
             gv_countDownLabel = DialogControlLastCreated();
             TextExpressionSetToken("Param/Expression/8E7E90BE", "A", StringExternal("Param/Value/EBC9F402"));
-            libNtve_gf_CreateDialogItemButton(DialogLastCreated(), 350, 108, c_anchorTop, 0, 90, TextExpressionAssemble("Param/Expression/8E7E90BE"), StringExternal("Param/Value/BAA050ED"), "");
+            libNtve_gf_CreateDialogItemButton(DialogLastCreated(), 350, 108, c_anchorTop, 0, 180, TextExpressionAssemble("Param/Expression/8E7E90BE"), StringExternal("Param/Value/BAA050ED"), "");
             gv_gameOverButtons.lv_Try_again = DialogControlLastCreated();
             TextExpressionSetToken("Param/Expression/D810B21C", "A", StringExternal("Param/Value/41E9282A"));
-            libNtve_gf_CreateDialogItemButton(DialogLastCreated(), 350, 108, c_anchorTop, 0, 218, TextExpressionAssemble("Param/Expression/D810B21C"), StringExternal("Param/Value/11DBCB08"), "");
-            gv_gameOverButtons.lv_Retire = DialogControlLastCreated();
+            // libNtve_gf_CreateDialogItemButton(DialogLastCreated(), 350, 108, c_anchorTop, 0, 218, TextExpressionAssemble("Param/Expression/D810B21C"), StringExternal("Param/Value/11DBCB08"), "");
+            // gv_gameOverButtons.lv_Retire = DialogControlLastCreated();
             DialogSetVisible(DialogLastCreated(), PlayerGroupAll(), true);
             TriggerEnable(gt_retireOrTryAgainButtons, true);
         }

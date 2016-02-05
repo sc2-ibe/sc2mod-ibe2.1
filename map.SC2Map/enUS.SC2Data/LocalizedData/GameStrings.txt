@@ -289,7 +289,7 @@ Param/Value/89697F53=Reverse saving is now switched on.
 Param/Value/898D94C7=
 Param/Value/89DBDA8F= got squashed by something large.
 Param/Value/8A59BE83=.
-Param/Value/8C4A96EA=<s val="ModCenterSize40Bold">What will you do?</s>
+Param/Value/8C4A96EA=<s val="ModCenterSize40Bold">THERE'S NO HAPPY ENDING</s>
 Param/Value/8F1231F0=Difficulty: 
 Param/Value/8F6F64F2=
 Param/Value/911652BB=.
