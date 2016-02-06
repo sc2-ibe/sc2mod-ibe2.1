@@ -6336,10 +6336,10 @@ bool auto_gf_EA2198F0_TriggerFunc(bool testConds, bool runActions) {
         }
         else {
         }
-        // if (gv_inFlight[lp_player] == true) {
-        //     gv_skidDirection[lp_player] = lp_jumpAngle + lv_angleOffsetFromLateralOffset;
-        //     gv_skidSpeed[lp_player] = (0.0625 / lv_flightTime) * lv_totalDistanceAfterLatOffset;
-        // }
+        if (gv_inFlight[lp_player] == true) {
+            gv_skidDirection[lp_player] = lp_jumpAngle + lv_angleOffsetFromLateralOffset;
+            gv_skidSpeed[lp_player] = (0.0625 / lv_flightTime) * lv_totalDistanceAfterLatOffset;
+        }
         if ((lp_stayUpright == true) && (UnitIsAlive(gv_slideHeroes[lp_player]) == true)) {
             ActorSend(libNtve_gf_MainActorofUnit(gv_slideHeroes[lp_player]), "ModelSwap Baneling");
         }
@@ -8363,11 +8363,11 @@ bool gt_initOnlyOnce_Func(bool testConds, bool runActions) {
     auto40E668F1_p = 1;
     for (; auto40E668F1_p <= PlayerGroupCount(auto40E668F1_g); auto40E668F1_p += BoolToInt(lv_n == PlayerGroupPlayer(auto40E668F1_g, auto40E668F1_p))) {
         lv_n = PlayerGroupPlayer(auto40E668F1_g, auto40E668F1_p);
-        if ((PlayerType(lv_n) != c_playerTypeComputer) || (gv_DEBUG_ON == true)) {
-            PlayerGroupAdd(gv_currentGamePlayerGroup, lv_n);
-        }
-        else {
-        }
+        // if ((PlayerType(lv_n) != c_playerTypeComputer) || (gv_DEBUG_ON == true)) {
+        PlayerGroupAdd(gv_currentGamePlayerGroup, lv_n);
+        // }
+        // else {
+        // }
     }
     autoAF60B8E7_g = PlayerGroupActive();
     autoAF60B8E7_p = 1;
@@ -8397,6 +8397,10 @@ bool gt_initGame_Func(bool testConds, bool runActions) {
     playergroup autoD10DD68C_g;
     int autoD10DD68C_p;
     int lv_n;
+    int i;
+    int l;
+    int playerId;
+    int secondPlayerId;
     if (!runActions) {
         return true;
     }
@@ -8441,7 +8445,31 @@ bool gt_initGame_Func(bool testConds, bool runActions) {
         gv_playerSettingIsEnabled[lv_n].lv_commandsHelpVisible = false;
     }
     gv_numOfPlayers = PlayerGroupCount(gv_currentGamePlayerGroup);
-    libNtve_gf_SetPlayerGroupAlliance(gv_currentGamePlayerGroup, 1);
+    // libNtve_gf_SetPlayerGroupAlliance(gv_currentGamePlayerGroup, 1);
+
+    // alliance set
+    for (i = 1; i <= PlayerGroupCount(gv_currentGamePlayerGroup); i += 1) {
+        playerId = PlayerGroupPlayer(gv_currentGamePlayerGroup, i);
+
+        for (l = 1; l <= PlayerGroupCount(gv_currentGamePlayerGroup); l += 1) {
+            secondPlayerId = PlayerGroupPlayer(gv_currentGamePlayerGroup, l);
+            if (playerId == secondPlayerId) { continue; }
+
+            PlayerSetAlliance(playerId, c_allianceIdChat, secondPlayerId, true);
+            PlayerSetAlliance(playerId, c_allianceIdVision, secondPlayerId, true);
+            PlayerSetAlliance(playerId, c_allianceIdSeekHelp, secondPlayerId, true);
+            PlayerSetAlliance(playerId, c_allianceIdGiveHelp, secondPlayerId, true);
+            PlayerSetAlliance(playerId, c_allianceIdPassive, secondPlayerId, true);
+            PlayerSetAlliance(playerId, c_allianceIdDefeat, secondPlayerId, true);
+
+            if (PlayerType(playerId) == c_playerTypeComputer || PlayerType(playerId) == c_playerTypeNone) {
+                PlayerSetAlliance(playerId, c_allianceIdControl, secondPlayerId, true);
+                PlayerSetAlliance(playerId, c_allianceIdSpend, secondPlayerId, true);
+            }
+        }
+    }
+    //
+
     TriggerEnable(gt_setDifficulty, true);
     gf_initSelectDifficultyDialog();
     TriggerExecute(gt_setDifficultyAfter15sIfItsNotAlreadySet, true, false);
