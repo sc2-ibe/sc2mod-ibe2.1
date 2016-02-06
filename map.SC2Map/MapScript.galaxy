@@ -3734,7 +3734,7 @@ bool auto_gf_6589416A_TriggerFunc(bool testConds, bool runActions) {
     Wait(2.0, c_timeGame);
     gf_CreateLineFlame(PointFromId(1085), 135.0, 0.37, 2.5, 9.2, lv_duration, 0.3125, 0.375, 0.3, RegionEntireMap(), 1.0, 1.31, 1.0);
     Wait(2.0, c_timeGame);
-    gf_CreateLineFlame(PointFromId(1084), 200.0, 0.37, 2.5, 9.2, lv_duration, 0.3125, 0.375, 0.3, RegionEntireMap(), 1.0, 1.31, 1.0);
+    gf_CreateLineFlame(PointFromId(1084), 225.0, 0.37, 2.5, 9.2, lv_duration, 0.3125, 0.375, 0.3, RegionEntireMap(), 1.0, 1.31, 1.0);
     Wait(1.25, c_timeGame);
     gf_CreateLineFlame(PointFromId(1114), 230.0, 0.37, 2.5, 9.2, lv_duration, 0.3125, 0.375, 0.3, RegionEntireMap(), 1.0, 1.31, 1.0);
     return true;
@@ -12172,29 +12172,13 @@ bool gt_initLevel03_Func(bool testConds, bool runActions) {
     gf_addFinishRegion(RegionFromId(41));
     gv_currentLevelFinishTrigger = gt_turnOffTriggersLevel03;
     gf_NewTerrainDetectionRegionForLevel(10, RegionFromId(71));
-    gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(44));
-    gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(46));
-    gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(55));
-    gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(50));
-    gf_NewTerrainDetectionRegionForLevel(3, RegionFromId(52));
-    gf_NewTerrainDetectionRegionForLevel(3, RegionFromId(53));
-    gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(45));
-    gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(51));
-    gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(54));
-    gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(64));
-    gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(70));
-    gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(58));
-    gf_NewTerrainDetectionRegionForLevel(2, RegionFromId(42));
-    gf_NewTerrainDetectionRegionForLevel(2, RegionFromId(57));
-    gf_NewTerrainDetectionRegionForLevel(2, RegionFromId(93));
-    gf_NewTerrainDetectionRegionForLevel(1, RegionFromId(43));
-    gf_NewTerrainDetectionRegionForLevel(1, RegionFromId(49));
-    gf_NewTerrainDetectionRegionForLevel(1, RegionFromId(72));
-    gf_NewTerrainDetectionRegionForLevel(8, RegionFromId(60));
-    gf_NewEmptyTriangleStripForLevel(1, RegionFromId(91));
-    gf_AddPointNameRangeToTriangleStrip(0, "Point ", 316, 339);
+
+    // gf_NewEmptyTriangleStripForLevel(1, RegionFromId(91));
+    // gf_AddPointNameRangeToTriangleStrip(0, "Point ", 316, 339);
+
     libNtve_gf_CreateUnitsWithDefaultFacing(1, "PickupChronoRiftCharge", 0, 0, PointFromId(896));
     libNtve_gf_CreateUnitsWithDefaultFacing(1, "PickupChronoRiftCharge", 0, 0, PointFromId(895));
+    libNtve_gf_CreateUnitsWithDefaultFacing(1, "PickupChronoRiftCharge", 0, 0, PointFromId(6537));
     libNtve_gf_CreateUnitsWithDefaultFacing(1, "iceRingComponent", 0, 15, PointFromId(1115));
     gv_iceWheelCentreComponent[0] = UnitLastCreated();
     libNtve_gf_CreateUnitsWithDefaultFacing(5, "iceRingComponent", 0, 15, PointFromId(1115));
@@ -12208,14 +12192,16 @@ bool gt_initLevel03_Func(bool testConds, bool runActions) {
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(1062)), c_orderQueueReplace);
     UnitCreate(1, "UrsadakCalfSmall", 0, 15, PointFromId(1193), 180.0);
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(1195)), c_orderQueueReplace);
-    gf_CreateGreenZealotAtPoint(PointFromId(940));
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(942)), c_orderQueueReplace);
-    gf_CreateOrangeZealotAtPoint(PointFromId(916));
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(918)), c_orderQueueReplace);
-    gf_CreateGreenZealotAtPoint(PointFromId(900));
+    
+    // gf_CreateColoredZealotAtPoint(2, PointFromId(940));
+    // UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(942)), c_orderQueueReplace);
+    // gf_CreateColoredZealotAtPoint(2, PointFromId(916));
+    // UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(918)), c_orderQueueReplace);
+    gf_CreateColoredZealotAtPoint(2, PointFromId(900));
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(897)), c_orderQueueReplace);
-    gf_CreateOrangeZealotAtPoint(PointFromId(921));
+    gf_CreateColoredZealotAtPoint(2, PointFromId(921));
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(919)), c_orderQueueReplace);
+
     if (gf_difficultyIsExtreme()) {
         libNtve_gf_UnitCreateFacingPoint(1, "DominionKillTeam", 0, 15, PointFromId(1118), PointFromId(1117));
         gv_triggeredLevelUnits[0] = UnitLastCreated();
@@ -12670,7 +12656,7 @@ bool gt_initLevel03Extra3_Func(bool testConds, bool runActions) {
     point lv_point;
     region lv_region;
     fixed lv_amountOfSineWave;
-    lv_numOfUnitsMinus1 = 29.0;
+    lv_numOfUnitsMinus1 = 30.0;
     lv_amountOfSineWave = 360.0;
     if (!runActions) {
         return true;
@@ -12678,24 +12664,25 @@ bool gt_initLevel03Extra3_Func(bool testConds, bool runActions) {
     lv_region = RegionFromId(73);
     if (gf_difficultyIsExtreme()) {
         autoD8699C77_ae = lv_numOfUnitsMinus1;
-        autoD8699C77_ai = 1.0;
+        autoD8699C77_ai = 1.5;
         lv_i = 0.0;
         for (; ((autoD8699C77_ai >= 0) && (lv_i <= autoD8699C77_ae)) || ((autoD8699C77_ai <= 0) && (lv_i >= autoD8699C77_ae)); lv_i += autoD8699C77_ai) {
             lv_point = PointWithOffset(RegionGetBoundsMin(lv_region), 0.0, (lv_i / lv_numOfUnitsMinus1) * libNtve_gf_HeightOfRegion(lv_region));
-            gf_CreateGreenZealotAtPoint(lv_point);
+            gf_CreateTealZealotAtPoint(lv_point);
             UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointWithOffset(lv_point, libNtve_gf_WidthOfRegion(lv_region), 0.0)), c_orderQueueAddToEnd);
-            Wait(0.25, c_timeGame);
+            Wait(0.85, c_timeGame);
         }
     }
     else {
         autoC0E4CAA1_ae = lv_numOfUnitsMinus1;
-        autoC0E4CAA1_ai = 1.0;
+        autoC0E4CAA1_ai = 1.5;
         lv_i = 0.0;
         for (; ((autoC0E4CAA1_ai >= 0) && (lv_i <= autoC0E4CAA1_ae)) || ((autoC0E4CAA1_ai <= 0) && (lv_i >= autoC0E4CAA1_ae)); lv_i += autoC0E4CAA1_ai) {
             lv_point = PointWithOffset(RegionGetBoundsMin(lv_region), 0.0, (lv_i / lv_numOfUnitsMinus1) * libNtve_gf_HeightOfRegion(lv_region));
             gf_CreateBlueZealotAtPoint(lv_point);
+            UnitSetPropertyFixed(UnitLastCreated(), c_unitPropMovementSpeed, gv_iceBanelingSpeedOnIceEst / 2.8);
             UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointWithOffset(lv_point, libNtve_gf_WidthOfRegion(lv_region), 0.0)), c_orderQueueAddToEnd);
-            Wait(0.25, c_timeGame);
+            Wait(0.85, c_timeGame);
         }
     }
     return true;
@@ -12827,8 +12814,9 @@ bool gt_lvl03attackGround_Func(bool testConds, bool runActions) {
     else {
         lv_duration = 0.4375;
     }
+    lv_duration *= 1.5;
     gf_CreateLineFlame(PointFromId(892), 45.0, 0.37, 2.5, 9.2, lv_duration, 0.3125, 0.375, 1.0, RegionFromId(59), 1.65, 1.31, 1.0);
-    Wait(1.25, c_timeGame);
+    Wait(1.5, c_timeGame);
     gf_CreateLineFlame(PointFromId(890), 45.0, 0.37, 2.5, 9.2, lv_duration, 0.3125, 0.375, 1.0, RegionFromId(61), 1.65, 1.31, 1.0);
     return true;
 }
@@ -12836,7 +12824,7 @@ bool gt_lvl03attackGround_Func(bool testConds, bool runActions) {
 void gt_lvl03attackGround_Init() {
     gt_lvl03attackGround = TriggerCreate("gt_lvl03attackGround_Func");
     TriggerEnable(gt_lvl03attackGround, false);
-    TriggerAddEventTimePeriodic(gt_lvl03attackGround, 2.5, c_timeGame);
+    TriggerAddEventTimePeriodic(gt_lvl03attackGround, 3.0, c_timeGame);
 }
 
 bool gt_lvl03attackGround_2_Func(bool testConds, bool runActions) {
@@ -12850,16 +12838,17 @@ bool gt_lvl03attackGround_2_Func(bool testConds, bool runActions) {
     else {
         lv_duration = 0.4375;
     }
-    gf_CreateLineFlame(PointFromId(893), 225.0, 0.37, 2.5, 9.2, lv_duration, 0.3125, 0.375, 1.0, RegionFromId(62), 1.65, 1.31, 1.0);
-    Wait(1.0, c_timeGame);
+    lv_duration *= 1.5;
     gf_CreateLineFlame(PointFromId(894), 225.0, 0.37, 2.5, 9.2, lv_duration, 0.3125, 0.375, 1.0, RegionFromId(63), 1.65, 1.31, 1.0);
+    Wait(1.5, c_timeGame);
+    gf_CreateLineFlame(PointFromId(893), 225.0, 0.37, 2.5, 9.2, lv_duration, 0.3125, 0.375, 1.0, RegionFromId(62), 1.65, 1.31, 1.0);
     return true;
 }
 
 void gt_049624A4_Init() {
     gt_lvl03attackGround_2 = TriggerCreate("gt_lvl03attackGround_2_Func");
     TriggerEnable(gt_lvl03attackGround_2, false);
-    TriggerAddEventTimePeriodic(gt_lvl03attackGround_2, 2.0, c_timeGame);
+    TriggerAddEventTimePeriodic(gt_lvl03attackGround_2, 3.0, c_timeGame);
 }
 
 bool gt_lvl03PeriodicPatrol01_Func(bool testConds, bool runActions) {

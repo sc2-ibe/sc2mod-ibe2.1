@@ -45,5 +45,7 @@
         <ZoomTable/>
         <ZoomTable/>
         <ZoomTable/>
+        <YawLeft value="-90.000000"/>
+        <YawRight value="90.000000"/>
     </CCamera>
 </Catalog>
