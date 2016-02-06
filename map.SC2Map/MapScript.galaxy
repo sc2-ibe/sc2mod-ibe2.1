@@ -14649,7 +14649,7 @@ bool gt_initLevel06_Func(bool testConds, bool runActions) {
     }
     else {
         libNtve_gf_ShowHideDoodadsInRegion(false, RegionFromId(154), null);
-        lv_movSpeed = 2.5;
+        lv_movSpeed = 2.3;
     }
     UnitCreate(1, "Ufo", 0, 15, PointFromId(1964), 270.0);
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(1968)), c_orderQueueReplace);
@@ -15293,10 +15293,10 @@ bool gt_initLevel07Extra_Func(bool testConds, bool runActions) {
     else {
         lv_zColor = 1;
     }
-    libNtve_gf_CreateUnitsWithDefaultFacing(1, "UrsadakMaleExotic", 0, 15, PointFromId(2364));
+    libNtve_gf_CreateUnitsWithDefaultFacing(1, "UrsadakCalfSmall", 0, 15, PointFromId(2364));
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(2348)), c_orderQueueReplace);
     Wait(4.78, c_timeGame);
-    libNtve_gf_CreateUnitsWithDefaultFacing(1, "UrsadakMaleExotic", 0, 15, PointFromId(2364));
+    libNtve_gf_CreateUnitsWithDefaultFacing(1, "UrsadakCalfSmall", 0, 15, PointFromId(2364));
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(2348)), c_orderQueueReplace);
     gf_CreateColoredZealotAtPoint(lv_zColor, PointFromId(2377));
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(2378)), c_orderQueueReplace);

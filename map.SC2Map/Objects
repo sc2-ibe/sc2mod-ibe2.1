@@ -554,7 +554,7 @@
     <ObjectUnit Id="2178" Position="142.104,130.0827,0" Scale="1,1,1" UnitType="WarpGate">
         <Flag Index="ForcePlacement" Value="1"/>
     </ObjectUnit>
-    <ObjectUnit Id="2179" Position="129.0197,127.93,0" Scale="1,1,1" UnitType="WarpGate">
+    <ObjectUnit Id="2179" Position="129.2194,127.93,0" Scale="1,1,1" UnitType="WarpGate">
         <Flag Index="ForcePlacement" Value="1"/>
     </ObjectUnit>
     <ObjectUnit Id="2216" Position="117,107.1997,0" Scale="1,1,1" UnitType="WarpGate">
@@ -9036,12 +9036,12 @@
     </ObjectPoint>
     <ObjectPoint Id="1604" Position="68.883,145.8256,0" Scale="1,1,1" Type="Normal" Name="Point 688" Color="0,0,0,0"/>
     <ObjectPoint Id="1605" Position="66.166,143.343,0" Scale="1,1,1" Type="Normal" Name="Point 689" Color="0,0,0,0"/>
-    <ObjectPoint Id="1606" Position="71.5368,145.222,0" Scale="1,1,1" Type="Normal" Name="Point 690" Color="0,0,0,0">
+    <ObjectPoint Id="1606" Position="71.737,145.0217,0" Scale="1,1,1" Type="Normal" Name="Point 690" Color="0,0,0,0">
         <Flag Index="ForcePlacement" Value="1"/>
     </ObjectPoint>
-    <ObjectPoint Id="1607" Position="66.8913,140.4765,0" Scale="1,1,1" Type="Normal" Name="Point 691" Color="0,0,0,0"/>
-    <ObjectPoint Id="1608" Position="72.43,144.2724,0" Scale="1,1,1" Type="Normal" Name="Point 692" Color="0,0,0,0"/>
-    <ObjectPoint Id="1609" Position="67.3376,139.1645,0" Scale="1,1,1" Type="Normal" Name="Point 693" Color="0,0,0,0"/>
+    <ObjectPoint Id="1607" Position="67.091,140.2763,0" Scale="1,1,1" Type="Normal" Name="Point 691" Color="0,0,0,0"/>
+    <ObjectPoint Id="1608" Position="72.6296,144.0722,0" Scale="1,1,1" Type="Normal" Name="Point 692" Color="0,0,0,0"/>
+    <ObjectPoint Id="1609" Position="67.5373,138.9643,0" Scale="1,1,1" Type="Normal" Name="Point 693" Color="0,0,0,0"/>
     <ObjectPoint Id="1610" Position="80.1872,138.5722,0" Scale="1,1,1" Type="Normal" Name="Point 694" Color="0,0,0,0"/>
     <ObjectPoint Id="1611" Position="79.666,136.2612,0" Scale="1,1,1" Type="Normal" Name="Point 695" Color="0,0,0,0"/>
     <ObjectPoint Id="1612" Position="71.93,138.1513,0" Scale="1,1,1" Type="Normal" Name="Point 696" Color="0,0,0,0"/>
