@@ -14665,12 +14665,7 @@ bool gt_initLevel06_Func(bool testConds, bool runActions) {
     gf_NewTerrainDetectionRegionForLevel(8, RegionFromId(151));
     gf_NewTerrainDetectionRegionForLevel(3, RegionFromId(152));
     gf_NewSlabSwitch(UnitFromId(2198), RegionFromId(136), true, gt_lvl06SlabDown01, gt_lvl06SlabUp01, true);
-    if (gv_numOfPlayers > 2) {
-        gf_NewSlabSwitch(UnitFromId(2197), RegionFromId(131), false, gt_lvl06SlabDown02, gt_lvl06SlabUp02, true);
-    }
-    else {
-        gf_NewSlabSwitch(UnitFromId(2197), RegionFromId(131), true, gt_lvl06SlabDown02, gt_lvl06SlabUp02, true);
-    }
+    gf_NewSlabSwitch(UnitFromId(2197), RegionFromId(131), true, gt_lvl06SlabDown02, gt_lvl06SlabUp02, true);
     if (gf_difficultyIsExtreme()) {
         libNtve_gf_ShowHideDoodadsInRegion(true, RegionFromId(154), null);
         lv_movSpeed = 5.0;
@@ -17401,12 +17396,7 @@ bool gt_initLevel11_Func(bool testConds, bool runActions) {
     gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(318));
     gf_NewTerrainDetectionRegionForLevel(8, RegionFromId(255));
     gf_NewTerrainDetectionRegionForLevel(7, RegionFromId(276));
-    if (gv_numOfPlayers >= 2) {
-        gf_NewSlabSwitch(UnitFromId(4243), RegionFromId(284), false, gt_lvl11SlabDown01, gt_lvl11SlabUp01, true);
-    }
-    else {
-        gf_NewSlabSwitch(UnitFromId(4243), RegionFromId(284), true, gt_lvl11SlabDown01, gt_lvl11SlabUp01, true);
-    }
+    gf_NewSlabSwitch(UnitFromId(4243), RegionFromId(284), true, gt_lvl11SlabDown01, gt_lvl11SlabUp01, true);
     gf_NewStoneInlaySwitch(DoodadFromId(4240), RegionFromId(285), RegionFromId(286), gt_lvl11ButtonDown01, false, 0.1);
     UnitSetPosition(UnitFromId(3945), libNtve_gf_RandomPointBetweenPoints(PointFromId(3886), PointFromId(3887)), false);
     UnitIssueOrder(UnitFromId(3945), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(3887)), c_orderQueueReplace);
@@ -20253,13 +20243,13 @@ bool gt_initLevel20_Func(bool testConds, bool runActions) {
     gf_AddPointNameRangeToTriangleStrip(gv_currentMaxTriangleStripIndex, "lvl19NoTurnIce1_", 1, 13);
     gf_NewEmptyTriangleStripForLevel(0, RegionFromId(417));
     gf_AddPointNameRangeToTriangleStrip(gv_currentMaxTriangleStripIndex, "Point ", 1799, 1844);
-    if (gv_numOfPlayers < 3) {
+    if (gv_numOfPlayers <= 3) {
         lv_permaOn = true;
     }
     else {
     }
     gf_NewLightSwitch(gt_lvl20Switch1On, gt_lvl20Switch1Off, RegionFromId(423), true, lv_permaOn, 1.2, Color(100.0, 50.2, 0.0), 3.0, DoodadFromId(5287), null, null, null);
-    if (gv_numOfPlayers < 2) {
+    if (gv_numOfPlayers <= 3) {
         lv_permaOn = true;
     }
     else {
@@ -22228,12 +22218,7 @@ bool gt_initLevel24_Func(bool testConds, bool runActions) {
     gf_AddPointNameRangeToTriangleStrip(gv_currentMaxTriangleStripIndex, "Point ", 2245, 2285);
     gf_NewEmptyTriangleStripForLevel(5, gv_currentLevelRegion);
     gf_AddPointNameRangeToTriangleStrip(gv_currentMaxTriangleStripIndex, "Point ", 2222, 2246);
-    if (gv_numOfPlayers == 1) {
-        gf_NewSlabSwitch(UnitFromId(5683), RegionFromId(503), true, gt_lvl24SlabSwitchDown, gt_lvl24SlabSwitchUp, true);
-    }
-    else {
-        gf_NewSlabSwitch(UnitFromId(5683), RegionFromId(503), false, gt_lvl24SlabSwitchDown, gt_lvl24SlabSwitchUp, true);
-    }
+    gf_NewSlabSwitch(UnitFromId(5683), RegionFromId(503), true, gt_lvl24SlabSwitchDown, gt_lvl24SlabSwitchUp, true);
     UnitCreate(1, "RedstoneLavaCritter", 0, 15, PointFromId(1431), 180.0);
     ActorSend(libNtve_gf_MainActorofUnit(UnitLastCreated()), libNtve_gf_SetTintColor(Color(0.0, 65.1, 100.0), 2.0, 0.0));
     UnitSetPropertyFixed(UnitLastCreated(), c_unitPropMovementSpeed, 4.0);
