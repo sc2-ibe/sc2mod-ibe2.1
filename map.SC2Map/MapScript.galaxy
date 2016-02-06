@@ -13447,16 +13447,18 @@ bool gt_initLevel04_Func(bool testConds, bool runActions) {
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(1618)), c_orderQueueReplace);
     gf_CreateGreenZealotAtPoint(PointFromId(1672));
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(1673)), c_orderQueueReplace);
-    gf_CreateOrangeZealotAtPoint(PointFromId(1220));
+    
+    gf_CreateGreenZealotAtPoint(PointFromId(1220));
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(1227)), c_orderQueueReplace);
-    gf_CreateOrangeZealotAtPoint(PointFromId(1221));
+    gf_CreateGreenZealotAtPoint(PointFromId(1221));
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(1228)), c_orderQueueReplace);
-    gf_CreateOrangeZealotAtPoint(PointFromId(1222));
+    gf_CreateGreenZealotAtPoint(PointFromId(1222));
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(1229)), c_orderQueueReplace);
-    gf_CreateOrangeZealotAtPoint(PointFromId(1223));
+    gf_CreateGreenZealotAtPoint(PointFromId(1223));
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(1225)), c_orderQueueReplace);
-    gf_CreateOrangeZealotAtPoint(PointFromId(1224));
+    gf_CreateGreenZealotAtPoint(PointFromId(1224));
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(1226)), c_orderQueueReplace);
+    
     auto5BF75C87_ae = 4;
     auto5BF75C87_ai = 1;
     lv_i = 0;
@@ -13468,6 +13470,10 @@ bool gt_initLevel04_Func(bool testConds, bool runActions) {
     libNtve_gf_CreateUnitsWithDefaultFacing(1, "PickupChronoRiftCharge", 0, 0, PointFromId(1328));
     libNtve_gf_CreateUnitsWithDefaultFacing(1, "PickupChronoRiftCharge", 0, 0, PointFromId(1420));
     UnitSetPropertyFixed(UnitLastCreated(), c_unitPropHeight, 1.0);
+
+    libNtve_gf_CreateUnitsWithDefaultFacing(1, "PickupChronoRiftCharge", 0, 0, PointFromId(6548));
+    libNtve_gf_CreateUnitsWithDefaultFacing(1, "PickupChronoRiftCharge", 0, 0, PointFromId(6549));
+
     gf_initLevel04Extreme();
     UnitSetFacing(UnitFromId(1627), 0.0, 0.0);
     UnitSetFacing(UnitFromId(1628), 0.0, 0.0);
@@ -14112,6 +14118,7 @@ bool gt_lvl04Trap1_Func(bool testConds, bool runActions) {
     }
     if (gv_statusIntsForLevel[0] == 0) {
         gv_statusIntsForLevel[0] = 1;
+        Wait(0.0625 * 3, c_timeGame);
         gf_CreateLineFlame(PointFromId(1670), 180.0, 0.37, 2.5, 7.0, 1.0, 0.3125, 0.375, 0.3, RegionEntireMap(), 1.0, 1.0, 1.0);
         Wait(2.5, c_timeGame);
         gv_statusIntsForLevel[0] = 0;

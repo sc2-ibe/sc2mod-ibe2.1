@@ -495,7 +495,7 @@
     <region id="87">
         <name value="lvl04FinishRegion"/>
         <shape type="circle">
-            <center value="77.9892,146.0485"/>
+            <center value="77.989,146.1484"/>
             <radius value="1.1516"/>
         </shape>
     </region>
@@ -577,6 +577,7 @@
     <region id="89">
         <name value="lvl04Region"/>
         <color value="255,0,0,0"/>
+        <invisible/>
         <shape type="rect">
             <quad value="42.8947,128.9797,110.817,180.9794"/>
         </shape>
@@ -809,31 +810,31 @@
     <region id="104">
         <name value="lvl04TriggerFlameRegion"/>
         <shape type="circle">
-            <center value="77.5234,151.692"/>
+            <center value="77.4233,151.2915"/>
             <radius value="0.4343"/>
         </shape>
         <shape type="circle">
-            <center value="78.0302,151.4631"/>
+            <center value="77.9301,151.0627"/>
             <radius value="0.4343"/>
         </shape>
         <shape type="circle">
-            <center value="78.5305,151.2604"/>
+            <center value="78.4304,150.86"/>
             <radius value="0.4343"/>
         </shape>
         <shape type="circle">
-            <center value="79.0571,150.9597"/>
+            <center value="78.957,150.5593"/>
             <radius value="0.4343"/>
         </shape>
         <shape type="circle">
-            <center value="79.4895,150.7106"/>
+            <center value="79.3894,150.3103"/>
             <radius value="0.4343"/>
         </shape>
         <shape type="circle">
-            <center value="79.951,150.3771"/>
+            <center value="79.8508,149.9768"/>
             <radius value="0.4343"/>
         </shape>
         <shape type="circle">
-            <center value="76.6733,152.223"/>
+            <center value="76.5732,151.8225"/>
             <radius value="0.7216"/>
         </shape>
     </region>
