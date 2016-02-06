@@ -11460,40 +11460,18 @@ bool gt_initLevel02_Func(bool testConds, bool runActions) {
     gv_currentSpawnRegion = RegionFromId(34);
     gf_addFinishRegion(RegionFromId(35));
     gv_currentLevelFinishTrigger = gt_turnOffTriggersLevel02;
-    gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(29));
-    gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(19));
-    gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(15));
-    gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(18));
-    gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(21));
-    gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(26));
-    gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(22));
-    gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(25));
-    gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(28));
-    gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(30));
-    gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(32));
-    gf_NewTerrainDetectionRegionForLevel(1, RegionFromId(24));
-    gf_NewTerrainDetectionRegionForLevel(8, RegionFromId(16));
-    gf_NewTerrainDetectionRegionForLevel(8, RegionFromId(17));
-    gf_NewTerrainDetectionRegionForLevel(8, RegionFromId(27));
-    gf_NewTerrainDetectionRegionForLevel(8, RegionFromId(554));
-    if ((PlayerGroupCount(gv_currentGamePlayerGroup) > 4) && gf_difficultyIsExtreme()) {
-        gf_NewSlabSwitch(UnitFromId(406), RegionFromId(31), false, gt_lvl02SlabDown01, gt_lvl02SlabUp01, true);
-    }
-    else {
-        gf_NewSlabSwitch(UnitFromId(406), RegionFromId(31), true, gt_lvl02SlabDown01, gt_lvl02SlabUp01, true);
-    }
-    if (PlayerGroupCount(gv_currentGamePlayerGroup) <= 1) {
-        gf_NewSlabSwitch(UnitFromId(394), RegionFromId(20), true, gt_lvl02SlabDown02, gt_lvl02SlabUp02, true);
-    }
-    else {
-        gf_NewSlabSwitch(UnitFromId(394), RegionFromId(20), false, gt_lvl02SlabDown02, gt_lvl02SlabUp02, true);
-    }
+
+    gf_NewSlabSwitch(UnitFromId(406), RegionFromId(31), true, gt_lvl02SlabDown01, gt_lvl02SlabUp01, true);
+    gf_NewSlabSwitch(UnitFromId(394), RegionFromId(20), true, gt_lvl02SlabDown02, gt_lvl02SlabUp02, true);
+
     libNtve_gf_CreateUnitsWithDefaultFacing(1, "PickupChronoRiftCharge", 0, 0, PointFromId(399));
     libNtve_gf_CreateUnitsWithDefaultFacing(1, "PickupChronoRiftCharge", 0, 0, PointFromId(5820));
+    
     libNtve_gf_CreateUnitsWithDefaultFacing(1, "UrsadakCalf", 0, 15, PointFromId(403));
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(402)), c_orderQueueReplace);
-    libNtve_gf_CreateUnitsWithDefaultFacing(1, "UrsadakCalf", 0, 15, PointFromId(400));
+    libNtve_gf_CreateUnitsWithDefaultFacing(1, "UrsadakCalfSmall", 0, 15, PointFromId(400));
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(401)), c_orderQueueReplace);
+
     libNtve_gf_CreateUnitsWithDefaultFacing(1, "UrsadakCalfSmall", 0, 15, PointFromId(395));
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(398)), c_orderQueueReplace);
     libNtve_gf_CreateUnitsWithDefaultFacing(1, "UrsadakCalfSmall", 0, 15, PointFromId(396));
@@ -11503,13 +11481,16 @@ bool gt_initLevel02_Func(bool testConds, bool runActions) {
     libNtve_gf_CreateUnitsWithDefaultFacing(1, "largerpredator", 0, 15, PointFromId(405));
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(404)), c_orderQueueReplace);
     UnitSetTeamColorIndex(UnitLastCreated(), 6);
+    
     libNtve_gf_CreateUnitsWithDefaultFacing(1, "Predator", 0, 15, PointFromId(455));
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(451)), c_orderQueueReplace);
     UnitSetTeamColorIndex(UnitLastCreated(), 1);
+    
     libNtve_gf_UnitCreateFacingPoint(1, "DominionKillTeam", 0, 15, PointFromId(526), PointFromId(525));
     gv_triggeredLevelUnits[0] = UnitLastCreated();
     libNtve_gf_UnitCreateFacingPoint(1, "DominionKillTeam", 0, 15, PointFromId(527), PointFromId(528));
     gv_triggeredLevelUnits[1] = UnitLastCreated();
+    
     gf_CreateGreenZealotAtPoint(PointFromId(22));
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(373)), c_orderQueueReplace);
     gf_CreateGreenZealotAtPoint(PointFromId(363));
@@ -11783,7 +11764,7 @@ bool gt_lvl02Patrol04_Func(bool testConds, bool runActions) {
         return true;
     }
     // UnitSetPropertyFixed(EventUnit(), c_unitPropMovementSpeed, RandomFixed(5.0, 10.0));
-    if (RandomInt(1, 2) == 1) {
+    if (DistanceBetweenPoints(UnitGetPosition(EventUnit()), PointFromId(416)) < (gv_pointDistance * 2)) {
         UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(450)), c_orderQueueReplace);
         UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(476)), c_orderQueueAddToEnd);
         UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(481)), c_orderQueueAddToEnd);
@@ -12112,7 +12093,7 @@ bool gt_lvl02Catapult2_Func(bool testConds, bool runActions) {
     if (!runActions) {
         return true;
     }
-    gf_CatapultIceBaneling(UnitGetOwner(EventUnit()), 6.0, 3.0, 270.0, 1.9, false, 0.4, 0.0, false);
+    gf_CatapultIceBaneling(UnitGetOwner(EventUnit()), 9.0, 3.0, 270.0, 1.9, false, 0.4, -4.0, false);
     gf_CatapultAnimIfAlive(UnitFromId(547), 4, 3.5, EventUnit());
     return true;
 }
