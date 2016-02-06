@@ -15778,7 +15778,7 @@ bool gt_initLevel08_Func(bool testConds, bool runActions) {
         gf_addFinishRegion(RegionFromId(190));
     }
     else {
-        if (gv_numOfPlayers <= 4) {
+        if (gv_numOfPlayers <= 6) {
             ActorSend(ActorFromDoodad(DoodadFromId(2654)), "SetPosition 174.399994,141.100006,7.000000");
             ActorSend(ActorFromDoodad(DoodadFromId(2654)), "SetScale 0.500000,0.500000,1.000000");
             ActorSend(ActorFromDoodad(DoodadFromId(2653)), "Destroy Immediate");
