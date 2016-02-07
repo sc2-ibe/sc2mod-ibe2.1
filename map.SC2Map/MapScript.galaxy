@@ -6,8 +6,8 @@ include "TriggerLibs/SwarmCampaignDataHelperLib"
 const int SURFACE_NORMAL_ICE = 0;
 const int SURFACE_STRAIGHT_ICE = 1;
 const int SURFACE_REVERSE_ICE = 2;
-const int SURFACE_SUPER_FAST_ICE = 5;
-const int SURFACE_SUPER_REV_FAST_ICE = 4;
+// const int SURFACE_SUPER_FAST_ICE = 5;
+// const int SURFACE_SUPER_REV_FAST_ICE = 4;
 const int SURFACE_LAND = 3;
 
 include "TextureMap"
@@ -95,7 +95,7 @@ const int gv_MAX_PORTAL_INDEX = 20;
 const int gv_MAX_STONE_INLAY_SWITCH_INDEX = 9;
 const int gv_MAX_LIGHT_SWITCH_INDEX = 20;
 const fixed gv_iceBanelingSpeedOnIceEst = 4.6;
-const fixed gv_SUPER_ICE_FACTOR = 2.4;
+const fixed gv_SUPER_ICE_FACTOR = 2.0;
 const fixed gv_ICE_DECELERATION_FROM_SUPER = 0.1;
 const fixed gv_reviveCircleRescueRadius = 1.075;
 const fixed gv_reviveCircleRescueWithTorusRadius = 1.2;
@@ -4592,12 +4592,12 @@ void gf_slideN(int lp_player, fixed lp_moveFactor, fixed lp_turnTime) {
         gf_evaluatePositionN(lv_n);
         if ((gv_lastTerrainTypeOn[lv_n] != 5) && (gv_lastTerrainTypeOn[lv_n] != 4)) {
             if ((lv_prevTerrainType == 5) || (lv_prevTerrainType == 4)) {
-                gv_skidSpeed[lv_n] = lv_moveOffset * gv_superFactor[lv_n];
+                // gv_skidSpeed[lv_n] = lv_moveOffset * gv_superFactor[lv_n];
             }
             else {
             }
             if (gv_superFactor[lv_n] > 1) {
-                gv_superFactor[lv_n] = libNtve_gf_ArithmeticRealClamp(gv_superFactor[lv_n] - gv_ICE_DECELERATION_FROM_SUPER, 1.0, gv_SUPER_ICE_FACTOR);
+                // gv_superFactor[lv_n] = libNtve_gf_ArithmeticRealClamp(gv_superFactor[lv_n] - gv_ICE_DECELERATION_FROM_SUPER, 1.0, gv_SUPER_ICE_FACTOR);
                 lv_moveOffset = lv_moveOffset * gv_superFactor[lv_n];
             }
             else {
@@ -18451,7 +18451,7 @@ bool gt_initLevel14_Func(bool testConds, bool runActions) {
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4624)), c_orderQueueAddToEnd);
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4625)), c_orderQueueAddToEnd);
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4621)), c_orderQueueAddToEnd);
-    UnitCreate(1, "UrsadakMaleExotic", 0, 15, PointFromId(4361), 90.0);
+    UnitCreate(1, "UrsadakCalf", 0, 15, PointFromId(4361), 90.0);
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4360)), c_orderQueueReplace);
     UnitCreate(1, "UrsadakCalf", 0, 15, PointFromId(4365), 90.0);
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4364)), c_orderQueueReplace);
@@ -18596,13 +18596,10 @@ bool gt_initLevel15_Func(bool testConds, bool runActions) {
     gv_randomIntsForLevel[0] = RandomInt(0, 1);
     gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(315));
     gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(322));
-    gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(320));
     gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(332));
     gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(326));
-    gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(316));
     gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(324));
     gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(325));
-    gf_NewTerrainDetectionRegionForLevel(1, RegionFromId(319));
     gf_NewTerrainDetectionRegionForLevel(1, RegionFromId(321));
     gf_NewTerrainDetectionRegionForLevel(8, RegionFromId(317));
     gf_NewTerrainDetectionRegionForLevel(2, RegionFromId(323));
@@ -18721,8 +18718,6 @@ bool gt_initLevel15_Func(bool testConds, bool runActions) {
     UnitSetFacing(UnitFromId(4653), 0.0, 0.0);
     UnitSetFacing(UnitFromId(4655), 0.0, 0.0);
     UnitSetFacing(UnitFromId(4654), 0.0, 0.0);
-    UnitSetFacing(UnitFromId(4650), 315.0, 0.0);
-    UnitSetFacing(UnitFromId(4665), 0.0, 0.0);
     UnitSetPropertyFixed(UnitFromId(4654), c_unitPropMovementSpeed, 2.7);
     UnitSetPropertyFixed(UnitFromId(4655), c_unitPropMovementSpeed, 3.2);
     if (gv_randomIntsForLevel[0] == 1) {
@@ -18734,6 +18729,7 @@ bool gt_initLevel15_Func(bool testConds, bool runActions) {
         UnitIssueOrder(UnitFromId(4654), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4659)), c_orderQueueReplace);
     }
     libNtve_gf_CreateUnitsWithDefaultFacing(1, "PickupChronoRiftCharge", 0, 0, PointFromId(4648));
+    libNtve_gf_CreateUnitsWithDefaultFacing(1, "PickupChronoRiftCharge", 0, 0, PointFromId(2763));
     UnitSetFacing(UnitFromId(4649), 270.0, 0.0);
     gf_setTriggersOnOrOffLevel15(true);
     gv_currentLevelExtraPeriodicTrigger = gt_lvl15ExtraPeriodic;
