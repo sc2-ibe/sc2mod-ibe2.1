@@ -1,4 +1,4 @@
-Abil/EditorPrefix/PowerBoost=Marine -
+﻿Abil/EditorPrefix/PowerBoost=Marine -
 Abil/EditorPrefix/attackGround=Hammer - 
 Abil/EditorSuffix/PowerBoost=
 Abil/EditorSuffix/attack2=
@@ -15,6 +15,7 @@ Actor/Name/Beacon_Protoss2=Beacon_Protoss (Unnamed) Copy
 Actor/Name/Beacon_ZergSmall2=Beacon_ZergSmall (Unnamed) Copy
 Actor/Name/BlinkOriginModel2=Blink Origin Model Copy
 Actor/Name/BlinkStopSound2=Blink Stop Sound Copy
+Actor/Name/CreatureWarmupNotify=Creature Warmup Notify
 Actor/Name/DarkTemplarNoAttack=Dark Templar NoAttack
 Actor/Name/FlamePipeShooterDouble=FlamePipeShooterDouble
 Actor/Name/ForceFieldWallHorizLONG=Force Field WallHorizLONG

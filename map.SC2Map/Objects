@@ -352,7 +352,6 @@
     </ObjectUnit>
     <ObjectUnit Id="1627" Position="96.5,166.5,0" Scale="1,1,1" UnitType="Marine2"/>
     <ObjectUnit Id="1628" Position="87.5,166.5,0" Scale="1,1,1" UnitType="Marine2"/>
-    <ObjectUnit Id="2763" Position="182.0097,192.4792,0" Scale="1,1,1" UnitType="Marine2"/>
     <ObjectUnit Id="4649" Position="76.5,113.5,0" Scale="1,1,1" UnitType="Marine2"/>
     <ObjectUnit Id="4650" Position="83,113.5,0" Scale="1,1,1" UnitType="Marine2"/>
     <ObjectUnit Id="4653" Position="74,107.5,0" Scale="1,1,1" UnitType="Marine2"/>
@@ -622,7 +621,6 @@
     <ObjectUnit Id="2333" Position="115.3098,121.73,0" Rotation="3.1413" Scale="1,1,1" UnitType="catapult122"/>
     <ObjectUnit Id="2446" Position="165.6018,150.4018,0" Rotation="0.7851" Scale="1,1,1" UnitType="catapult122"/>
     <ObjectUnit Id="2454" Position="167.7475,143.2197,0" Rotation="4.7121" Scale="1,1,1" UnitType="catapult122"/>
-    <ObjectUnit Id="3147" Position="11.0998,82.49,0" Rotation="0.7851" Scale="1,1,1" UnitType="catapult122"/>
     <ObjectUnit Id="4920" Position="91.39,26.3198,0" Rotation="4.1635" Scale="1,1,1" UnitType="catapult122">
         <Flag Index="ForcePlacement" Value="1"/>
     </ObjectUnit>
@@ -9111,7 +9109,7 @@
     <ObjectPoint Id="1708" Position="168.8652,214.1718,0" Scale="1,1,1" Type="Normal" Name="Point 753" Color="0,0,0,0"/>
     <ObjectPoint Id="1709" Position="169.942,213.4875,0" Scale="1,1,1" Type="Normal" Name="Point 754" Color="0,0,0,0"/>
     <ObjectPoint Id="1710" Position="169.782,208.6706,0" Scale="1,1,1" Type="Normal" Name="Point 755" Color="0,0,0,0"/>
-    <ObjectPoint Id="1711" Position="167.4687,206.238,0" Scale="1,1,1" Type="Normal" Name="Point 756" Color="0,0,0,0"/>
+    <ObjectPoint Id="1711" Position="195.6293,209.5283,0" Scale="1,1,1" Type="Normal" Name="Point 756" Color="0,0,0,0"/>
     <ObjectPoint Id="1712" Position="166.343,198.4553,0" Scale="1,1,1" Type="Normal" Name="lvl09Patrol04_p2" Color="0,0,0,0"/>
     <ObjectPoint Id="1713" Position="165.0002,198.5844,0" Scale="1,1,1" Type="Normal" Name="lvl09Patrol04_p3" Color="0,0,0,0"/>
     <ObjectPoint Id="1714" Position="163.9138,199.2214,0" Scale="1,1,1" Type="Normal" Name="lvl09Patrol04_p4" Color="0,0,0,0"/>
@@ -10697,12 +10695,12 @@
     <ObjectPoint Id="3114" Position="176.5622,219.8664,0" Scale="1,1,1" Type="Normal" Name="lvl09TS_01_56" Color="0,0,0,0">
         <Flag Index="PointHidden" Value="1"/>
     </ObjectPoint>
-    <ObjectPoint Id="3116" Position="181.9965,190.848,0" Scale="1,1,1" Type="Normal" Name="Point 1323" Color="0,0,0,0"/>
+    <ObjectPoint Id="3116" Position="186.49,194.7421,0" Scale="1,1,1" Type="Normal" Name="Point 1323" Color="0,0,0,0"/>
     <ObjectPoint Id="3117" Position="175.0871,221.709,0" Scale="1,1,1" Type="Normal" Name="Point 1325" Color="0,0,0,0"/>
-    <ObjectPoint Id="3118" Position="176.2612,190.8725,0" Scale="1,1,1" Type="Normal" Name="Point 1324" Color="0,0,0,0"/>
-    <ObjectPoint Id="3119" Position="176.278,195.017,0" Scale="1,1,1" Type="Normal" Name="Point 1326" Color="0,0,0,0"/>
-    <ObjectPoint Id="3120" Position="193.6513,190.7902,0" Scale="1,1,1" Type="Normal" Name="Point 1327" Color="0,0,0,0"/>
-    <ObjectPoint Id="3121" Position="193.625,195.0085,0" Scale="1,1,1" Type="Normal" Name="Point 1328" Color="0,0,0,0"/>
+    <ObjectPoint Id="3118" Position="181.5517,190.8725,0" Scale="1,1,1" Type="Normal" Name="Point 1324" Color="0,0,0,0"/>
+    <ObjectPoint Id="3119" Position="181.5686,195.017,0" Scale="1,1,1" Type="Normal" Name="Point 1326" Color="0,0,0,0"/>
+    <ObjectPoint Id="3120" Position="191.349,190.7902,0" Scale="1,1,1" Type="Normal" Name="Point 1327" Color="0,0,0,0"/>
+    <ObjectPoint Id="3121" Position="191.3227,195.0085,0" Scale="1,1,1" Type="Normal" Name="Point 1328" Color="0,0,0,0"/>
     <ObjectPoint Id="3128" Position="189.7268,221.9714,0" Scale="1,1,1" Type="Normal" Name="Point 1331" Color="0,0,0,0"/>
     <ObjectPoint Id="3131" Position="101.8623,52.7287,0" Scale="1,1,1" Type="Normal" Name="Point 2300" Color="0,0,0,0"/>
     <ObjectPoint Id="3132" Position="13.267,162.7172,0" Scale="1,1,1" Type="Normal" Name="Point 1332" Color="0,0,0,0"/>
@@ -12372,8 +12370,6 @@
     <ObjectPoint Id="3880" Position="34.4892,71.9235,0" Scale="1,1,1" Type="Normal" Name="Point 1386" Color="0,0,0,0"/>
     <ObjectPoint Id="3881" Position="41.2045,88.5664,0" Scale="1,1,1" Type="Normal" Name="Point 1387" Color="0,0,0,0"/>
     <ObjectPoint Id="3882" Position="50.814,83.789,0" Scale="1,1,1" Type="Normal" Name="Point 1388" Color="0,0,0,0"/>
-    <ObjectPoint Id="3883" Position="13.2587,87.9414,0" Scale="1,1,1" Type="Normal" Name="Point 1389" Color="0,0,0,0"/>
-    <ObjectPoint Id="3884" Position="6.938,81.4758,0" Scale="1,1,1" Type="Normal" Name="Point 1390" Color="0,0,0,0"/>
     <ObjectPoint Id="3886" Position="13,150,0" Scale="1,1,1" Type="Normal" Name="Point 1391" Color="0,0,0,0"/>
     <ObjectPoint Id="3887" Position="23,150,0" Scale="1,1,1" Type="Normal" Name="Point 1392" Color="0,0,0,0"/>
     <ObjectPoint Id="3888" Position="16.4,160.1997,0" Scale="1,1,1" Type="Normal" Name="Point 1393" Color="0,0,0,0"/>
@@ -13997,7 +13993,7 @@
     <ObjectPoint Id="5878" Position="81.5,9.5,0" Scale="1,1,1" Type="Normal" Name="lvl23Attck4" Color="0,0,0,0"/>
     <ObjectPoint Id="5879" Position="79.9965,57.7336,0" Scale="1,1,1" Type="Normal" Name="lvl21Cata03Dest" Color="0,0,0,0"/>
     <ObjectPoint Id="5880" Position="67.5732,57.4155,0" Scale="1,1,1" Type="Normal" Name="lvl21Cata1Dest" Color="0,0,0,0"/>
-    <ObjectPoint Id="5882" Position="30.8078,107.5332,0" Scale="1,1,1" Type="Normal" Name="Point 2336" Color="0,0,0,0"/>
+    <ObjectPoint Id="5882" Position="19.9643,94.3586,0" Scale="1,1,1" Type="Normal" Name="Point 2336" Color="0,0,0,0"/>
     <ObjectPoint Id="5883" Position="97.8312,44.9316,0" Scale="1,1,1" Type="Normal" Name="Point 2338" Color="0,0,0,0"/>
     <ObjectPoint Id="5884" Position="97.4465,46.3266,0" Scale="1,1,1" Type="Normal" Name="Point 2339" Color="0,0,0,0"/>
     <ObjectPoint Id="5885" Position="97.5483,47.469,0" Scale="1,1,1" Type="Normal" Name="Point 2340" Color="0,0,0,0"/>
@@ -14592,14 +14588,14 @@
         <CameraValue Index="FocalDepth" Value="8"/>
         <CameraValue Index="FalloffEnd" Value="8"/>
     </ObjectCamera>
-    <ObjectCamera Id="6528" Position="53.7148,104.555,0" Rotation="2.2456" Scale="1,1,1" Name="lvl15Camera1243" Color="0,0,0,0" CameraTarget="53.7148,104.555">
+    <ObjectCamera Id="6528" Position="53.7148,104.555,0" Rotation="2.2453" Scale="1,1,1" Name="lvl15Camera1243" Color="0,0,0,0" CameraTarget="53.7148,104.555">
         <CameraValue Index="FieldOfView" Value="27.7998"/>
         <CameraValue Index="NearClip" Value="0.0998"/>
         <CameraValue Index="FarClip" Value="600"/>
         <CameraValue Index="ShadowClip" Value="75"/>
         <CameraValue Index="Distance" Value="13.1083"/>
         <CameraValue Index="Pitch" Value="70.5412"/>
-        <CameraValue Index="Yaw" Value="128.6774"/>
+        <CameraValue Index="Yaw" Value="128.6635"/>
         <CameraValue Index="FocalDepth" Value="8"/>
         <CameraValue Index="FalloffEnd" Value="8"/>
     </ObjectCamera>
