@@ -11403,15 +11403,19 @@ bool gt_lvl01attackGround_2_Func(bool testConds, bool runActions) {
         return true;
     }
     gf_CreateLineFlame(PointFromId(317), 90.0, 0.35, 1.5, 7.0, 1.4, 0.3125, 0.375, 0.3, null, 1.0, 1.0, 1.0);
-    Wait(2.7, c_timeGame);
+    Wait(2.8, c_timeGame);
     gf_CreateLineFlame(PointFromId(318), 270.0, 0.35, 1.2, 7.0, 1.4, 0.3125, 0.375, 0.3, null, 1.0, 1.0, 1.0);
+    Wait(2.8, c_timeGame);
+    Wait(0.2, c_timeGame);
+    gf_CreateLineFlame(PointFromId(318), 270.0, 0.35, 1.2, 7.0, 0.8, 0.3125, 0.375, 0.3, null, 1.0, 1.0, 1.0);
+    gf_CreateLineFlame(PointFromId(317), 90.0, 0.35, 1.5, 7.0, 0.8, 0.3125, 0.375, 0.3, null, 1.0, 1.0, 1.0);
     return true;
 }
 
 void gt_lvl01attackGround_2_Init() {
     gt_lvl01attackGround_2 = TriggerCreate("gt_lvl01attackGround_2_Func");
     TriggerEnable(gt_lvl01attackGround_2, false);
-    TriggerAddEventTimePeriodic(gt_lvl01attackGround_2, 5.4, c_timeGame);
+    TriggerAddEventTimePeriodic(gt_lvl01attackGround_2, 7.8, c_timeGame);
 }
 
 bool gt_crazyZealotLevel01_Func(bool testConds, bool runActions) {
@@ -11469,7 +11473,13 @@ bool gt_turnOffTriggersLevel01_Func(bool testConds, bool runActions) {
     TriggerStop(gt_lvl01attackGround);
     TriggerEnable(gt_crazyZealotLevel01, lv_onORoff);
     TriggerEnable(gt_lvl01attackGround, lv_onORoff);
-    TriggerEnable(gt_lvl01attackGround_2, lv_onORoff);
+    if (lv_onORoff) {
+        gt_lvl01attackGround_2_Init();
+        TriggerExecute(gt_lvl01attackGround_2, true, false);
+    }
+    else {
+        TriggerDestroy(gt_lvl01attackGround_2);
+    }
     return true;
 }
 
@@ -15772,25 +15782,32 @@ bool gt_initLevel08_Func(bool testConds, bool runActions) {
     }
     gv_currentLevelRegion = RegionFromId(183);
     gv_currentSpawnRegion = RegionFromId(177);
-    if (gv_numOfPlayers >= 8) {
-        ActorSend(ActorFromDoodad(DoodadFromId(2653)), "Destroy Immediate");
-        gf_addFinishRegion(RegionFromId(189));
-        gf_addFinishRegion(RegionFromId(190));
-    }
-    else {
-        if (gv_numOfPlayers <= 6) {
-            ActorSend(ActorFromDoodad(DoodadFromId(2654)), "SetPosition 174.399994,141.100006,7.000000");
-            ActorSend(ActorFromDoodad(DoodadFromId(2654)), "SetScale 0.500000,0.500000,1.000000");
-            ActorSend(ActorFromDoodad(DoodadFromId(2653)), "Destroy Immediate");
-            ActorSend(ActorFromDoodad(DoodadFromId(2444)), "Destroy Immediate");
-            gf_addFinishRegion(RegionFromId(571));
-        }
-        else {
-            gf_addFinishRegion(RegionFromId(188));
-            gf_addFinishRegion(RegionFromId(189));
-            gf_addFinishRegion(RegionFromId(190));
-        }
-    }
+    // if (gv_numOfPlayers >= 8) {
+    //     ActorSend(ActorFromDoodad(DoodadFromId(2653)), "Destroy Immediate");
+    //     gf_addFinishRegion(RegionFromId(189));
+    //     gf_addFinishRegion(RegionFromId(190));
+    // }
+    // else {
+    //     if (gv_numOfPlayers <= 6) {
+    //         ActorSend(ActorFromDoodad(DoodadFromId(2654)), "SetPosition 174.399994,141.100006,7.000000");
+    //         ActorSend(ActorFromDoodad(DoodadFromId(2654)), "SetScale 0.500000,0.500000,1.000000");
+    //         ActorSend(ActorFromDoodad(DoodadFromId(2653)), "Destroy Immediate");
+    //         ActorSend(ActorFromDoodad(DoodadFromId(2444)), "Destroy Immediate");
+    //         gf_addFinishRegion(RegionFromId(571));
+    //     }
+    //     else {
+    //         gf_addFinishRegion(RegionFromId(188));
+    //         gf_addFinishRegion(RegionFromId(189));
+    //         gf_addFinishRegion(RegionFromId(190));
+    //     }
+    // }
+    
+    ActorSend(ActorFromDoodad(DoodadFromId(2654)), "SetPosition 174.399994,141.100006,7.000000");
+    ActorSend(ActorFromDoodad(DoodadFromId(2654)), "SetScale 0.500000,0.500000,1.000000");
+    ActorSend(ActorFromDoodad(DoodadFromId(2653)), "Destroy Immediate");
+    ActorSend(ActorFromDoodad(DoodadFromId(2444)), "Destroy Immediate");
+    gf_addFinishRegion(RegionFromId(571));
+
     gv_currentLevelFinishTrigger = gt_finishTriggerLVL08;
     gv_randomIntsForLevel[0] = RandomInt(0, 1);
     gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(176));
