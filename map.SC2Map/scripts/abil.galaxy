@@ -1,0 +1,109 @@
+
+void ab_init() {
+    TriggerAddEventUnitAbility(TriggerCreate("ab_onAbilityShade"), null, AbilityCommand("Shade", 0), c_unitAbilStageComplete, true);
+    TriggerAddEventUnitAbility(TriggerCreate("ab_onAbilityShadeSelfKill"), null, AbilityCommand("ShadeSelfKill", 0), c_unitAbilStageComplete, true);
+    TriggerAddEventUnitAbility(TriggerCreate("ab_onAbilityShadeUse"), null, AbilityCommand("ShadeUse", 0), c_unitAbilStageComplete, true);
+}
+
+void ab_shadeRemove(unit shadeUnit) {
+    UnitAbilityShow(gv_slideHeroes[UnitGetOwner(shadeUnit)], "ShadeUse", false);
+    UnitAbilityShow(gv_slideHeroes[UnitGetOwner(shadeUnit)], "Shade", true);
+    UnitRemove(shadeUnit);
+    gv_slideShades[UnitGetOwner(shadeUnit)] = null;
+}
+
+bool ab_onAbilityShade(bool testConds, bool runActions) {
+    int lv_n;
+
+    lv_n = UnitGetOwner(EventUnit());
+
+    UnitCreate(
+        1,
+        "IceBanelingShadow",
+        c_unitCreateIgnorePlacement,
+        UnitGetOwner(EventUnit()),
+        UnitGetPosition(EventUnit()),
+        UnitGetFacing(EventUnit())
+    );
+    UnitSetState(UnitLastCreated(), c_unitStateSelectable, false);
+    UnitSetState(UnitLastCreated(), c_unitStateRadarable, false);
+    UnitSetState(UnitLastCreated(), c_unitStateInvulnerable, true);
+    UnitSetHeight(UnitLastCreated(), UnitGetHeight(gv_slideHeroes[lv_n]), 0.0625);
+    UnitIssueOrder(UnitLastCreated(), Order(AbilityCommand("ShadeSelfKill", 0)), c_orderQueueReplace);
+    // UnitSetCustomValue(UnitLastCreated(), UNIT_CUSTOM_SHADE_ANGLE, UnitGetFacing(gv_slideFacings[UnitGetOwner(EventUnit())]));
+    gv_slideShades[UnitGetOwner(EventUnit())] = UnitLastCreated();
+
+    UnitAbilityShow(EventUnit(), "ShadeUse", true);
+    UnitAbilityShow(EventUnit(), "Shade", false);
+    // UnitSetState(UnitLastCreated(), c_unitStatePaused, true);
+
+    gv_shadeSnapshot[lv_n].lv_skidSpeed = gv_skidSpeed[lv_n];
+    gv_shadeSnapshot[lv_n].lv_superFactor = gv_superFactor[lv_n];
+    gv_shadeSnapshot[lv_n].lv_pos = UnitGetPosition(gv_slideHeroes[lv_n]);
+    // if (gv_forceInFlightStatusOfBackInTimeFrameToFalse[lv_n] == true) {
+    //     gv_shadeSnapshot[lv_n].lv_inFlight = false;
+    // }
+    // else {
+    //     gv_shadeSnapshot[lv_n].lv_inFlight = gv_inFlight[lv_n];
+    // }
+    gv_shadeSnapshot[lv_n].lv_inFlight = gv_inFlight[lv_n];
+    gv_shadeSnapshot[lv_n].lv_height = UnitGetHeight(gv_slideHeroes[lv_n]);
+    gv_shadeSnapshot[lv_n].lv_facing = UnitGetFacing(gv_slideHeroes[lv_n]);
+    gv_shadeSnapshot[lv_n].lv_slideFacing = UnitGetFacing(gv_slideFacings[lv_n]);
+
+    return true;
+}
+
+bool ab_onAbilityShadeSelfKill(bool testConds, bool runActions) {
+    ab_shadeRemove(EventUnit());
+
+    libNtve_gf_CreateModelAtPoint("HybridDAttackImpact", libNtve_gf_PointWithZOffset(UnitGetPosition(EventUnit()), 0.3));
+    libNtve_gf_KillModel(libNtve_gf_ActorLastCreated());
+
+    return true;
+}
+
+bool ab_onAbilityShadeUse(bool testConds, bool runActions) {
+    fixed fakeFacing;
+    int lv_n;
+
+    // ab_shadeRemove(gv_slideShades[UnitGetOwner(EventUnit())]);
+    fakeFacing = UnitGetFacing(gv_slideShades[UnitGetOwner(EventUnit())]);
+    lv_n = UnitGetOwner(EventUnit());
+    
+    if (DistanceBetweenPoints(UnitGetPosition(gv_slideHeroes[lv_n]), gv_shadeSnapshot[lv_n].lv_pos) >= 5.0) {
+        UnitSetPosition(gv_slideHeroes[lv_n], gv_shadeSnapshot[lv_n].lv_pos, false);
+    }
+    else {
+        UnitSetPosition(gv_slideHeroes[lv_n], gv_shadeSnapshot[lv_n].lv_pos, true);
+    }
+    UnitSetHeight(gv_slideHeroes[lv_n], gv_shadeSnapshot[lv_n].lv_height, 0.0625);
+    UnitSetFacing(gv_slideHeroes[lv_n], gv_shadeSnapshot[lv_n].lv_facing, 0.0625);
+    // if (gv_iceBanelingTimeShadow[lv_n] != null) {
+    //     UnitRemove(gv_iceBanelingTimeShadow[lv_n]);
+    // }
+    ab_shadeRemove(gv_slideShades[lv_n]);
+
+    // if ((gv_shadeSnapshot[lv_n].lv_inFlight) == false) {
+    gv_lastTerrainTypeOn[lv_n] = 1;
+    gv_skidSpeed[lv_n] = gv_shadeSnapshot[lv_n].lv_skidSpeed;
+    gv_superFactor[lv_n] = gv_shadeSnapshot[lv_n].lv_superFactor;
+    gv_inFlight[lv_n] = false;
+    // gv_inFlight[lv_n] = gv_shadeSnapshot[lv_n].lv_inFlight;
+    UnitSetFacing(gv_slideFacings[lv_n], gv_shadeSnapshot[lv_n].lv_slideFacing, 0.0);
+    libNtve_gf_MakeUnitUncommandable(gv_slideHeroes[lv_n], false);
+    libNtve_gf_MakeUnitInvulnerable(gv_slideHeroes[lv_n], false);
+    // }
+    // else {
+    //     gv_inFlight[lv_n] = true;
+    //     gv_followFlight[lv_n] = true;
+    //     // gv_resumeCatapultFromBackInTime[lv_n] = true;
+    // }
+
+    UnitSetFacing(EventUnit(), fakeFacing, 0.0);
+
+    SoundPlayAtPoint(SoundLink("PortalWarpOneWayArrive", -1), PlayerGroupAll(), UnitGetPosition(EventUnit()), 0.3, 170.0, 0.0);
+    libNtve_gf_CreateActorAtPoint("ShadeImpact", UnitGetPosition(EventUnit()));
+
+    return true;
+}

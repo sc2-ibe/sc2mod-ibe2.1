@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="us-ascii"?>
 <Catalog>
+    <CButton id="Shade">
+        <Icon value="Assets\Textures\btn-ability-kerrigan-vespeneefficiency.dds"/>
+    </CButton>
+    <CButton id="ShadeUse">
+        <Icon value="Assets\Textures\btn-ability-zerg-siphon.dds"/>
+    </CButton>
     <CButton id="ART">
         <Icon value="Assets\Textures\btn-research-terran-orbitalstrikerally.dds"/>
         <AlertIcon value="Assets\Textures\btn-research-terran-orbitalstrikerally.dds"/>

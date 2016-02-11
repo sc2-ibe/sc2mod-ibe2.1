@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="us-ascii"?>
 <Catalog>
+    <CActorModel id="ShadeImpact" parent="ModelAnimationStyleOneShotNoOrphan">
+        <EditorCategories value=""/>
+        <Model value="MindBoltImpact"/>
+    </CActorModel>
     <CActorModel id="250mmStrikeCannonsImpact">
         <Scale value="0.250000"/>
     </CActorModel>
@@ -225,6 +229,18 @@
         <On index="70" removed="1"/>
         <Model value="Invisible"/>
         <HighlightTooltip value="Unit/Name/Baneling2"/>
+    </CActorUnit>
+    <CActorUnit id="BanelingShadow" parent="Baneling" unitName="IceBanelingShadow">
+        <On index="0" Terms="UnitBirth.IceBanelingShadow"/>
+        <On index="1" Terms="UnitBirth.IceBanelingShadow"/>
+        <On index="2" Terms="UnitRevive.IceBanelingShadow"/>
+        <On index="3" Terms="UnitRevive.IceBanelingShadow"/>
+        <On index="4" Terms="UnitConstruction.IceBanelingShadow"/>
+        <On index="5" Terms="UnitConstruction.IceBanelingShadow"/>
+        <On index="71" Terms="ActorCreation" Target="" Send="SetTintColor {31,87,139 2.000000}"/>
+        <On Terms="ActorCreation" Send="SetOpacity 0.600000"/>
+        <HighlightTooltip value="Unit/Name/IceBanelingShadow"/>
+        <StatusBarFlags index="Progress" value="1"/>
     </CActorUnit>
     <CActorModel id="CreatureWarmupNotify" parent="ModelAnimationStyleOneShot">
         <EditorCategories value=""/>

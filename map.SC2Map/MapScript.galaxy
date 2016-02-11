@@ -391,6 +391,7 @@ unit[2] gv_petKaraks;
 gs_teamVictoryStats gv_TeamVictoryStatsCurrent;
 unit[gv__MAX_PLAYERS + 1] gv_slideHeroes;
 unit[gv__MAX_PLAYERS + 1] gv_slideFacings;
+unit[gv__MAX_PLAYERS + 1] gv_slideShades;
 unit[gv__MAX_PLAYERS + 1] gv_iceBanelingTimeShadow;
 fixed[gv__MAX_PLAYERS + 1] gv_groundHeight;
 unit[gv__MAX_PLAYERS + 1] gv_reviveCircles;
@@ -479,6 +480,7 @@ int[gv__MAX_PLAYERS + 1][201] gv_teamSortedIndexes;
 
 include "scripts/header"
 include "scripts/level"
+include "scripts/abil"
 
 // 
 
@@ -3097,7 +3099,9 @@ void gf_initSelectDifficultyDialog() {
     libNtve_gf_SetDialogItemColor(DialogControlLastCreated(), Color(100, 100, 100), PlayerGroupAll());
     libNtve_gf_SetDialogItemDesaturated(DialogControlLastCreated(), true, PlayerGroupAll());
     TextExpressionSetToken("Param/Expression/36726967", "A", StringExternal("Param/Value/A6825BB7"));
-    libNtve_gf_CreateDialogItemButton(DialogLastCreated(), 170, 80, c_anchorCenter, 0 - lv_XoffsetFromCentre, 50, TextExpressionAssemble("Param/Expression/36726967"), StringExternal("Param/Value/CE76C7F1"), "");
+    // libNtve_gf_CreateDialogItemButton(DialogLastCreated(), 170, 80, c_anchorCenter, 0 - lv_XoffsetFromCentre, 50, TextExpressionAssemble("Param/Expression/36726967"), StringExternal("Param/Value/CE76C7F1"), "");
+    libNtve_gf_CreateDialogItemButton(DialogLastCreated(), 170, 80, c_anchorCenter, 0 - lv_XoffsetFromCentre, 50, StringToText("Currently disabled - requires fixing."), StringExternal("Param/Value/CE76C7F1"), "");
+    DialogControlSetEnabled(DialogControlLastCreated(), PlayerGroupAll(), false);
     gv_difficultyVoteButtons[1] = DialogControlLastCreated();
     libNtve_gf_SetDialogItemColor(DialogControlLastCreated(), Color(100, 100, 100), PlayerGroupAll());
     libNtve_gf_SetDialogItemDesaturated(DialogControlLastCreated(), true, PlayerGroupAll());
@@ -3605,12 +3609,22 @@ void gf_RemoveAllTempUnitsInEntireMap() {
         UnitRemove(UnitGroupLoopCurrent());
     }
     UnitGroupLoopEnd();
+    
     UnitGroupLoopBegin(UnitGroup("IceBanelingTimeShadow", c_playerAny, RegionEntireMap(), UnitFilter(0, 0, 0, 0), 0));
     for (; !(UnitGroupLoopDone()); UnitGroupLoopStep()) {
         gv_iceBanelingTimeShadow[UnitGetOwner(UnitGroupLoopCurrent())] = null;
         UnitRemove(UnitGroupLoopCurrent());
     }
     UnitGroupLoopEnd();
+    
+    UnitGroupLoopBegin(UnitGroup("IceBanelingShadow", c_playerAny, RegionEntireMap(), UnitFilter(0, 0, 0, 0), 0));
+    for (; !(UnitGroupLoopDone()); UnitGroupLoopStep()) {
+        gv_slideShades[UnitGetOwner(UnitGroupLoopCurrent())] = null;
+        // UnitRemove(UnitGroupLoopCurrent());
+        ab_shadeRemove(UnitGroupLoopCurrent());
+    }
+    UnitGroupLoopEnd();
+    
     UnitGroupLoopBegin(UnitGroup("Beacon_ZergSmall2", c_playerAny, RegionEntireMap(), UnitFilter(0, 0, 0, 0), 0));
     for (; !(UnitGroupLoopDone()); UnitGroupLoopStep()) {
         gv_reviveCircles[UnitGetOwner(UnitGroupLoopCurrent())] = null;
@@ -8546,6 +8560,15 @@ bool gt_initSlideHeroes_Func(bool testConds, bool runActions) {
         lv_n = PlayerGroupPlayer(auto80BBDF49_g, auto80BBDF49_p);
         libNtve_gf_CreateUnitsWithDefaultFacing(1, "IceBaneling", c_unitCreateIgnorePlacement, lv_n, RegionRandomPoint(RegionFromId(2)));
         UnitSetInfoTip(UnitLastCreated(), TextWithColor(PlayerName(lv_n), libNtve_gf_ConvertPlayerColorToColor(PlayerGetColorIndex(lv_n, false))));
+        if (!GameIsOnline()) {
+            UnitSetPropertyFixed(
+                UnitLastCreated(),
+                c_unitPropLevel,
+                20
+            );
+        }
+        UnitAbilityShow(UnitLastCreated(), "ShadeUse", false);
+
         UnitControlGroupAddUnits(lv_n, 1, UnitLastCreatedGroup());
         UnitControlGroupAddUnits(lv_n, 2, UnitLastCreatedGroup());
         UnitControlGroupAddUnits(lv_n, 3, UnitLastCreatedGroup());
@@ -23423,6 +23446,12 @@ bool gt_onDeath_Func(bool testConds, bool runActions) {
     }
     else {
     }
+
+    if (gv_slideShades[lv_n] != null) {
+        ab_shadeRemove(gv_slideShades[lv_n]);
+        gv_slideShades[lv_n] = null;
+    }
+
     if (EventUnit() == gv_slideHeroes[lv_n]) {
         if (gv_advancedRevivingOn[lv_n] == true) {
             gv_advancedRevivingOn[lv_n] = false;
@@ -24453,5 +24482,6 @@ void InitMap() {
     lxe1RKf();
     initTextureMap();
     lv_init();
+    ab_init();
 }
 

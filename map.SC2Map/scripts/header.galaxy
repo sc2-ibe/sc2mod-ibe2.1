@@ -7,3 +7,18 @@ struct LEVEL_INFO {
 
 const int MAX_LEVELS = gv_totalNumOfLevels;
 LEVEL_INFO[MAX_LEVELS + 1] lv_info;
+
+// 
+
+struct SHADE_SNAPSHOT {
+    fixed lv_facing;
+    fixed lv_slideFacing;
+    point lv_pos;
+    fixed lv_height;
+    bool lv_inFlight;
+    bool lv_followFlight;
+    fixed lv_skidSpeed;
+    fixed lv_superFactor;
+};
+
+SHADE_SNAPSHOT[gv__MAX_PLAYERS + 1] gv_shadeSnapshot;

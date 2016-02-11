@@ -1,5 +1,28 @@
 <?xml version="1.0" encoding="us-ascii"?>
 <Catalog>
+    <CAbilEffectInstant id="Shade">
+        <EditorCategories value="AbilityorEffectType:Units"/>
+        <Flags index="Transient" value="1"/>
+        <Cost>
+            <Vital index="Energy" value="40"/>
+            <Cooldown TimeUse="30"/>
+        </Cost>
+        <Cost>
+            <Vital index="Energy" value="40"/>
+            <Cooldown TimeUse="15"/>
+        </Cost>
+        <AbilSetId value="Shade"/>
+    </CAbilEffectInstant>
+    <CAbilEffectInstant id="ShadeSelfKill">
+        <EditorCategories value="AbilityorEffectType:Units"/>
+        <CastIntroTime value="3.5"/>
+        <ShowProgressArray index="Cast" value="1"/>
+        <UninterruptibleArray index="Cast" value="1"/>
+    </CAbilEffectInstant>
+    <CAbilEffectInstant id="ShadeUse">
+        <EditorCategories value="AbilityorEffectType:Units"/>
+        <AbilSetId value="ShadeUse"/>
+    </CAbilEffectInstant>
     <CAbilEffectInstant id="ART">
         <AbilSetId value="ART"/>
         <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
@@ -284,8 +307,8 @@
             <Charge CountMax="1"/>
             <Button DefaultButtonFace="ART" Requirements="EssenceThrowReq"/>
         </InfoArray>
-        <InfoArray index="Learn5" Abil="TimeShift">
-            <Button DefaultButtonFace="TimeShift" Requirements="EssenceThrowReq"/>
+        <InfoArray index="Learn5" Abil="Shade">
+            <Button DefaultButtonFace="Shade" Requirements="EssenceThrowReq"/>
         </InfoArray>
         <PointsPerLevel value="1"/>
     </CAbilLearn>

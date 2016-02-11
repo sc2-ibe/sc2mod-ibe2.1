@@ -383,7 +383,7 @@
             <LayoutButtons Face="ThrowEssence" Type="AbilCmd" AbilCmd="ThrowEssence,Execute" Row="2" Column="2"/>
             <LayoutButtons Face="ART" Type="AbilCmd" AbilCmd="ART,Execute" Row="2" Column="3"/>
             <LayoutButtons Face="ARTswitch" Type="AbilCmd" AbilCmd="Switch,Execute" Row="1" Column="3"/>
-            <LayoutButtons Face="TimeShift" Type="AbilCmd" AbilCmd="TimeShift,Execute" Row="2" Column="4"/>
+            <LayoutButtons Face="Shade" Type="AbilCmd" AbilCmd="Shade,Execute" Row="2" Column="4"/>
         </CardLayouts>
         <CardLayouts CardId="0002">
             <LayoutButtons Face="PowerBoost" Type="AbilCmd" AbilCmd="icebanelearn,Learn1" Row="0" Column="0"/>
@@ -391,7 +391,7 @@
             <LayoutButtons Face="Propel" Type="AbilCmd" AbilCmd="icebanelearn,Learn2" Row="0" Column="1"/>
             <LayoutButtons Face="ThrowEssence" Type="AbilCmd" AbilCmd="icebanelearn,Learn3" Row="0" Column="2"/>
             <LayoutButtons Face="ART" Type="AbilCmd" AbilCmd="icebanelearn,Learn4" Row="0" Column="3"/>
-            <LayoutButtons Face="TimeShift" Type="AbilCmd" AbilCmd="icebanelearn,Learn5" Row="0" Column="4"/>
+            <LayoutButtons Face="Shade" Type="AbilCmd" AbilCmd="icebanelearn,Learn5" Row="0" Column="4"/>
         </CardLayouts>
         <Radius value="0.375"/>
         <SeparationRadius value="0"/>
@@ -1549,7 +1549,8 @@
         <AbilArray Link="ThrowEssence"/>
         <AbilArray Link="ART"/>
         <AbilArray Link="Switch"/>
-        <AbilArray Link="TimeShift"/>
+        <AbilArray Link="Shade"/>
+        <AbilArray Link="ShadeUse"/>
         <BehaviorArray Link="IceBaneLeveling"/>
         <BehaviorArray Link="playerNotCollidewithUnits"/>
         <CardLayouts>
@@ -1570,7 +1571,8 @@
             <LayoutButtons Face="ThrowEssence" Type="AbilCmd" AbilCmd="ThrowEssence,Execute" Row="2" Column="2"/>
             <LayoutButtons Face="ART" Type="AbilCmd" AbilCmd="ART,Execute" Row="2" Column="3"/>
             <LayoutButtons Face="ARTswitch" Type="AbilCmd" AbilCmd="Switch,Execute" Row="1" Column="3"/>
-            <LayoutButtons Face="TimeShift" Type="AbilCmd" AbilCmd="TimeShift,Execute" Row="2" Column="4"/>
+            <LayoutButtons Face="Shade" Type="AbilCmd" AbilCmd="Shade,Execute" Row="2" Column="4"/>
+            <LayoutButtons Face="ShadeUse" Type="AbilCmd" AbilCmd="ShadeUse,Execute" Row="2" Column="4"/>
         </CardLayouts>
         <CardLayouts CardId="0002">
             <LayoutButtons Face="PowerBoost" Type="AbilCmd" AbilCmd="icebanelearn,Learn1" Row="0" Column="0"/>
@@ -1578,7 +1580,7 @@
             <LayoutButtons Face="Propel" Type="AbilCmd" AbilCmd="icebanelearn,Learn2" Row="0" Column="1"/>
             <LayoutButtons Face="ThrowEssence" Type="AbilCmd" AbilCmd="icebanelearn,Learn3" Row="0" Column="2"/>
             <LayoutButtons Face="ART" Type="AbilCmd" AbilCmd="icebanelearn,Learn4" Row="0" Column="3"/>
-            <LayoutButtons Face="TimeShift" Type="AbilCmd" AbilCmd="icebanelearn,Learn5" Row="0" Column="4"/>
+            <LayoutButtons Face="Shade" Type="AbilCmd" AbilCmd="icebanelearn,Learn5" Row="0" Column="4"/>
         </CardLayouts>
         <Radius value="0.375"/>
         <SeparationRadius value="0"/>
@@ -1613,6 +1615,13 @@
             <Cooldown Link="Baneling/Revive"/>
         </ReviveInfoBase>
         <SpeedMultiplierCreep value="1.05"/>
+    </CUnit>
+    <CUnit id="IceBanelingShadow" parent="IceBaneling">
+        <Name value="Unit/Name/IceBanelingShadow"/>
+        <Description value="Button/Tooltip/IceBanelingShadow"/>
+        <FlagArray index="Invulnerable" value="1"/>
+        <HotkeyCategory value=""/>
+        <AbilArray Link="ShadeSelfKill"/>
     </CUnit>
     <CUnit id="KarakFemale">
         <FlagArray index="Unclickable" value="1"/>

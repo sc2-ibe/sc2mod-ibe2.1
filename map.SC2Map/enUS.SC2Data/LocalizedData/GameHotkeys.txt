@@ -12,3 +12,5 @@ Button/Hotkey/Stim2=T
 Button/Hotkey/Stim22=F
 Button/Hotkey/ThrowEssence=E
 Button/Hotkey/TimeShift=Q
+Button/Hotkey/Shade=Q
+Button/Hotkey/ShadeUse=Q
