@@ -4622,7 +4622,7 @@ void gf_slideN(int lp_player, fixed lp_moveFactor, fixed lp_turnTime) {
             else {
             }
             if (gv_superFactor[lv_n] > 1) {
-                // gv_superFactor[lv_n] = libNtve_gf_ArithmeticRealClamp(gv_superFactor[lv_n] - gv_ICE_DECELERATION_FROM_SUPER, 1.0, gv_SUPER_ICE_FACTOR);
+                gv_superFactor[lv_n] = libNtve_gf_ArithmeticRealClamp(gv_superFactor[lv_n] - gv_ICE_DECELERATION_FROM_SUPER, 1.0, gv_SUPER_ICE_FACTOR);
                 lv_moveOffset = lv_moveOffset * gv_superFactor[lv_n];
             }
             else {

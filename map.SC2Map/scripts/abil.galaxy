@@ -28,6 +28,9 @@ bool ab_onAbilityShade(bool testConds, bool runActions) {
     UnitSetState(UnitLastCreated(), c_unitStateSelectable, false);
     UnitSetState(UnitLastCreated(), c_unitStateRadarable, false);
     UnitSetState(UnitLastCreated(), c_unitStateInvulnerable, true);
+    if (gv_currentLevel_ignoreTerrainHeight == true) {
+        UnitSetState(UnitLastCreated(), c_unitStateIgnoreTerrainZ, true);
+    }
     UnitSetHeight(UnitLastCreated(), UnitGetHeight(gv_slideHeroes[lv_n]), 0.0625);
     UnitIssueOrder(UnitLastCreated(), Order(AbilityCommand("ShadeSelfKill", 0)), c_orderQueueReplace);
     // UnitSetCustomValue(UnitLastCreated(), UNIT_CUSTOM_SHADE_ANGLE, UnitGetFacing(gv_slideFacings[UnitGetOwner(EventUnit())]));
