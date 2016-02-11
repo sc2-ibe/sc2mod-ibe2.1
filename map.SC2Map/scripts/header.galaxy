@@ -1,0 +1,9 @@
+
+struct LEVEL_INFO {
+    bool exists;
+    int priority;
+    int minCompleted;
+};
+
+const int MAX_LEVELS = gv_totalNumOfLevels;
+LEVEL_INFO[MAX_LEVELS + 1] lv_info;

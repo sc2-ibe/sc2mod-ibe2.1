@@ -1,0 +1,51 @@
+
+void lv_register(int levelId, int priority, int minCompleted) {
+    lv_info[levelId].exists = true;
+    lv_info[levelId].priority = priority;
+    lv_info[levelId].minCompleted = minCompleted;
+}
+
+int lv_getNextLvl() {
+    int i;
+    int[MAX_LEVELS] levelsGroup;
+    int levelsGroupCount;
+    int lv_currentLevelPriority = 0;
+
+    levelsGroupCount = 0;
+
+    while (lv_currentLevelPriority < MAX_LEVELS * 2) {
+        for (i = 1; i <= MAX_LEVELS; i += 1) {
+            if (!lv_info[i].exists) { continue; }
+            if (gv_levelIsFinished[i]) { continue; }
+            if (lv_info[i].priority != lv_currentLevelPriority) { continue; }
+            if (gv_numOfLevelsFinished < lv_info.minCompleted) { continue; }
+
+            levelsGroup[levelsGroupCount] = i;
+            levelsGroupCount += 1;
+        }
+
+        if (levelsGroupCount > 0) {
+            return levelsGroup[RandomInt(0, levelsGroupCount - 1)];
+        }
+        
+        lv_currentLevelPriority += 1;
+    }
+
+    return 0;
+}
+
+int lv_getTotalCount() {
+    int i;
+    int count = 0;
+
+    for (i = 1; i <= MAX_LEVELS; i += 1) {
+        if (!lv_info[i].exists) { continue; }
+        count += 1;
+    }
+
+    return count;
+}
+
+void lv_init() {
+    lv_register(1, 1, 0);
+}
