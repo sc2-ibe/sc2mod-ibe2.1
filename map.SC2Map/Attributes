@@ -7,7 +7,7 @@
         <ModeId Value="1"/>
         <ModeName Value="Variant001/ModeName"/>
         <ModeDesc Value="Variant001/ModeDesc"/>
-        <MaxTeamSize Value="10"/>
+        <MaxTeamSize Value="8"/>
         <AttributeHidden Namespace="999" Id="3006"/>
         <AttributeHidden Namespace="999" Id="3000"/>
         <AttributeHidden Namespace="999" Id="3010"/>
@@ -45,8 +45,6 @@
             <ValueHidden Id="1131375984" Slot="3"/>
             <ValueHidden Id="1131375984" Slot="4"/>
             <ValueHidden Id="1131375984" Slot="5"/>
-            <ValueHidden Id="1131375984" Slot="6"/>
-            <ValueHidden Id="1131375984" Slot="7"/>
         </Attribute>
         <Attribute Namespace="999" Id="2018">
             <Default>
@@ -80,14 +78,6 @@
             <Default>
                 <Slot Id="7"/>
                 <Value Id="21553" Index="7"/>
-            </Default>
-            <Default>
-                <Slot Id="8"/>
-                <Value Id="21553" Index="8"/>
-            </Default>
-            <Default>
-                <Slot Id="9"/>
-                <Value Id="21553" Index="9"/>
             </Default>
         </Attribute>
     </Variant>

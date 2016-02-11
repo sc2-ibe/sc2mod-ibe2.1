@@ -4,11 +4,11 @@
         <Value>arcadeIcon1.jpg</Value>
     </Icon>
     <Dependencies>
-        <Value>file:Mods\Weather.SC2Mod</Value>
+        <Value>bnet:Weather Beta 3 - by DarlD/0.1/186027,file:Mods\Weather.SC2Mod</Value>
         <Value>bnet:Swarm (Mod)/0.0/999,file:Mods/Swarm.SC2Mod</Value>
         <Value>bnet:Swarm (Campaign)/0.0/999,file:Campaigns/Swarm.SC2Campaign</Value>
         <Value>bnet:Swarm Story (Campaign)/0.0/999,file:Campaigns/SwarmStory.SC2Campaign</Value>
-        <Value>file:Mods\IBE2_Assets1.SC2Mod</Value>
+        <Value>bnet:IBE2_Assets1/0.0/238503,file:Mods\IBE2_Assets1.SC2Mod</Value>
     </Dependencies>
     <Screenshot>
         <File>

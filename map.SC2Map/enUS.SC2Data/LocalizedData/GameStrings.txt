@@ -1,7 +1,4 @@
-﻿Abil/Name/Shade=Shade
-Abil/Name/ShadeSelfKill=Shade - Self Kill
-Abil/Name/ShadeUse=Shade - Use
-Abil/Name/ART=ART
+﻿Abil/Name/ART=ART
 Abil/Name/PowerBoost=Power Boost
 Abil/Name/Propel=Propel
 Abil/Name/SecurityGateDiagonalULBR2=Security Gate Diagonal ULBR 200pc
@@ -12,6 +9,9 @@ Abil/Name/SecurityGateStraightHorizontalBFLowered2=Security Gate Straight Horizo
 Abil/Name/SecurityGateStraightHorizontalBFLowered22=Security Gate Straight Horizontal BF Lowered 250pc
 Abil/Name/SecurityGateStraightVerticalLF2=SecurityGateStraightVerticalLF (Unnamed) 150pc
 Abil/Name/SecurityGateStraightVerticalLFLowered2=SecurityGateStraightVerticalLFLowered (Unnamed) 150pc
+Abil/Name/Shade=Shade
+Abil/Name/ShadeSelfKill=Shade - Self Kill
+Abil/Name/ShadeUse=Shade - Use
 Abil/Name/Switch=Switch
 Abil/Name/ThrowEssence=Throw Essence
 Abil/Name/TimeShift=Time Shift
@@ -30,17 +30,15 @@ Behavior/Name/switchSlabPutUpInit=switchSlabPutUpInit
 Behavior/Tooltip/PowerBoostLevel03=This unit moves 80% more quickly on land while under the effects of power boost.
 Behavior/Tooltip/PowerBoostLevel1=This unit moves 20% more quickly on land while under the effects of power boost.
 Behavior/Tooltip/PowerBoostLevel2=This unit moves 40% more quickly on land while under the effects of power boost.
-Button/Name/Shade=Shade
-Button/Name/ShadeUse=Shade Use
 Button/Name/ART=ART
 Button/Name/ARTswitch=Switch
 Button/Name/Heal=Level Up
 Button/Name/PowerBoost=Power Boost
 Button/Name/Propel=Propel
+Button/Name/Shade=Shade
+Button/Name/ShadeUse=Shade Use
 Button/Name/ThrowEssence=Throw Essence
 Button/Name/TimeShift=Time Shift
-Button/Tooltip/Shade=The ice baneling is able to create a temporary shade of itself at the current position. It can then transfer essence out of its body into the shade.<n/>Shade automatically disappears within 6 seconds if no essence transfer will happen.<n/><n/><c val="33CBE6">Level 1:</c> 30 seconds cooldown<n/><c val="33CBE6">Level 2:</c> 15 seconds cooldown
-Button/Tooltip/ShadeUse=The ice baneling transfers its essnce into the shade leaveing current body.
 Button/Tooltip/ART=Advanced Reviving Technique.<n/>With this soul magnet technique you can revive a baneling at your current position.<n/><c val="33CBE6">Level 1:</c> 12s cooldown, 20 energy. <n/><c val="33CBE6">Level 2:</c> 6.5s cooldown, 10 energy.<n/>
 Button/Tooltip/ARTswitch=The ice baneling twists its soul magnetic energy in order to switch the direction the saved baneling is revived at.
 Button/Tooltip/Attack2=Orders selected units to move to the target point, fighting nearby enemies along the way. Targeting a unit with the Attack command orders that it be attacked until it is destroyed.
@@ -63,6 +61,8 @@ Button/Tooltip/MovePatrol2=Orders selected units to patrol between their current
 Button/Tooltip/PhoenixLow=Air-superiority fighter.<n/><n/><c val="ffff8a">Can attack air units.</c>
 Button/Tooltip/PowerBoost=The baneling modifies its inner chemicals to give a temporary land speed boost at the cost of its health.<n/><c val="33CBE6">Level 1:</c> 20% boost, 50 health lost<n/><c val="33CBE6">Level 2:</c> 40% boost, 40 health lost<n/><c val="33CBE6">Level 3:</c> 80% boost, 30 health lost
 Button/Tooltip/Propel=The baneling generates creep below its feet to allow a faster movement speed on ice.<n/>
+Button/Tooltip/Shade=The ice baneling is able to create a temporary shade of itself at the current position. It can then transfer essence out of its body into the shade.<n/>Shade automatically disappears within 6 seconds if no essence transfer will happen.<n/><n/><c val="33CBE6">Level 1:</c> 30 seconds cooldown<n/><c val="33CBE6">Level 2:</c> 15 seconds cooldown
+Button/Tooltip/ShadeUse=The ice baneling transfers its essnce into the shade leaveing current body.
 Button/Tooltip/Stop2=Orders selected units to cancel all orders and stop moving.
 Button/Tooltip/ThrowEssence=The baneling embeds a small portion of its essence in a multi-dimensional ring which can be used to save dead banelings. The essence can only be thrown while sliding. <n/><c val="33CBE6">Level 1:</c> 30s cooldown, 5 range. <n/><c val="33CBE6">Level 2:</c> 20s cooldown, 8 range.<n/><c val="33CBE6">Level 3:</c> 10s cooldown, 12 range.<n/><c val="33CBE6">Level 4:</c> 1s cooldown, 14 range.<n/><n/>
 Button/Tooltip/TimeShift=The Ice Baneling is able to move into its past while remaining in the present. <n/><c val="33CBE6">Level 1:</c> 30s cooldown, 40 energy. <n/><c val="33CBE6">Level 2:</c> 10s cooldown, 10 energy.
