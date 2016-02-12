@@ -5226,7 +5226,7 @@
     <region id="343">
         <name value="lvl16Finish"/>
         <shape type="circle">
-            <center value="200.611,117.024"/>
+            <center value="210.3774,119.783"/>
             <radius value="1.268"/>
         </shape>
     </region>
@@ -14274,7 +14274,7 @@
     <region id="4">
         <name value="lvl16btn"/>
         <shape type="rect">
-            <quad value="223.104,135.47,225.009,136.9821"/>
+            <quad value="223.0324,135.295,225.0234,136.9831"/>
         </shape>
     </region>
     <region id="5">

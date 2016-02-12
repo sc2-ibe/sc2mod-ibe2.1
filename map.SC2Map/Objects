@@ -495,7 +495,6 @@
     <ObjectUnit Id="5568" Position="48.5,56.5,0" Scale="1,1,1" UnitType="SecurityGateDiagonalBLUR"/>
     <ObjectUnit Id="1855" Position="60,171,0" Rotation="1.5705" Scale="1,1,1" UnitType="SecurityGateDiagonalULBR"/>
     <ObjectUnit Id="3711" Position="195,185,0" Rotation="1.5705" Scale="1.25,1.25,1.25" UnitType="SecurityGateDiagonalULBR"/>
-    <ObjectUnit Id="5289" Position="188.857,106.0288,0" Rotation="1.5705" Scale="1,1,1" UnitType="SecurityGateDiagonalULBR2"/>
     <ObjectUnit Id="388" Position="78,206.5,0" Rotation="4.7121" Scale="1,1,1" UnitType="SecurityGateStraightHorizontal"/>
     <ObjectUnit Id="389" Position="87,200.5,0" Rotation="4.7121" Scale="1,1,1" UnitType="SecurityGateStraightHorizontal"/>
     <ObjectUnit Id="390" Position="87,200.5,0" Rotation="4.7121" Scale="1,1,1" UnitType="SecurityGateStraightHorizontal" Player="1"/>
@@ -2813,10 +2812,6 @@
         <Flag Index="HeightOffset" Value="1"/>
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="5287" Variation="4" Position="196.0341,91.5388,7.9858" Scale="1,1,1" Type="DecalProtoss">
-        <Flag Index="HeightOffset" Value="1"/>
-        <Flag Index="HeightAbsolute" Value="1"/>
-    </ObjectDoodad>
     <ObjectDoodad Id="5288" Variation="4" Position="195.1584,110.0954,8.4604" Scale="1,1,1" Type="DecalProtoss">
         <Flag Index="HeightOffset" Value="1"/>
         <Flag Index="HeightAbsolute" Value="1"/>
@@ -4913,16 +4908,19 @@
     </ObjectDoodad>
     <ObjectDoodad Id="4735" Variation="4" Position="225.4094,129.2121,7.9128" Rotation="4.4814" Scale="2.0187,2.0187,2.0187" Type="MarSaraCactus" TintColor="39,124,252 2.000000">
         <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
         <Flag Index="ForcePlacement" Value="1"/>
         <Flag Index="NoDoodadFootprint" Value="1"/>
     </ObjectDoodad>
     <ObjectDoodad Id="4736" Variation="4" Position="222.2495,131.2832,7.658" Rotation="1.3398" Scale="1.7785,1.7785,1.7785" Type="MarSaraCactus" TintColor="39,124,252 2.000000">
         <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
         <Flag Index="ForcePlacement" Value="1"/>
         <Flag Index="NoDoodadFootprint" Value="1"/>
     </ObjectDoodad>
     <ObjectDoodad Id="4737" Variation="4" Position="218.0251,129.0708,7.9831" Rotation="6.0522" Scale="1.9086,1.9086,1.9086" Type="MarSaraCactus" TintColor="39,124,252 2.000000">
         <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
         <Flag Index="ForcePlacement" Value="1"/>
         <Flag Index="NoDoodadFootprint" Value="1"/>
     </ObjectDoodad>

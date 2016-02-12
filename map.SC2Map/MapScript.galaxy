@@ -4214,7 +4214,7 @@ void gf_setTriggersOnOrOffLevel20(bool lp_onOrOff) {
     TriggerEnable(gt_lvl20P1End, lv_onORoff);
     TriggerEnable(gt_lvl20Pcrab1, lv_onORoff);
     TriggerEnable(gt_lvl20Pcrab2, lv_onORoff);
-    TriggerEnable(gt_lvl20RandIdle, lv_onORoff);
+    // TriggerEnable(gt_lvl20RandIdle, lv_onORoff);
     TriggerEnable(gt_lvl20Patrol01, lv_onORoff);
     if (lv_onORoff == false) {
         TriggerStop(gt_lvl20PeriodicPatrol01);
@@ -20338,8 +20338,8 @@ bool gt_initLevel20_Func(bool testConds, bool runActions) {
     }
     else {
     }
-    gf_NewLightSwitch(gt_lvl20Switch1On, gt_lvl20Switch1Off, RegionFromId(423), true, lv_permaOn, 1.2, Color(100.0, 50.2, 0.0), 3.0, DoodadFromId(5287), null, null, null);
-    if (gv_numOfPlayers <= 3) {
+    // gf_NewLightSwitch(gt_lvl20Switch1On, gt_lvl20Switch1Off, RegionFromId(423), true, lv_permaOn, 1.2, Color(100.0, 50.2, 0.0), 3.0, DoodadFromId(5287), null, null, null);
+    if (gv_numOfPlayers <= 1) {
         lv_permaOn = true;
     }
     else {
@@ -20405,7 +20405,7 @@ bool gt_initLevel20_Func(bool testConds, bool runActions) {
     else {
     }
     libNtve_gf_CreateUnitsWithDefaultFacing(1, "PickupChronoRiftCharge", 0, 0, PointFromId(5276));
-    UnitIssueOrder(UnitFromId(5289), Order(AbilityCommand("SecurityGateDiagonalULBR2", 0)), c_orderQueueReplace);
+    // UnitIssueOrder(UnitFromId(5289), Order(AbilityCommand("SecurityGateDiagonalULBR2", 0)), c_orderQueueReplace);
     UnitIssueOrder(UnitFromId(5286), Order(AbilityCommand("SecurityGateStraightHorizontalBF22", 0)), c_orderQueueReplace);
     TriggerExecute(gt_lvl20PeriodicPatrol01, true, false);
     TriggerExecute(gt_initLevel20Extra, true, false);
@@ -20509,11 +20509,12 @@ bool gt_lvl20Switch3On_Func(bool testConds, bool runActions) {
         return true;
     }
     gv_lightSwitches[0].lv_oneUseOnlyPermaOn = true;
-    gv_lightSwitches[1].lv_oneUseOnlyPermaOn = true;
-    gv_lightSwitches[1].lv_turnOffAfterTime = 0.0;
     gv_lightSwitches[0].lv_turnOffAfterTime = 0.0;
     gf_LightSwitchOn(0);
-    gf_LightSwitchOn(1);
+    
+    // gv_lightSwitches[1].lv_oneUseOnlyPermaOn = true;
+    // gv_lightSwitches[1].lv_turnOffAfterTime = 0.0;
+    // gf_LightSwitchOn(1);
     return true;
 }
 
