@@ -4782,7 +4782,6 @@ void gf_evaluatePositionN(int lp_player) {
             gf_killPlayerHeroIfVulnerable(lv_n, "DestructibleKorhalTree");
         }
         else if ((lv_terrainTypeFound == 8) || (lv_terrainTypeFound == 7)) {
-            print("dd");
             gf_killPlayerHeroIfVulnerable(lv_n, null);
         }
     }
@@ -11303,6 +11302,8 @@ void gt_D0986E40_Init() {
     TriggerEnable(gt_Victory, false);
 }
 
+void gt_lvl01attackGround_2_Init();
+
 bool gt_initLevel01_Func(bool testConds, bool runActions) {
     bool lv_onORoff;
     lv_onORoff = true;
@@ -11314,6 +11315,9 @@ bool gt_initLevel01_Func(bool testConds, bool runActions) {
     gf_addFinishRegion(RegionFromId(14));
     gv_currentLevelFinishTrigger = gt_turnOffTriggersLevel01;
     gf_NewTerrainDetectionRegionForLevel(9, RegionFromId(12));
+    
+    gt_lvl01attackGround_2_Init();
+
     libNtve_gf_CreateUnitsWithDefaultFacing(1, "PickupChronoRiftCharge", 0, 0, PointFromId(12));
     // libNtve_gf_CreateUnitsWithDefaultFacing(1, "PickupChronoRiftCharge", 0, 0, PointFromId(5819));
     libNtve_gf_CreateUnitsWithDefaultFacing(1, "UrsadakCalfSmall", 0, 15, PointFromId(64));
@@ -11391,6 +11395,7 @@ bool gt_initLevel01_Func(bool testConds, bool runActions) {
     TriggerEnable(gt_crazyZealotLevel01, lv_onORoff);
     TriggerEnable(gt_lvl01attackGround_2, lv_onORoff);
     TriggerExecute(gt_lvl01attackGround, true, false);
+    TriggerExecute(gt_lvl01attackGround_2, true, false);
     return true;
 }
 
@@ -11437,6 +11442,9 @@ bool gt_lvl01attackGround_2_Func(bool testConds, bool runActions) {
 }
 
 void gt_lvl01attackGround_2_Init() {
+    if (gt_lvl01attackGround_2 != null) {
+        TriggerDestroy(gt_lvl01attackGround_2);
+    }
     gt_lvl01attackGround_2 = TriggerCreate("gt_lvl01attackGround_2_Func");
     TriggerEnable(gt_lvl01attackGround_2, false);
     TriggerAddEventTimePeriodic(gt_lvl01attackGround_2, 7.8, c_timeGame);
@@ -11503,6 +11511,7 @@ bool gt_turnOffTriggersLevel01_Func(bool testConds, bool runActions) {
     }
     else {
         TriggerDestroy(gt_lvl01attackGround_2);
+        gt_lvl01attackGround_2 = null;
     }
     return true;
 }
@@ -24160,7 +24169,7 @@ void lxe1RKf() {
     gt_D0986E40_Init();
     gt_initLevel01_Init();
     gt_60059AA0_Init();
-    gt_lvl01attackGround_2_Init();
+    // gt_lvl01attackGround_2_Init();
     gt_crazyZealotLevel01_Init();
     gt_C6D4715E_Init();
     gt_19B76421_Init();

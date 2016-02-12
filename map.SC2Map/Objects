@@ -782,12 +782,12 @@
         <Flag Index="ForcePlacement" Value="1"/>
         <Flag Index="NoDoodadFootprint" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="139" Variation="7" Position="34.4416,221.7966,7.964" Rotation="5.9328" Scale="1.004,1.004,1.004" Type="AgriaTree">
+    <ObjectDoodad Id="139" Variation="7" Position="38.7106,221.5603,7.9858" Rotation="5.9328" Scale="1.004,1.004,1.004" Type="AgriaTree">
         <Flag Index="HeightAbsolute" Value="1"/>
         <Flag Index="ForcePlacement" Value="1"/>
         <Flag Index="NoDoodadFootprint" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="140" Variation="7" Position="35.3508,219.6132,7.986" Rotation="1.908" Scale="1.1916,1.1916,1.1916" Type="AgriaTree">
+    <ObjectDoodad Id="140" Variation="7" Position="35.7766,219.633,7.986" Rotation="1.908" Scale="1.1916,1.1916,1.1916" Type="AgriaTree">
         <Flag Index="HeightAbsolute" Value="1"/>
         <Flag Index="ForcePlacement" Value="1"/>
         <Flag Index="NoDoodadFootprint" Value="1"/>
@@ -2831,7 +2831,7 @@
     <ObjectDoodad Id="4290" Position="75.4296,153.8398,7.972" Rotation="5.1633" Scale="1,1,1" Type="ElectricConduitPathSmall" TintColor="157,171,238">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="19" Variation="1" Position="25.5598,228.99,6.0832" Rotation="0.0158" Scale="1,1,1" Type="ExhaustPipes">
+    <ObjectDoodad Id="19" Variation="1" Position="25.5598,228.99,6.0485" Rotation="0.0158" Scale="1,1,1" Type="ExhaustPipes">
         <Flag Index="HeightOffset" Value="1"/>
         <Flag Index="HeightAbsolute" Value="1"/>
         <Flag Index="ForcePlacement" Value="1"/>
