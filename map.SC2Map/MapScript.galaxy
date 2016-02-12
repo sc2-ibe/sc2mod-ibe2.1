@@ -4782,6 +4782,7 @@ void gf_evaluatePositionN(int lp_player) {
             gf_killPlayerHeroIfVulnerable(lv_n, "DestructibleKorhalTree");
         }
         else if ((lv_terrainTypeFound == 8) || (lv_terrainTypeFound == 7)) {
+            print("dd");
             gf_killPlayerHeroIfVulnerable(lv_n, null);
         }
     }
@@ -22292,23 +22293,23 @@ bool gt_initLevel24_Func(bool testConds, bool runActions) {
     gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(528));
     gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(510));
     gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(512));
-    gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(517));
     gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(513));
     gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(525));
-    gf_NewTerrainDetectionRegionForLevel(2, RegionFromId(518));
-    gf_NewTerrainDetectionRegionForLevel(2, RegionFromId(522));
     gf_NewTerrainDetectionRegionForLevel(5, RegionFromId(511));
     gf_NewTerrainDetectionRegionForLevel(3, RegionFromId(508));
     gf_NewTerrainDetectionRegionForLevel(3, RegionFromId(520));
-    gf_NewTerrainDetectionRegionForLevel(3, RegionFromId(521));
-    gf_NewTerrainDetectionRegionForLevel(8, RegionEntireMap());
+    // gf_NewTerrainDetectionRegionForLevel(8, RegionEntireMap());
     gf_NewTerrainDetectionRegionForLevel(9, RegionFromId(527));
+    
     gf_NewEmptyTriangleStripForLevel(0, gv_currentLevelRegion);
     gf_AddPointNameRangeToTriangleStrip(gv_currentMaxTriangleStripIndex, "Point ", 2201, 2223);
-    gf_NewEmptyTriangleStripForLevel(0, gv_currentLevelRegion);
-    gf_AddPointNameRangeToTriangleStrip(gv_currentMaxTriangleStripIndex, "Point ", 2245, 2285);
+    
+    // gf_NewEmptyTriangleStripForLevel(0, gv_currentLevelRegion);
+    // gf_AddPointNameRangeToTriangleStrip(gv_currentMaxTriangleStripIndex, "Point ", 2245, 2285);
+    
     gf_NewEmptyTriangleStripForLevel(5, gv_currentLevelRegion);
     gf_AddPointNameRangeToTriangleStrip(gv_currentMaxTriangleStripIndex, "Point ", 2222, 2246);
+    
     gf_NewSlabSwitch(UnitFromId(5683), RegionFromId(503), true, gt_lvl24SlabSwitchDown, gt_lvl24SlabSwitchUp, true);
     UnitCreate(1, "RedstoneLavaCritter", 0, 15, PointFromId(1431), 180.0);
     ActorSend(libNtve_gf_MainActorofUnit(UnitLastCreated()), libNtve_gf_SetTintColor(Color(0.0, 65.1, 100.0), 2.0, 0.0));
@@ -22338,13 +22339,13 @@ bool gt_initLevel24_Func(bool testConds, bool runActions) {
     }
     else {
     }
-    UnitCreate(1, "UrsadakCalfSmallMinimapVis", 0, 0, libNtve_gf_RandomPointBetweenPoints(PointFromId(5784), PointFromId(5785)), libNtve_gf_RandomAngle());
+    UnitCreate(1, "UrsadakCalfSmallMinimapVis", 0, 0, PointFromId(5785), libNtve_gf_RandomAngle());
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5784)), c_orderQueueReplace);
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5785)), c_orderQueueAddToEnd);
+    // UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5785)), c_orderQueueAddToEnd);
     UnitSetCustomValue(UnitLastCreated(), 0, 1.0);
-    UnitCreate(1, "UrsadakCalfSmallMinimapVis", 0, 0, libNtve_gf_RandomPointBetweenPoints(PointFromId(5782), PointFromId(5783)), libNtve_gf_RandomAngle());
+    UnitCreate(1, "UrsadakCalfSmallMinimapVis", 0, 0, PointFromId(5782), libNtve_gf_RandomAngle());
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5783)), c_orderQueueReplace);
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5782)), c_orderQueueAddToEnd);
+    // UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5782)), c_orderQueueAddToEnd);
     UnitSetCustomValue(UnitLastCreated(), 0, 1.0);
     UnitCreate(1, "UrsadakCalfSmallMinimapVis", 0, 0, PointFromId(5776), libNtve_gf_RandomAngle());
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5686)), c_orderQueueReplace);
@@ -22707,7 +22708,7 @@ bool gt_lvl24SlabSwitchUp_Func(bool testConds, bool runActions) {
     if (!runActions) {
         return true;
     }
-    gf_Open_close_gate_with_time_lock(UnitFromId(5778), Order(AbilityCommand("SecurityGateStraightHorizontal", 0)), 3.0);
+    // gf_Open_close_gate_with_time_lock(UnitFromId(5778), Order(AbilityCommand("SecurityGateStraightHorizontal", 0)), 3.0);
     return true;
 }
 
