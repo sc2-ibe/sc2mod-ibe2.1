@@ -5,20 +5,6 @@
     <ObjectUnit Id="1817" Position="197.1604,64.122,0" Rotation="4.26" Scale="1,1,1" UnitType="Crabeetle"/>
     <ObjectUnit Id="1827" Position="196.6193,61.5998,0" Rotation="4.26" Scale="1,1,1" UnitType="Crabeetle"/>
     <ObjectUnit Id="1828" Position="197.997,62.644,0" Rotation="4.26" Scale="1,1,1" UnitType="Crabeetle"/>
-    <ObjectUnit Id="1067" Position="118.9338,233.6352,0" Rotation="2.7587" Scale="1,1,1" UnitType="DarkTemplar"/>
-    <ObjectUnit Id="1068" Position="119.5485,234.1357,0" Rotation="2.7587" Scale="1,1,1" UnitType="DarkTemplar"/>
-    <ObjectUnit Id="1069" Position="120.1374,234.7004,0" Rotation="2.7587" Scale="1,1,1" UnitType="DarkTemplar"/>
-    <ObjectUnit Id="1070" Position="120.7526,235.2138,0" Rotation="2.7587" Scale="1,1,1" UnitType="DarkTemplar"/>
-    <ObjectUnit Id="1071" Position="120.505,235.9272,0" Rotation="2.7587" Scale="1,1,1" UnitType="DarkTemplar"/>
-    <ObjectUnit Id="1072" Position="120.035,236.6716,0" Rotation="2.7587" Scale="1,1,1" UnitType="DarkTemplar"/>
-    <ObjectUnit Id="1073" Position="119.5385,237.3195,0" Rotation="2.7587" Scale="1,1,1" UnitType="DarkTemplar"/>
-    <ObjectUnit Id="1074" Position="118.4328,240.0815,0" Rotation="2.7587" Scale="1,1,1" UnitType="DarkTemplar"/>
-    <ObjectUnit Id="1075" Position="117.8405,239.3447,0" Rotation="2.7587" Scale="1,1,1" UnitType="DarkTemplar"/>
-    <ObjectUnit Id="1076" Position="117.299,238.5925,0" Rotation="2.7587" Scale="1,1,1" UnitType="DarkTemplar"/>
-    <ObjectUnit Id="1077" Position="117.0354,237.8896,0" Rotation="2.7587" Scale="1,1,1" UnitType="DarkTemplar"/>
-    <ObjectUnit Id="1078" Position="117.3708,237.132,0" Rotation="2.7587" Scale="1,1,1" UnitType="DarkTemplar"/>
-    <ObjectUnit Id="1079" Position="117.8996,236.5327,0" Rotation="2.7587" Scale="1,1,1" UnitType="DarkTemplar"/>
-    <ObjectUnit Id="1080" Position="118.314,235.814,0" Rotation="2.7587" Scale="1,1,1" UnitType="DarkTemplar"/>
     <ObjectUnit Id="2040" Variation="1" Position="127.2026,135.4584,0" Rotation="1.491" Scale="1,1,1" UnitType="DarkTemplar"/>
     <ObjectUnit Id="2041" Variation="1" Position="127.2236,134.7,0" Rotation="1.491" Scale="1,1,1" UnitType="DarkTemplar"/>
     <ObjectUnit Id="2042" Variation="1" Position="126.6713,134.155,0" Rotation="1.491" Scale="1,1,1" UnitType="DarkTemplar"/>
@@ -594,7 +580,7 @@
     <ObjectUnit Id="4919" Position="87.38,27.0898,0" Rotation="5.4885" Scale="1,1,1" UnitType="catapult12">
         <Flag Index="ForcePlacement" Value="1"/>
     </ObjectUnit>
-    <ObjectUnit Id="4928" Position="223.0898,130.0493,0" Rotation="3.1413" Scale="1,1,1" Name="lvl16cat1" UnitType="catapult12"/>
+    <ObjectUnit Id="4928" Position="222.2897,129.65,0" Rotation="3.9267" Scale="1,1,1" Name="lvl16cat1" UnitType="catapult12"/>
     <ObjectUnit Id="6069" Position="76.321,29.7416,0" Rotation="1.5566" Scale="1,1,1" UnitType="catapult12">
         <Flag Index="ForcePlacement" Value="1"/>
     </ObjectUnit>
@@ -620,12 +606,12 @@
     <ObjectUnit Id="5290" Position="146.47,67.63,0" Rotation="2.3554" Scale="1,1,1" UnitType="catapult122">
         <Flag Index="ForcePlacement" Value="1"/>
     </ObjectUnit>
-    <ObjectUnit Id="5349" Position="64.129,60.723,0" Rotation="0.785" Scale="1,1,1" UnitType="catapult122"/>
+    <ObjectUnit Id="5349" Position="66.4255,57.4184,0" Rotation="1.4995" Scale="1,1,1" UnitType="catapult122"/>
     <ObjectUnit Id="5685" Position="142.6367,41.0573,0" Scale="1,1,1" UnitType="catapult122"/>
     <ObjectUnit Id="5687" Position="155.2512,42.7343,0" Rotation="1.567" Scale="1,1,1" UnitType="catapult122"/>
     <ObjectUnit Id="5688" Position="158.5014,42.7314,0" Rotation="4.7116" Scale="1,1,1" UnitType="catapult122"/>
-    <ObjectUnit Id="5822" Position="68.9277,57.6884,0" Rotation="1.5705" Scale="1,1,1" UnitType="catapult122"/>
-    <ObjectUnit Id="5823" Position="74.5065,57.714,0" Rotation="1.5705" Scale="1,1,1" UnitType="catapult122"/>
+    <ObjectUnit Id="5822" Position="70.2133,62.777,0" Rotation="0.8283" Scale="1,1,1" UnitType="catapult122"/>
+    <ObjectUnit Id="5823" Position="77.8015,57.1125,0" Rotation="2.1787" Scale="1,1,1" UnitType="catapult122"/>
     <ObjectUnit Id="6071" Position="84.1887,18.619,0" Rotation="0.7851" Scale="1,1,1" UnitType="catapult122">
         <Flag Index="ForcePlacement" Value="1"/>
     </ObjectUnit>
@@ -700,7 +686,7 @@
     <ObjectUnit Id="4728" Variation="4" Position="224.0197,136.0998,0" Rotation="4.7116" Scale="1,1,1" Name="lvl16btn" UnitType="slabSwitch">
         <Flag Index="ForcePlacement" Value="1"/>
     </ObjectUnit>
-    <ObjectUnit Id="5567" Variation="4" Position="56.2331,49.3315,0" Rotation="5.4975" Scale="1,1,1" UnitType="slabSwitch">
+    <ObjectUnit Id="5567" Variation="4" Position="71.7778,47.1452,0" Rotation="5.4975" Scale="1,1,1" UnitType="slabSwitch">
         <Flag Index="ForcePlacement" Value="1"/>
     </ObjectUnit>
     <ObjectUnit Id="5576" Variation="4" Position="12.0898,20.7797,0" Rotation="4.7116" Scale="1,1,1" UnitType="slabSwitch">
@@ -2892,7 +2878,7 @@
         <Flag Index="ForcePlacement" Value="1"/>
         <Flag Index="NoDoodadFootprint" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="1083" Variation="1" Position="143.5334,240.595,4.967" Rotation="3.1413" Scale="1,1,1" Type="ExhaustPipes">
+    <ObjectDoodad Id="1083" Variation="1" Position="119.0556,241.6533,6.0793" Rotation="5.4975" Scale="1,1,1" Type="ExhaustPipes">
         <Flag Index="HeightOffset" Value="1"/>
         <Flag Index="HeightAbsolute" Value="1"/>
         <Flag Index="ForcePlacement" Value="1"/>
@@ -5930,7 +5916,7 @@
     <ObjectDoodad Id="2760" Variation="5" Position="40.5,180.5,11.8728" Rotation="3.8283" Scale="1.1921,1.1921,1.1921" Type="MarSaraTreeDead">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="348" Position="207.8718,33.682,7.9943" Rotation="2.107" Scale="1.0424,1.0424,1.0424" Type="NewFolsomFlameGeyser">
+    <ObjectDoodad Id="348" Position="207.8718,33.682,8.0156" Rotation="2.107" Scale="1.0424,1.0424,1.0424" Type="NewFolsomFlameGeyser">
         <Flag Index="HeightOffset" Value="1"/>
         <Flag Index="HeightAbsolute" Value="1"/>
         <Flag Index="ForcePlacement" Value="1"/>
@@ -6835,7 +6821,7 @@
         <Flag Index="ForcePlacement" Value="1"/>
         <Flag Index="NoDoodadFootprint" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="435" Variation="20" Position="69.3981,49.4941,9.9711" Rotation="1.5996" Scale="1.0678,1.0678,1.0678" Type="RockLarge">
+    <ObjectDoodad Id="435" Variation="20" Position="69.3981,49.4941,9.9748" Rotation="1.5996" Scale="1.0678,1.0678,1.0678" Type="RockLarge">
         <Flag Index="HeightOffset" Value="1"/>
         <Flag Index="HeightAbsolute" Value="1"/>
         <Flag Index="ForcePlacement" Value="1"/>
@@ -8117,8 +8103,8 @@
     <ObjectPoint Id="392" Position="85.0097,198.1765,0" Scale="1,1,1" Type="Normal" Name="Point 035" Color="0,0,0,0"/>
     <ObjectPoint Id="393" Position="89.0097,198.2563,0" Scale="1,1,1" Type="Normal" Name="Point 036" Color="0,0,0,0"/>
     <ObjectPoint Id="395" Position="81.8981,217,0" Scale="1,1,1" Type="Normal" Name="Point 037" Color="0,0,0,0"/>
-    <ObjectPoint Id="396" Position="74.851,198.222,0" Scale="1,1,1" Type="Normal" Name="Point 038" Color="0,0,0,0"/>
-    <ObjectPoint Id="397" Position="81.3142,198.199,0" Scale="1,1,1" Type="Normal" Name="Point 039" Color="0,0,0,0"/>
+    <ObjectPoint Id="396" Position="74.851,196.32,0" Scale="1,1,1" Type="Normal" Name="Point 038" Color="0,0,0,0"/>
+    <ObjectPoint Id="397" Position="81.3142,196.297,0" Scale="1,1,1" Type="Normal" Name="Point 039" Color="0,0,0,0"/>
     <ObjectPoint Id="398" Position="87.7973,217,0" Scale="1,1,1" Type="Normal" Name="Point 040" Color="0,0,0,0"/>
     <ObjectPoint Id="399" Position="81.5,211.5,0" Scale="1,1,1" Type="Normal" Name="lvl02Lvlup1" Color="0,0,0,0"/>
     <ObjectPoint Id="400" Position="85.75,219.099,0" Scale="1,1,1" Type="Normal" Name="Point 042" Color="0,0,0,0"/>
@@ -8437,9 +8423,23 @@
     <ObjectPoint Id="1064" Position="125.1296,233.0297,0" Scale="1,1,1" Type="Normal" Name="Point 343" Color="0,0,0,0"/>
     <ObjectPoint Id="1065" Position="129.1562,227.4101,0" Scale="1,1,1" Type="Normal" Name="Point 344" Color="0,0,0,0"/>
     <ObjectPoint Id="1066" Position="127.8503,226.2355,0" Scale="1,1,1" Type="Normal" Name="Point 345" Color="0,0,0,0"/>
+    <ObjectPoint Id="1067" Position="174.5825,219.2961,0" Scale="1,1,1" Type="Normal" Name="Point 537" Color="0,0,0,0"/>
+    <ObjectPoint Id="1068" Position="223.0832,125.5844,0" Scale="1,1,1" Type="Normal" Name="lvl16bonus4" Color="0,0,0,0"/>
+    <ObjectPoint Id="1069" Position="78.1472,55.0905,0" Scale="1,1,1" Type="Normal" Name="Point 538" Color="0,0,0,0"/>
+    <ObjectPoint Id="1070" Position="73.2983,56.8247,0" Scale="1,1,1" Type="Normal" Name="lvl16_t1_1" Color="0,0,0,0"/>
+    <ObjectPoint Id="1071" Position="71.7387,51.7707,0" Scale="1,1,1" Type="Normal" Name="lvl16_t1_2" Color="0,0,0,0"/>
+    <ObjectPoint Id="1072" Position="67.1047,50.6081,0" Scale="1,1,1" Type="Normal" Name="lvl16_t2_1" Color="0,0,0,0"/>
+    <ObjectPoint Id="1073" Position="68.334,55.3535,0" Scale="1,1,1" Type="Normal" Name="lvl16_t2_2" Color="0,0,0,0"/>
+    <ObjectPoint Id="1074" Position="65.5017,55.5092,0" Scale="1,1,1" Type="Normal" Name="lvl16_t3_1" Color="0,0,0,0"/>
+    <ObjectPoint Id="1075" Position="62.252,51.5744,0" Scale="1,1,1" Type="Normal" Name="lvl16_t3_2" Color="0,0,0,0"/>
+    <ObjectPoint Id="1076" Position="57.2436,73.6477,0" Scale="1,1,1" Type="Normal" Name="lvl21_karak1_1" Color="0,0,0,0"/>
+    <ObjectPoint Id="1077" Position="52.7946,84.0092,0" Scale="1,1,1" Type="Normal" Name="lvl21_karak1_2" Color="0,0,0,0"/>
+    <ObjectPoint Id="1078" Position="47.4013,80.9448,0" Scale="1,1,1" Type="Normal" Name="lvl21_karak2_2" Color="0,0,0,0"/>
+    <ObjectPoint Id="1079" Position="46.0551,73.0598,0" Scale="1,1,1" Type="Normal" Name="lvl21_karak3_2" Color="0,0,0,0"/>
+    <ObjectPoint Id="1080" Position="47.647,67.5817,0" Scale="1,1,1" Type="Normal" Name="lvl21_karak4_2" Color="0,0,0,0"/>
     <ObjectPoint Id="1084" Position="130.7172,229.9892,0" Scale="1,1,1" Type="Normal" Name="Point 346" Color="0,0,0,0"/>
     <ObjectPoint Id="1085" Position="138.811,239.518,0" Scale="1,1,1" Type="Normal" Name="Point 347" Color="0,0,0,0"/>
-    <ObjectPoint Id="1086" Position="143.0617,241.2155,0" Scale="1,1,1" Type="Normal" Name="Point 348" Color="0,0,0,0"/>
+    <ObjectPoint Id="1086" Position="118.9116,240.8518,0" Scale="1,1,1" Type="Normal" Name="Point 348" Color="0,0,0,0"/>
     <ObjectPoint Id="1088" Position="122.78,219.592,0" Scale="1,1,1" Type="Normal" Name="Point 349" Color="0,0,0,0"/>
     <ObjectPoint Id="1089" Position="125.7175,216.6855,0" Scale="1,1,1" Type="Normal" Name="Point 350" Color="0,0,0,0"/>
     <ObjectPoint Id="1090" Position="124.994,217.4572,0" Scale="1,1,1" Type="Normal" Name="Point 351" Color="0,0,0,0"/>
@@ -10629,10 +10629,10 @@
     </ObjectPoint>
     <ObjectPoint Id="3116" Position="186.49,194.7421,0" Scale="1,1,1" Type="Normal" Name="Point 1323" Color="0,0,0,0"/>
     <ObjectPoint Id="3117" Position="175.0871,221.709,0" Scale="1,1,1" Type="Normal" Name="Point 1325" Color="0,0,0,0"/>
-    <ObjectPoint Id="3118" Position="181.5517,190.8725,0" Scale="1,1,1" Type="Normal" Name="Point 1324" Color="0,0,0,0"/>
-    <ObjectPoint Id="3119" Position="181.5686,195.017,0" Scale="1,1,1" Type="Normal" Name="Point 1326" Color="0,0,0,0"/>
-    <ObjectPoint Id="3120" Position="191.349,190.7902,0" Scale="1,1,1" Type="Normal" Name="Point 1327" Color="0,0,0,0"/>
-    <ObjectPoint Id="3121" Position="191.3227,195.0085,0" Scale="1,1,1" Type="Normal" Name="Point 1328" Color="0,0,0,0"/>
+    <ObjectPoint Id="3118" Position="180.851,190.6723,0" Scale="1,1,1" Type="Normal" Name="Point 1324" Color="0,0,0,0"/>
+    <ObjectPoint Id="3119" Position="180.868,195.017,0" Scale="1,1,1" Type="Normal" Name="Point 1326" Color="0,0,0,0"/>
+    <ObjectPoint Id="3120" Position="192.2478,190.59,0" Scale="1,1,1" Type="Normal" Name="Point 1327" Color="0,0,0,0"/>
+    <ObjectPoint Id="3121" Position="192.2214,195.0085,0" Scale="1,1,1" Type="Normal" Name="Point 1328" Color="0,0,0,0"/>
     <ObjectPoint Id="3128" Position="189.7268,221.9714,0" Scale="1,1,1" Type="Normal" Name="Point 1331" Color="0,0,0,0"/>
     <ObjectPoint Id="3131" Position="101.8623,52.7287,0" Scale="1,1,1" Type="Normal" Name="Point 2300" Color="0,0,0,0"/>
     <ObjectPoint Id="3132" Position="13.267,162.7172,0" Scale="1,1,1" Type="Normal" Name="Point 1332" Color="0,0,0,0"/>
@@ -12262,22 +12262,22 @@
     <ObjectPoint Id="3840" Position="189.8513,225.1318,0" Scale="1,1,1" Type="Normal" Name="Point 1346" Color="0,0,0,0"/>
     <ObjectPoint Id="3841" Position="189.881,226.4152,0" Scale="1,1,1" Type="Normal" Name="Point 1347" Color="0,0,0,0"/>
     <ObjectPoint Id="3842" Position="188.4995,228.0112,0" Scale="1,1,1" Type="Normal" Name="Point 1348" Color="0,0,0,0"/>
-    <ObjectPoint Id="3843" Position="23,64.25,0" Scale="1,1,1" Type="Normal" Name="Point 1349" Color="0,0,0,0"/>
-    <ObjectPoint Id="3844" Position="26.7998,64.25,0" Scale="1,1,1" Type="Normal" Name="Point 1350" Color="0,0,0,0"/>
-    <ObjectPoint Id="3845" Position="26.7998,62.5197,0" Scale="1,1,1" Type="Normal" Name="Point 1351" Color="0,0,0,0"/>
-    <ObjectPoint Id="3846" Position="23,62.5197,0" Scale="1,1,1" Type="Normal" Name="Point 1352" Color="0,0,0,0"/>
-    <ObjectPoint Id="3847" Position="26.7998,61.0598,0" Scale="1,1,1" Type="Normal" Name="Point 1353" Color="0,0,0,0"/>
-    <ObjectPoint Id="3848" Position="23,61.0598,0" Scale="1,1,1" Type="Normal" Name="Point 1354" Color="0,0,0,0"/>
-    <ObjectPoint Id="3849" Position="26.7998,59.74,0" Scale="1,1,1" Type="Normal" Name="Point 1355" Color="0,0,0,0"/>
-    <ObjectPoint Id="3850" Position="23,59.74,0" Scale="1,1,1" Type="Normal" Name="Point 1356" Color="0,0,0,0"/>
-    <ObjectPoint Id="3851" Position="17.4,64.2697,0" Scale="1,1,1" Type="Normal" Name="Point 1357" Color="0,0,0,0"/>
-    <ObjectPoint Id="3852" Position="21.2,64.2697,0" Scale="1,1,1" Type="Normal" Name="Point 1358" Color="0,0,0,0"/>
-    <ObjectPoint Id="3853" Position="21.2,62.5197,0" Scale="1,1,1" Type="Normal" Name="Point 1359" Color="0,0,0,0"/>
-    <ObjectPoint Id="3854" Position="17.4,62.5197,0" Scale="1,1,1" Type="Normal" Name="Point 1360" Color="0,0,0,0"/>
-    <ObjectPoint Id="3855" Position="21.2,61.0698,0" Scale="1,1,1" Type="Normal" Name="Point 1361" Color="0,0,0,0"/>
-    <ObjectPoint Id="3856" Position="17.4,61.0698,0" Scale="1,1,1" Type="Normal" Name="Point 1362" Color="0,0,0,0"/>
-    <ObjectPoint Id="3857" Position="21.2,59.75,0" Scale="1,1,1" Type="Normal" Name="Point 1363" Color="0,0,0,0"/>
-    <ObjectPoint Id="3858" Position="17.4,59.75,0" Scale="1,1,1" Type="Normal" Name="Point 1364" Color="0,0,0,0"/>
+    <ObjectPoint Id="3843" Position="23,64.6494,0" Scale="1,1,1" Type="Normal" Name="Point 1349" Color="0,0,0,0"/>
+    <ObjectPoint Id="3844" Position="26.7998,64.6494,0" Scale="1,1,1" Type="Normal" Name="Point 1350" Color="0,0,0,0"/>
+    <ObjectPoint Id="3845" Position="26.7998,62.6196,0" Scale="1,1,1" Type="Normal" Name="Point 1351" Color="0,0,0,0"/>
+    <ObjectPoint Id="3846" Position="23,62.6196,0" Scale="1,1,1" Type="Normal" Name="Point 1352" Color="0,0,0,0"/>
+    <ObjectPoint Id="3847" Position="26.7998,60.9597,0" Scale="1,1,1" Type="Normal" Name="Point 1353" Color="0,0,0,0"/>
+    <ObjectPoint Id="3848" Position="23,60.9597,0" Scale="1,1,1" Type="Normal" Name="Point 1354" Color="0,0,0,0"/>
+    <ObjectPoint Id="3849" Position="26.7998,59.3395,0" Scale="1,1,1" Type="Normal" Name="Point 1355" Color="0,0,0,0"/>
+    <ObjectPoint Id="3850" Position="23,59.3395,0" Scale="1,1,1" Type="Normal" Name="Point 1356" Color="0,0,0,0"/>
+    <ObjectPoint Id="3851" Position="17.4,64.6691,0" Scale="1,1,1" Type="Normal" Name="Point 1357" Color="0,0,0,0"/>
+    <ObjectPoint Id="3852" Position="21.2,64.6691,0" Scale="1,1,1" Type="Normal" Name="Point 1358" Color="0,0,0,0"/>
+    <ObjectPoint Id="3853" Position="21.2,62.6196,0" Scale="1,1,1" Type="Normal" Name="Point 1359" Color="0,0,0,0"/>
+    <ObjectPoint Id="3854" Position="17.4,62.6196,0" Scale="1,1,1" Type="Normal" Name="Point 1360" Color="0,0,0,0"/>
+    <ObjectPoint Id="3855" Position="21.2,60.9697,0" Scale="1,1,1" Type="Normal" Name="Point 1361" Color="0,0,0,0"/>
+    <ObjectPoint Id="3856" Position="17.4,60.9697,0" Scale="1,1,1" Type="Normal" Name="Point 1362" Color="0,0,0,0"/>
+    <ObjectPoint Id="3857" Position="21.2,59.3496,0" Scale="1,1,1" Type="Normal" Name="Point 1363" Color="0,0,0,0"/>
+    <ObjectPoint Id="3858" Position="17.4,59.3496,0" Scale="1,1,1" Type="Normal" Name="Point 1364" Color="0,0,0,0"/>
     <ObjectPoint Id="3859" Position="25.1616,90.368,0" Scale="1,1,1" Type="Normal" Name="Point 1365" Color="0,0,0,0"/>
     <ObjectPoint Id="3860" Position="25.9072,71.1545,0" Scale="1,1,1" Type="Normal" Name="Point 1366" Color="0,0,0,0"/>
     <ObjectPoint Id="3861" Position="31.0085,91.7668,0" Scale="1,1,1" Type="Normal" Name="Point 1367" Color="0,0,0,0"/>
@@ -12841,10 +12841,10 @@
     <ObjectPoint Id="4319" Position="185.4794,243.4216,0" Scale="1,1,1" Type="Normal" Name="Point 1526" Color="0,0,0,0"/>
     <ObjectPoint Id="4355" Position="44.8486,107.9162,0" Scale="1,1,1" Type="Normal" Name="90 dirt on reverse" Color="0,0,0,0"/>
     <ObjectPoint Id="4357" Position="235.4448,225.497,0" Scale="1,1,1" Type="Normal" Name="Point 153" Color="0,0,0,0"/>
-    <ObjectPoint Id="4360" Position="232.3188,204.894,0" Scale="1,1,1" Type="Normal" Name="lvl14fatbear" Color="0,0,0,0"/>
-    <ObjectPoint Id="4361" Position="237.0195,201.474,0" Scale="1,1,1" Type="Normal" Name="lvl14fatbear2" Color="0,0,0,0"/>
-    <ObjectPoint Id="4362" Position="233.6567,219.6574,0" Scale="1,1,1" Type="Normal" Name="Point 1527ursa" Color="0,0,0,0"/>
-    <ObjectPoint Id="4363" Position="238.2541,215.2502,0" Scale="1,1,1" Type="Normal" Name="Point 1528ursa" Color="0,0,0,0"/>
+    <ObjectPoint Id="4360" Position="232.1186,205.0937,0" Scale="1,1,1" Type="Normal" Name="lvl14fatbear" Color="0,0,0,0"/>
+    <ObjectPoint Id="4361" Position="238.7888,201.7924,0" Scale="1,1,1" Type="Normal" Name="lvl14fatbear2" Color="0,0,0,0"/>
+    <ObjectPoint Id="4362" Position="230.5576,214.5307,0" Scale="1,1,1" Type="Normal" Name="Point 1527ursa" Color="0,0,0,0"/>
+    <ObjectPoint Id="4363" Position="238.7131,213.3227,0" Scale="1,1,1" Type="Normal" Name="Point 1528ursa" Color="0,0,0,0"/>
     <ObjectPoint Id="4364" Position="244.5625,197.9855,0" Scale="1,1,1" Type="Normal" Name="Point 1529ursasmall" Color="0,0,0,0"/>
     <ObjectPoint Id="4365" Position="244.5656,193.7744,0" Scale="1,1,1" Type="Normal" Name="Point 1530ursasmall" Color="0,0,0,0"/>
     <ObjectPoint Id="4366" Position="14,23,0" Scale="1,1,1" Type="Normal" Name="Point 2129" Color="0,0,0,0"/>
@@ -13022,10 +13022,10 @@
     <ObjectPoint Id="4548" Position="238.2062,212.8513,0" Scale="1,1,1" Type="Normal" Name="Point 1530" Color="0,0,0,0"/>
     <ObjectPoint Id="4549" Position="231.437,212.7954,0" Scale="1,1,1" Type="Normal" Name="Point 1531" Color="0,0,0,0"/>
     <ObjectPoint Id="4575" Position="201.039,144.1674,0" Scale="1,1,1" Type="Normal" Name="lvl17PhoenixSpawn2" Color="0,0,0,0"/>
-    <ObjectPoint Id="4578" Position="222.2966,233,0" Scale="1,1,1" Type="Normal" Name="Point 1532" Color="0,0,0,0"/>
-    <ObjectPoint Id="4579" Position="227.5964,233,0" Scale="1,1,1" Type="Normal" Name="Point 1533" Color="0,0,0,0"/>
-    <ObjectPoint Id="4583" Position="221.6987,231,0" Scale="1,1,1" Type="Normal" Name="Point 1534" Color="0,0,0,0"/>
-    <ObjectPoint Id="4587" Position="228.0981,231,0" Scale="1,1,1" Type="Normal" Name="Point 1535" Color="0,0,0,0"/>
+    <ObjectPoint Id="4578" Position="222.2966,232.3994,0" Scale="1,1,1" Type="Normal" Name="Point 1532" Color="0,0,0,0"/>
+    <ObjectPoint Id="4579" Position="227.5964,232.3994,0" Scale="1,1,1" Type="Normal" Name="Point 1533" Color="0,0,0,0"/>
+    <ObjectPoint Id="4583" Position="221.6987,229.3984,0" Scale="1,1,1" Type="Normal" Name="Point 1534" Color="0,0,0,0"/>
+    <ObjectPoint Id="4587" Position="228.0981,229.3984,0" Scale="1,1,1" Type="Normal" Name="Point 1535" Color="0,0,0,0"/>
     <ObjectPoint Id="4588" Position="240,197.5,0" Scale="1,1,1" Type="Normal" Name="Point 1536" Color="0,0,0,0"/>
     <ObjectPoint Id="4589" Position="240,202,0" Scale="1,1,1" Type="Normal" Name="Point 1537" Color="0,0,0,0"/>
     <ObjectPoint Id="4590" Position="238,197.5,0" Scale="1,1,1" Type="Normal" Name="Point 1538" Color="0,0,0,0"/>
@@ -13086,12 +13086,12 @@
     <ObjectPoint Id="4682" Position="90.622,87.0378,0" Scale="1,1,1" Type="Normal" Name="Point 1589ex" Color="0,0,0,0"/>
     <ObjectPoint Id="4683" Position="82.6313,94.9538,0" Scale="1,1,1" Type="Normal" Name="Point 1590ex" Color="0,0,0,0"/>
     <ObjectPoint Id="4684" Position="81.5415,88.9267,0" Scale="1,1,1" Type="Normal" Name="Point 1591ex" Color="0,0,0,0"/>
-    <ObjectPoint Id="4685" Position="83.5,96.5,0" Scale="1,1,1" Type="Normal" Name="Point 1588" Color="0,0,0,0"/>
-    <ObjectPoint Id="4686" Position="89.5,96.5,0" Scale="1,1,1" Type="Normal" Name="Point 1589" Color="0,0,0,0"/>
+    <ObjectPoint Id="4685" Position="83.5,96.4,0" Scale="1,1,1" Type="Normal" Name="Point 1588" Color="0,0,0,0"/>
+    <ObjectPoint Id="4686" Position="89.5,96.4,0" Scale="1,1,1" Type="Normal" Name="Point 1589" Color="0,0,0,0"/>
     <ObjectPoint Id="4687" Position="89.5,97.5,0" Scale="1,1,1" Type="Normal" Name="Point 1590" Color="0,0,0,0"/>
     <ObjectPoint Id="4688" Position="83.5,97.5,0" Scale="1,1,1" Type="Normal" Name="Point 1591" Color="0,0,0,0"/>
-    <ObjectPoint Id="4689" Position="83.5,98.5,0" Scale="1,1,1" Type="Normal" Name="Point 1592" Color="0,0,0,0"/>
-    <ObjectPoint Id="4690" Position="89.5,98.5,0" Scale="1,1,1" Type="Normal" Name="Point 1593" Color="0,0,0,0"/>
+    <ObjectPoint Id="4689" Position="83.5,98.5998,0" Scale="1,1,1" Type="Normal" Name="Point 1592" Color="0,0,0,0"/>
+    <ObjectPoint Id="4690" Position="89.5,98.5998,0" Scale="1,1,1" Type="Normal" Name="Point 1593" Color="0,0,0,0"/>
     <ObjectPoint Id="4691" Position="83.981,99.6455,0" Scale="1,1,1" Type="Normal" Name="Point 1594" Color="0,0,0,0"/>
     <ObjectPoint Id="4692" Position="83.988,103.3203,0" Scale="1,1,1" Type="Normal" Name="Point 1595" Color="0,0,0,0"/>
     <ObjectPoint Id="4693" Position="91.0163,105.718,0" Scale="1,1,1" Type="Normal" Name="Point 1596" Color="0,0,0,0"/>
@@ -13131,8 +13131,8 @@
     </ObjectPoint>
     <ObjectPoint Id="4729" Position="207.5341,163.4301,0" Scale="1,1,1" Type="Normal" Name="lvl16bonus2" Color="0,0,0,0"/>
     <ObjectPoint Id="4730" Position="223.0771,126.4963,0" Scale="1,1,1" Type="Normal" Name="lvl16bonus3" Color="0,0,0,0"/>
-    <ObjectPoint Id="4731" Position="209.6994,122.699,0" Scale="1,1,1" Type="Normal" Name="lvl16ze1_1" Color="0,0,0,0"/>
-    <ObjectPoint Id="4732" Position="213.898,127.3974,0" Scale="1,1,1" Type="Normal" Name="lvl16ze1_2" Color="0,0,0,0"/>
+    <ObjectPoint Id="4731" Position="209.4992,122.699,0" Scale="1,1,1" Type="Normal" Name="lvl16ze1_1" Color="0,0,0,0"/>
+    <ObjectPoint Id="4732" Position="213.8974,127.5971,0" Scale="1,1,1" Type="Normal" Name="lvl16ze1_2" Color="0,0,0,0"/>
     <ObjectPoint Id="4733" Position="210.6994,122.699,0" Scale="1,1,1" Type="Normal" Name="lvl16ze2_1" Color="0,0,0,0"/>
     <ObjectPoint Id="4734" Position="215.3972,127.8967,0" Scale="1,1,1" Type="Normal" Name="lvl16ze2_2" Color="0,0,0,0"/>
     <ObjectPoint Id="4738" Position="233.5,119.4985,0" Scale="1,1,1" Type="Normal" Name="lvl16_cswing3_1" Color="0,0,0,0"/>
@@ -13146,6 +13146,11 @@
     <ObjectPoint Id="4746" Position="203.5,128.5,0" Scale="1,1,1" Type="Normal" Name="lvl16_z1_1" Color="0,0,0,0"/>
     <ObjectPoint Id="4747" Position="198.5,128.5,0" Scale="1,1,1" Type="Normal" Name="lvl16_z1_2" Color="0,0,0,0"/>
     <ObjectPoint Id="4748" Position="198.5,123.5,0" Scale="1,1,1" Type="Normal" Name="lvl16_z1_3" Color="0,0,0,0"/>
+    <ObjectPoint Id="4749" Position="61.672,136.7143,0" Scale="1,1,1" Type="Normal" Name="Point 535" Color="0,0,0,0"/>
+    <ObjectPoint Id="4750" Position="96.5026,138.1713,0" Scale="1,1,1" Type="Normal" Name="Point 536" Color="0,0,0,0"/>
+    <ObjectPoint Id="4751" Position="56.4877,72.6647,0" Scale="1,1,1" Type="Normal" Name="lvl21_karak2_1" Color="0,0,0,0"/>
+    <ObjectPoint Id="4752" Position="56.688,70.602,0" Scale="1,1,1" Type="Normal" Name="lvl21_karak3_1" Color="0,0,0,0"/>
+    <ObjectPoint Id="4753" Position="56.764,69.2124,0" Scale="1,1,1" Type="Normal" Name="lvl21_karak4_1" Color="0,0,0,0"/>
     <ObjectPoint Id="4812" Position="187,127.8957,0" Scale="1,1,1" Type="Normal" Name="Point 1625" Color="0,0,0,0"/>
     <ObjectPoint Id="4813" Position="191.1997,127.8957,0" Scale="1,1,1" Type="Normal" Name="Point 1626" Color="0,0,0,0"/>
     <ObjectPoint Id="4814" Position="215.3991,131.649,0" Scale="1,1,1" Type="Normal" Name="Point 1627ex" Color="0,0,0,0"/>
@@ -13460,16 +13465,16 @@
     <ObjectPoint Id="5346" Position="215.5544,103.0854,0" Scale="1,1,1" Type="Normal" Name="Point 1902" Color="0,0,0,0"/>
     <ObjectPoint Id="5347" Position="224.648,96.5874,0" Scale="1,1,1" Type="Normal" Name="Point 1903" Color="0,0,0,0"/>
     <ObjectPoint Id="5348" Position="222.8566,95.2978,0" Scale="1,1,1" Type="Normal" Name="Point 1904" Color="0,0,0,0"/>
-    <ObjectPoint Id="5350" Position="77.5498,51,0" Scale="1,1,1" Type="Normal" Name="lvl21BPatrol_8" Color="0,0,0,0"/>
-    <ObjectPoint Id="5351" Position="76.45,51,0" Scale="1,1,1" Type="Normal" Name="lvl21BPatrol_1" Color="0,0,0,0"/>
+    <ObjectPoint Id="5350" Position="77.5498,48.0971,0" Scale="1,1,1" Type="Normal" Name="lvl21BPatrol_8" Color="0,0,0,0"/>
+    <ObjectPoint Id="5351" Position="75.8474,48.0971,0" Scale="1,1,1" Type="Normal" Name="lvl21BPatrol_1" Color="0,0,0,0"/>
     <ObjectPoint Id="5352" Position="77.0236,60.0468,0" Scale="1,1,1" Type="Normal" Name="Point 1907iceWiper" Color="0,0,0,0"/>
-    <ObjectPoint Id="5353" Position="76.45,45.7697,0" Scale="1,1,1" Type="Normal" Name="lvl21BPatrol_2" Color="0,0,0,0"/>
+    <ObjectPoint Id="5353" Position="75.8474,45.7697,0" Scale="1,1,1" Type="Normal" Name="lvl21BPatrol_2" Color="0,0,0,0"/>
     <ObjectPoint Id="5354" Position="72.8652,45.7634,0" Scale="1,1,1" Type="Normal" Name="lvl21BPatrol_3" Color="0,0,0,0"/>
-    <ObjectPoint Id="5355" Position="68.5522,55.4392,0" Scale="1,1,1" Type="Normal" Name="Point 1910" Color="0,0,0,0"/>
-    <ObjectPoint Id="5356" Position="64.366,51.1237,0" Scale="1,1,1" Type="Normal" Name="Point 1911" Color="0,0,0,0"/>
+    <ObjectPoint Id="5355" Position="70.151,58.6667,0" Scale="1,1,1" Type="Normal" Name="Point 1910" Color="0,0,0,0"/>
+    <ObjectPoint Id="5356" Position="69.6123,58.0158,0" Scale="1,1,1" Type="Normal" Name="Point 1911" Color="0,0,0,0"/>
     <ObjectPoint Id="5357" Position="52,55,0" Scale="1,1,1" Type="Normal" Name="Point 1912icerotater" Color="0,0,0,0"/>
-    <ObjectPoint Id="5358" Position="62.084,64.1484,0" Scale="1,1,1" Type="Normal" Name="Point 1907" Color="0,0,0,0"/>
-    <ObjectPoint Id="5359" Position="56,58,0" Scale="1,1,1" Type="Normal" Name="Point 1912" Color="0,0,0,0"/>
+    <ObjectPoint Id="5358" Position="61.222,64.7114,0" Scale="1,1,1" Type="Normal" Name="Point 1907" Color="0,0,0,0"/>
+    <ObjectPoint Id="5359" Position="55.222,58.7114,0" Scale="1,1,1" Type="Normal" Name="Point 1912" Color="0,0,0,0"/>
     <ObjectPoint Id="5360" Position="66.0964,58.0673,0" Scale="1,1,1" Type="Normal" Name="Point 1913" Color="0,0,0,0"/>
     <ObjectPoint Id="5361" Position="59.9648,52.0163,0" Scale="1,1,1" Type="Normal" Name="Point 1914" Color="0,0,0,0"/>
     <ObjectPoint Id="5362" Position="55.5683,54.5261,0" Scale="1,1,1" Type="Normal" Name="Point 1915" Color="0,0,0,0"/>
@@ -13644,30 +13649,30 @@
     <ObjectPoint Id="5532" Position="64.9013,77.621,0" Scale="1,1,1" Type="Normal" Name="Point 2084" Color="0,0,0,0"/>
     <ObjectPoint Id="5533" Position="57.1518,67.1813,0" Scale="1,1,1" Type="Normal" Name="Point 2085" Color="0,0,0,0"/>
     <ObjectPoint Id="5534" Position="52.2854,63.4985,0" Scale="1,1,1" Type="Normal" Name="Point 2086" Color="0,0,0,0"/>
-    <ObjectPoint Id="5535" Position="78.7482,56.3427,0" Scale="1,1,1" Type="Normal" Name="Point 2087" Color="0,0,0,0"/>
-    <ObjectPoint Id="5536" Position="77.5153,55.5966,0" Scale="1,1,1" Type="Normal" Name="Point 2088" Color="0,0,0,0"/>
-    <ObjectPoint Id="5537" Position="76.1701,55.231,0" Scale="1,1,1" Type="Normal" Name="Point 2089" Color="0,0,0,0"/>
-    <ObjectPoint Id="5538" Position="74.6484,55.0236,0" Scale="1,1,1" Type="Normal" Name="Point 2090" Color="0,0,0,0"/>
-    <ObjectPoint Id="5539" Position="72.9978,54.9523,0" Scale="1,1,1" Type="Normal" Name="Point 2091" Color="0,0,0,0"/>
-    <ObjectPoint Id="5540" Position="69.5795,54.9602,0" Scale="1,1,1" Type="Normal" Name="Point 2092" Color="0,0,0,0"/>
-    <ObjectPoint Id="5541" Position="79.6293,55.534,0" Scale="1,1,1" Type="Normal" Name="Point 2093" Color="0,0,0,0"/>
-    <ObjectPoint Id="5542" Position="78.3803,54.6928,0" Scale="1,1,1" Type="Normal" Name="Point 2094" Color="0,0,0,0"/>
-    <ObjectPoint Id="5543" Position="77.1257,54.2827,0" Scale="1,1,1" Type="Normal" Name="Point 2095" Color="0,0,0,0"/>
-    <ObjectPoint Id="5544" Position="75.5627,54.0903,0" Scale="1,1,1" Type="Normal" Name="Point 2096" Color="0,0,0,0"/>
-    <ObjectPoint Id="5545" Position="73.8786,54.0202,0" Scale="1,1,1" Type="Normal" Name="Point 2097" Color="0,0,0,0"/>
-    <ObjectPoint Id="5546" Position="71.4965,54.0083,0" Scale="1,1,1" Type="Normal" Name="Point 2098" Color="0,0,0,0"/>
-    <ObjectPoint Id="5547" Position="80.353,54.5932,0" Scale="1,1,1" Type="Normal" Name="Point 2099" Color="0,0,0,0"/>
-    <ObjectPoint Id="5548" Position="79.104,53.7521,0" Scale="1,1,1" Type="Normal" Name="Point 2100" Color="0,0,0,0"/>
-    <ObjectPoint Id="5549" Position="77.8652,53.3427,0" Scale="1,1,1" Type="Normal" Name="Point 2101" Color="0,0,0,0"/>
-    <ObjectPoint Id="5550" Position="76.2495,53.2185,0" Scale="1,1,1" Type="Normal" Name="Point 2102" Color="0,0,0,0"/>
-    <ObjectPoint Id="5551" Position="74.6022,53.1372,0" Scale="1,1,1" Type="Normal" Name="Point 2103" Color="0,0,0,0"/>
-    <ObjectPoint Id="5552" Position="72.1926,53.0046,0" Scale="1,1,1" Type="Normal" Name="Point 2104" Color="0,0,0,0"/>
-    <ObjectPoint Id="5553" Position="75.4147,52.3071,0" Scale="1,1,1" Type="Normal" Name="Point 2105" Color="0,0,0,0"/>
-    <ObjectPoint Id="5554" Position="69.1997,54,0" Scale="1,1,1" Type="Normal" Name="Point 2106" Color="0,0,0,0"/>
-    <ObjectPoint Id="5555" Position="68.772,52.916,0" Scale="1,1,1" Type="Normal" Name="Point 2107" Color="0,0,0,0"/>
-    <ObjectPoint Id="5556" Position="74.4001,52.1716,0" Scale="1,1,1" Type="Normal" Name="Point 2108" Color="0,0,0,0"/>
-    <ObjectPoint Id="5557" Position="72.3762,51.97,0" Scale="1,1,1" Type="Normal" Name="Point 2109" Color="0,0,0,0"/>
-    <ObjectPoint Id="5559" Position="68.2246,51.6562,0" Scale="1,1,1" Type="Normal" Name="Point 2111" Color="0,0,0,0"/>
+    <ObjectPoint Id="5535" Position="93.9436,75.7695,0" Scale="1,1,1" Type="Normal" Name="Point 2087" Color="0,0,0,0"/>
+    <ObjectPoint Id="5536" Position="92.7106,75.0234,0" Scale="1,1,1" Type="Normal" Name="Point 2088" Color="0,0,0,0"/>
+    <ObjectPoint Id="5537" Position="91.3654,74.6577,0" Scale="1,1,1" Type="Normal" Name="Point 2089" Color="0,0,0,0"/>
+    <ObjectPoint Id="5538" Position="89.8437,74.4504,0" Scale="1,1,1" Type="Normal" Name="Point 2090" Color="0,0,0,0"/>
+    <ObjectPoint Id="5539" Position="88.193,74.3791,0" Scale="1,1,1" Type="Normal" Name="Point 2091" Color="0,0,0,0"/>
+    <ObjectPoint Id="5540" Position="84.775,74.387,0" Scale="1,1,1" Type="Normal" Name="Point 2092" Color="0,0,0,0"/>
+    <ObjectPoint Id="5541" Position="94.8247,74.9606,0" Scale="1,1,1" Type="Normal" Name="Point 2093" Color="0,0,0,0"/>
+    <ObjectPoint Id="5542" Position="93.5756,74.1196,0" Scale="1,1,1" Type="Normal" Name="Point 2094" Color="0,0,0,0"/>
+    <ObjectPoint Id="5543" Position="92.321,73.7094,0" Scale="1,1,1" Type="Normal" Name="Point 2095" Color="0,0,0,0"/>
+    <ObjectPoint Id="5544" Position="90.758,73.517,0" Scale="1,1,1" Type="Normal" Name="Point 2096" Color="0,0,0,0"/>
+    <ObjectPoint Id="5545" Position="89.074,73.447,0" Scale="1,1,1" Type="Normal" Name="Point 2097" Color="0,0,0,0"/>
+    <ObjectPoint Id="5546" Position="86.692,73.435,0" Scale="1,1,1" Type="Normal" Name="Point 2098" Color="0,0,0,0"/>
+    <ObjectPoint Id="5547" Position="95.5483,74.02,0" Scale="1,1,1" Type="Normal" Name="Point 2099" Color="0,0,0,0"/>
+    <ObjectPoint Id="5548" Position="94.2993,73.179,0" Scale="1,1,1" Type="Normal" Name="Point 2100" Color="0,0,0,0"/>
+    <ObjectPoint Id="5549" Position="93.0605,72.7695,0" Scale="1,1,1" Type="Normal" Name="Point 2101" Color="0,0,0,0"/>
+    <ObjectPoint Id="5550" Position="91.4448,72.6452,0" Scale="1,1,1" Type="Normal" Name="Point 2102" Color="0,0,0,0"/>
+    <ObjectPoint Id="5551" Position="89.7976,72.564,0" Scale="1,1,1" Type="Normal" Name="Point 2103" Color="0,0,0,0"/>
+    <ObjectPoint Id="5552" Position="87.388,72.4313,0" Scale="1,1,1" Type="Normal" Name="Point 2104" Color="0,0,0,0"/>
+    <ObjectPoint Id="5553" Position="90.61,71.734,0" Scale="1,1,1" Type="Normal" Name="Point 2105" Color="0,0,0,0"/>
+    <ObjectPoint Id="5554" Position="84.395,73.4267,0" Scale="1,1,1" Type="Normal" Name="Point 2106" Color="0,0,0,0"/>
+    <ObjectPoint Id="5555" Position="83.9672,72.3427,0" Scale="1,1,1" Type="Normal" Name="Point 2107" Color="0,0,0,0"/>
+    <ObjectPoint Id="5556" Position="89.5954,71.5983,0" Scale="1,1,1" Type="Normal" Name="Point 2108" Color="0,0,0,0"/>
+    <ObjectPoint Id="5557" Position="87.5715,71.3967,0" Scale="1,1,1" Type="Normal" Name="Point 2109" Color="0,0,0,0"/>
+    <ObjectPoint Id="5559" Position="83.42,71.083,0" Scale="1,1,1" Type="Normal" Name="Point 2111" Color="0,0,0,0"/>
     <ObjectPoint Id="5569" Position="21,35,0" Scale="1,1,1" Type="Normal" Name="Point 2110lvlup" Color="0,0,0,0"/>
     <ObjectPoint Id="5572" Position="11,45,0" Scale="1,1,1" Type="Normal" Name="lvl22Spikes1TopLeft" Color="0,0,0,0"/>
     <ObjectPoint Id="5573" Position="17,39,0" Scale="1,1,1" Type="Normal" Name="lvl22Spikes1BotRight" Color="0,0,0,0"/>
@@ -13865,8 +13870,8 @@
     <ObjectPoint Id="5876" Position="72.2995,9.5,0" Scale="1,1,1" Type="Normal" Name="lvl23Attck2" Color="0,0,0,0"/>
     <ObjectPoint Id="5877" Position="81.8867,6.802,0" Scale="1,1,1" Type="Normal" Name="lvl23Attck3" Color="0,0,0,0"/>
     <ObjectPoint Id="5878" Position="81.5,9.5,0" Scale="1,1,1" Type="Normal" Name="lvl23Attck4" Color="0,0,0,0"/>
-    <ObjectPoint Id="5879" Position="79.9965,57.7336,0" Scale="1,1,1" Type="Normal" Name="lvl21Cata03Dest" Color="0,0,0,0"/>
-    <ObjectPoint Id="5880" Position="67.5732,57.4155,0" Scale="1,1,1" Type="Normal" Name="lvl21Cata1Dest" Color="0,0,0,0"/>
+    <ObjectPoint Id="5879" Position="82.9875,60.9934,0" Scale="1,1,1" Type="Normal" Name="lvl21Cata03Dest" Color="0,0,0,0"/>
+    <ObjectPoint Id="5880" Position="77.0422,56.7507,0" Scale="1,1,1" Type="Normal" Name="lvl21Cata1Dest" Color="0,0,0,0"/>
     <ObjectPoint Id="5882" Position="19.9643,94.3586,0" Scale="1,1,1" Type="Normal" Name="Point 2336" Color="0,0,0,0"/>
     <ObjectPoint Id="5883" Position="97.8312,44.9316,0" Scale="1,1,1" Type="Normal" Name="Point 2338" Color="0,0,0,0"/>
     <ObjectPoint Id="5884" Position="97.4465,46.3266,0" Scale="1,1,1" Type="Normal" Name="Point 2339" Color="0,0,0,0"/>

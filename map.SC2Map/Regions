@@ -245,101 +245,10 @@
             <radius value="3.252"/>
         </shape>
     </region>
-    <region id="71">
-        <name value="lvl03DTregion01"/>
-        <shape type="circle">
-            <center value="119.5068,237.4335"/>
-            <radius value="0.3771"/>
-        </shape>
-        <shape type="circle">
-            <center value="119.9196,236.9262"/>
-            <radius value="0.3771"/>
-        </shape>
-        <shape type="circle">
-            <center value="120.3122,236.4492"/>
-            <radius value="0.3771"/>
-        </shape>
-        <shape type="circle">
-            <center value="120.5788,235.9094"/>
-            <radius value="0.3771"/>
-        </shape>
-        <shape type="circle">
-            <center value="120.718,235.3645"/>
-            <radius value="0.3771"/>
-        </shape>
-        <shape type="circle">
-            <center value="120.3374,235.0021"/>
-            <radius value="0.3771"/>
-        </shape>
-        <shape type="circle">
-            <center value="119.9697,234.5961"/>
-            <radius value="0.3771"/>
-        </shape>
-        <shape type="circle">
-            <center value="119.543,234.2775"/>
-            <radius value="0.3771"/>
-        </shape>
-        <shape type="circle">
-            <center value="119.208,233.9787"/>
-            <radius value="0.3771"/>
-        </shape>
-        <shape type="circle">
-            <center value="118.7448,233.6293"/>
-            <radius value="0.3771"/>
-        </shape>
-        <shape type="circle">
-            <center value="118.5493,240.2375"/>
-            <radius value="0.3771"/>
-        </shape>
-        <shape type="circle">
-            <center value="118.1245,239.8745"/>
-            <radius value="0.3771"/>
-        </shape>
-        <shape type="circle">
-            <center value="117.6877,239.4663"/>
-            <radius value="0.3771"/>
-        </shape>
-        <shape type="circle">
-            <center value="117.3564,238.9313"/>
-            <radius value="0.3771"/>
-        </shape>
-        <shape type="circle">
-            <center value="117.176,238.4055"/>
-            <radius value="0.3771"/>
-        </shape>
-        <shape type="circle">
-            <center value="116.9965,237.966"/>
-            <radius value="0.3771"/>
-        </shape>
-        <shape type="circle">
-            <center value="117.2272,237.396"/>
-            <radius value="0.3771"/>
-        </shape>
-        <shape type="circle">
-            <center value="117.534,236.9353"/>
-            <radius value="0.3771"/>
-        </shape>
-        <shape type="circle">
-            <center value="117.8295,236.5925"/>
-            <radius value="0.3771"/>
-        </shape>
-        <shape type="circle">
-            <center value="118.1611,236.1582"/>
-            <radius value="0.3771"/>
-        </shape>
-        <shape type="circle">
-            <center value="118.2888,235.8703"/>
-            <radius value="0.3771"/>
-        </shape>
-        <shape type="circle">
-            <center value="118.7382,240.465"/>
-            <radius value="0.3771"/>
-        </shape>
-    </region>
     <region id="73">
         <name value="lvl03ZealotWavePatrol"/>
         <shape type="rect">
-            <quad value="146.905,221.4101,152.1542,242.384"/>
+            <quad value="146.4055,221.3405,152.5463,242.384"/>
         </shape>
     </region>
     <region id="76">
@@ -478,12 +387,6 @@
         <shape type="rect">
             <negative/>
             <quad value="82.6784,150.8737,83.7854,154.3706"/>
-        </shape>
-    </region>
-    <region id="85">
-        <name value="lvl04StraightIce01"/>
-        <shape type="rect">
-            <quad value="80.0126,164.992,89.5124,168.0615"/>
         </shape>
     </region>
     <region id="86">
@@ -767,14 +670,14 @@
         <name value="lvl04DirectionForcer1"/>
         <shape type="circle">
             <center value="87.5,166.5"/>
-            <radius value="1.5498"/>
+            <radius value="1.7458"/>
         </shape>
     </region>
     <region id="100">
         <name value="lvl04DirectionForcer2"/>
         <shape type="circle">
             <center value="96.5,166.5"/>
-            <radius value="1.5498"/>
+            <radius value="1.762"/>
         </shape>
     </region>
     <region id="101">
@@ -1132,6 +1035,7 @@
     <region id="122">
         <name value="lvl05Region"/>
         <color value="255,0,0,0"/>
+        <invisible/>
         <shape type="rect">
             <quad value="120.2453,155.1916,159.7436,187.6718"/>
         </shape>
@@ -1357,170 +1261,6 @@
             <quad value="114.201,106.2124,118.1687,108.3137"/>
         </shape>
     </region>
-    <region id="138">
-        <name value="lvl06Ice01"/>
-        <shape type="rect">
-            <quad value="114.195,108.2756,116.3127,114.6845"/>
-        </shape>
-        <shape type="circle">
-            <center value="115.268,118.0051"/>
-            <radius value="4.0498"/>
-        </shape>
-        <shape type="circle">
-            <center value="118.999,117.9914"/>
-            <radius value="4.0498"/>
-        </shape>
-        <shape type="rect">
-            <quad value="115.488,120.4116,119.0407,122.056"/>
-        </shape>
-        <shape type="rect">
-            <quad value="115.3142,113.9616,118.867,115.606"/>
-        </shape>
-    </region>
-    <region id="140">
-        <name value="lvl06LowPDeath01"/>
-        <color value="255,255,255,0"/>
-        <shape type="rect">
-            <quad value="110.4953,105.329,123.6235,122.4638"/>
-        </shape>
-        <shape type="rect">
-            <quad value="108.986,123.1611,116.875,130.7556"/>
-        </shape>
-    </region>
-    <region id="139">
-        <name value="lvl06AlwaysDeath01"/>
-        <color value="255,255,0,0"/>
-        <shape type="circle">
-            <center value="115.2751,117.993"/>
-            <radius value="1.863"/>
-        </shape>
-        <shape type="rect">
-            <quad value="115.0712,116.076,119.0952,119.9248"/>
-        </shape>
-        <shape type="circle">
-            <center value="119.0166,118.0488"/>
-            <radius value="1.863"/>
-        </shape>
-        <shape type="circle">
-            <center value="118.8432,117.7998"/>
-            <radius value="1.7465"/>
-        </shape>
-        <shape type="circle">
-            <center value="115.4177,117.9077"/>
-            <radius value="1.863"/>
-        </shape>
-        <shape type="circle">
-            <center value="115.3962,118.089"/>
-            <radius value="1.863"/>
-        </shape>
-    </region>
-    <region id="143">
-        <name value="lvl06AlwaysDeath02"/>
-        <color value="255,255,0,0"/>
-        <shape type="diamond">
-            <center value="115.969,131.9245"/>
-            <width value="0.632"/>
-            <height value="1.328"/>
-        </shape>
-        <shape type="diamond">
-            <center value="115.941,136.1433"/>
-            <width value="1.262"/>
-            <height value="0.708"/>
-        </shape>
-        <shape type="diamond">
-            <center value="128.3605,144.0493"/>
-            <width value="1.6186"/>
-            <height value="0.8093"/>
-        </shape>
-        <shape type="diamond">
-            <center value="135.5661,144.0285"/>
-            <width value="0.6247"/>
-            <height value="1.4233"/>
-        </shape>
-        <shape type="diamond">
-            <center value="116.9294,130.4826"/>
-            <width value="0.625"/>
-            <height value="1.6237"/>
-        </shape>
-        <shape type="diamond">
-            <center value="109.1586,123.4821"/>
-            <width value="0.5441"/>
-            <height value="1.8562"/>
-        </shape>
-        <shape type="diamond">
-            <center value="109.0312,130.4907"/>
-            <width value="1.7722"/>
-            <height value="0.6457"/>
-        </shape>
-        <shape type="diamond">
-            <center value="116.9313,123.508"/>
-            <width value="1.6652"/>
-            <height value="0.602"/>
-        </shape>
-        <shape type="diamond">
-            <center value="136.0244,129.1318"/>
-            <width value="0.6503"/>
-            <height value="1.6816"/>
-        </shape>
-    </region>
-    <region id="141">
-        <name value="lvl06Ice02"/>
-        <shape type="circle">
-            <center value="144.439,132.4802"/>
-            <radius value="3.5"/>
-        </shape>
-        <shape type="circle">
-            <center value="144.5187,132.3093"/>
-            <radius value="3.5"/>
-        </shape>
-        <shape type="circle">
-            <center value="144.1435,132.5195"/>
-            <radius value="3.5"/>
-        </shape>
-        <shape type="rect">
-            <quad value="136.3666,131.9902,143.973,136.0097"/>
-        </shape>
-        <shape type="rect">
-            <quad value="143.9802,125.759,148.0197,132.1916"/>
-        </shape>
-        <shape type="circle">
-            <negative/>
-            <center value="142.1843,130.1862"/>
-            <radius value="1.791"/>
-        </shape>
-        <shape type="rect">
-            <negative/>
-            <quad value="139.5703,129.9235,142.3173,131.9802"/>
-        </shape>
-        <shape type="rect">
-            <negative/>
-            <quad value="142.303,127.4711,143.9697,129.9985"/>
-        </shape>
-        <shape type="rect">
-            <quad value="116.1208,131.8891,119.4858,133.401"/>
-        </shape>
-        <shape type="rect">
-            <negative/>
-            <quad value="115.871,132.1435,120.6845,134.0434"/>
-        </shape>
-    </region>
-    <region id="142">
-        <name value="lvl06LowPDeath02"/>
-        <color value="255,255,255,0"/>
-        <shape type="rect">
-            <quad value="141.7524,129.0957,148.8403,136.558"/>
-        </shape>
-        <shape type="rect">
-            <quad value="131.6518,113.4133,148.4716,122.9777"/>
-        </shape>
-        <shape type="rect">
-            <negative/>
-            <quad value="131.0173,121.0822,133.7172,123.0483"/>
-        </shape>
-        <shape type="rect">
-            <quad value="127.9777,135.8803,136.0722,144.3903"/>
-        </shape>
-    </region>
     <region id="145">
         <name value="lvl06LandRegion01"/>
         <shape type="rect">
@@ -1538,60 +1278,6 @@
         <shape type="circle">
             <center value="113.0278,127.023"/>
             <radius value="1.268"/>
-        </shape>
-    </region>
-    <region id="144">
-        <name value="lvl06Ice03"/>
-        <shape type="circle">
-            <center value="140,122"/>
-            <radius value="8.025"/>
-        </shape>
-        <shape type="circle">
-            <negative/>
-            <center value="139.9995,121.9987"/>
-            <radius value="3.8498"/>
-        </shape>
-        <shape type="rect">
-            <negative/>
-            <quad value="131.8247,123.047,148.2878,131.1035"/>
-        </shape>
-        <shape type="circle">
-            <negative/>
-            <center value="139.984,122.586"/>
-            <radius value="3.9272"/>
-        </shape>
-        <shape type="circle">
-            <negative/>
-            <center value="139.934,123.001"/>
-            <radius value="3.9272"/>
-        </shape>
-        <shape type="circle">
-            <negative/>
-            <center value="140.0588,123.082"/>
-            <radius value="3.9272"/>
-        </shape>
-        <shape type="circle">
-            <negative/>
-            <center value="140.03,122.532"/>
-            <radius value="3.9272"/>
-        </shape>
-        <shape type="circle">
-            <negative/>
-            <center value="139.5871,122.1401"/>
-            <radius value="3.5617"/>
-        </shape>
-        <shape type="circle">
-            <negative/>
-            <center value="139.582,122.6835"/>
-            <radius value="3.5617"/>
-        </shape>
-    </region>
-    <region id="148">
-        <name value="lvl06Ice04"/>
-        <shape type="diamond">
-            <center value="131.935,125.1384"/>
-            <width value="0.5954"/>
-            <height value="1.5344"/>
         </shape>
     </region>
     <region id="149">
@@ -2079,6 +1765,7 @@
     <region id="132">
         <name value="lvl0607Region"/>
         <color value="255,255,255,255"/>
+        <invisible/>
         <shape type="rect">
             <quad value="109.7197,109.1357,148.0986,144.1354"/>
         </shape>
@@ -6581,20 +6268,6 @@
             <quad value="196.81,95.7717,217.666,115.3554"/>
         </shape>
     </region>
-    <region id="440">
-        <name value="lvl21NoTurnIce01"/>
-        <invisible/>
-        <shape type="diamond">
-            <center value="61.8925,57.6967"/>
-            <width value="13.7294"/>
-            <height value="1.6105"/>
-        </shape>
-        <shape type="diamond">
-            <center value="61.911,58.0224"/>
-            <width value="6.0231"/>
-            <height value="13.0913"/>
-        </shape>
-    </region>
     <region id="443">
         <name value="lvl21PLand03"/>
         <invisible/>
@@ -6871,7 +6544,7 @@
     <region id="456">
         <name value="lvl21Slab01"/>
         <shape type="diamond">
-            <center value="56.1887,49.4028"/>
+            <center value="71.7021,47.2221"/>
             <width value="1.939"/>
             <height value="1.6103"/>
         </shape>
@@ -9578,47 +9251,20 @@
             <quad value="82.5554,9.9353,84.475,11.5842"/>
         </shape>
     </region>
-    <region id="487">
-        <name value="lvl21Cata01"/>
-        <shape type="diamond">
-            <center value="63.596,61.286"/>
-            <width value="1.0134"/>
-            <height value="1.0341"/>
-        </shape>
-    </region>
     <region id="549">
         <name value="lvl21Cata02"/>
-        <shape type="rect">
-            <quad value="67.572,57.0651,68.763,58.348"/>
-        </shape>
         <shape type="diamond">
-            <center value="67.9841,57.8925"/>
-            <width value="1.7395"/>
-            <height value="0.5947"/>
-        </shape>
-        <shape type="diamond">
-            <negative/>
-            <center value="67.183,57.224"/>
-            <width value="0.6618"/>
-            <height value="1.464"/>
-        </shape>
-        <shape type="circle">
-            <center value="67.9226,58.0632"/>
-            <radius value="0.5756"/>
-        </shape>
-        <shape type="circle">
-            <center value="67.6403,57.9196"/>
-            <radius value="0.5563"/>
-        </shape>
-        <shape type="circle">
-            <center value="67.9086,58.17"/>
-            <radius value="0.7424"/>
+            <center value="69.7097,63.3471"/>
+            <width value="1.1166"/>
+            <height value="1.0144"/>
         </shape>
     </region>
     <region id="551">
         <name value="lvl21Cata03"/>
-        <shape type="rect">
-            <quad value="73.2507,57.1855,74.2783,58.237"/>
+        <shape type="diamond">
+            <center value="76.9406,56.775"/>
+            <width value="1.2724"/>
+            <height value="1.339"/>
         </shape>
     </region>
     <region id="550">
@@ -9647,14 +9293,6 @@
             <negative/>
             <center value="195.699,92.2307"/>
             <radius value="3.8896"/>
-        </shape>
-    </region>
-    <region id="553">
-        <name value="lvl21Noturn5"/>
-        <shape type="diamond">
-            <center value="63.7258,60.5495"/>
-            <width value="1.8305"/>
-            <height value="2.199"/>
         </shape>
     </region>
     <region id="555">
@@ -10477,35 +10115,6 @@
             <radius value="1.2221"/>
         </shape>
     </region>
-    <region id="589">
-        <name value="lvl21Land123"/>
-        <shape type="rect">
-            <quad value="89.9475,49.0136,91.0124,50.28"/>
-        </shape>
-        <shape type="rect">
-            <quad value="75.9697,45.7536,78.0205,53.1892"/>
-        </shape>
-        <shape type="rect">
-            <quad value="76.9711,42.2097,78.0251,46.4057"/>
-        </shape>
-        <shape type="rect">
-            <quad value="76.171,42.214,77.3156,43.263"/>
-        </shape>
-        <shape type="diamond">
-            <center value="75.61,43.504"/>
-            <width value="1.0002"/>
-            <height value="2.613"/>
-        </shape>
-        <shape type="rect">
-            <quad value="72.3417,43.7226,75.045,44.7744"/>
-        </shape>
-        <shape type="rect">
-            <quad value="72.3461,44.0397,73.3928,46.4018"/>
-        </shape>
-        <shape type="rect">
-            <quad value="72.6877,45.3403,77.234,46.3967"/>
-        </shape>
-    </region>
     <region id="531">
         <name value="lvl13Minimap"/>
         <color value="255,0,255,0"/>
@@ -10586,27 +10195,6 @@
         <color value="255,0,255,0"/>
         <shape type="rect">
             <quad value="88.0361,46.2746,114.404,71.05"/>
-        </shape>
-    </region>
-    <region id="598">
-        <name value="lvl21Land124"/>
-        <shape type="rect">
-            <quad value="75.228,48.9721,78.766,50.0314"/>
-        </shape>
-        <shape type="rect">
-            <quad value="77.0126,46.3422,78.751,47.401"/>
-        </shape>
-        <shape type="rect">
-            <quad value="74.6,45.6408,75.6582,47.022"/>
-        </shape>
-        <shape type="rect">
-            <quad value="71.7153,43.7233,73.4943,44.769"/>
-        </shape>
-        <shape type="rect">
-            <quad value="76.9702,41.5871,78.03,42.6735"/>
-        </shape>
-        <shape type="rect">
-            <quad value="76.9626,41.195,78.032,42.0898"/>
         </shape>
     </region>
     <region id="599">
@@ -14061,6 +13649,12 @@
         <name value="lvl16catab"/>
         <shape type="rect">
             <quad value="222.3593,128.3581,223.8151,129.6362"/>
+        </shape>
+    </region>
+    <region id="487">
+        <name value="lvl21Cata01"/>
+        <shape type="rect">
+            <quad value="65.161,56.9577,66.2502,57.9343"/>
         </shape>
     </region>
 </Regions>

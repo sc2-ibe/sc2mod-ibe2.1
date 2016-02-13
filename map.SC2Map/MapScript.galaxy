@@ -57,9 +57,13 @@ void print_p(point p) {
     print("X: " + FixedToString(PointGetX(p), -1) + " Y:" + FixedToString(PointGetY(p), -1));
 }
 
-void NotifyAboutMovement(unit inUnit) {
-    libNtve_gf_AttachActorToUnit(inUnit, "CreatureWarmupNotify", "Origin");
-    Wait(0.0625 * 4, c_timeGame);
+void NotifyAboutMovement(unit inUnit, bool bWait) {
+    if (inUnit != null) {
+        libNtve_gf_AttachActorToUnit(inUnit, "CreatureWarmupNotify", "Origin");
+    }
+    if (bWait) {
+        Wait(0.0625 * 6, c_timeGame);
+    }
 }
 
 // 
@@ -3759,7 +3763,7 @@ bool auto_gf_6589416A_TriggerFunc(bool testConds, bool runActions) {
     else {
         lv_duration = 5.0;
     }
-    gf_CreateLineFlame(PointFromId(1086), 90.0, 0.37, 2.5, 9.2, lv_duration, 0.3125, 0.375, 0.3, RegionEntireMap(), 1.0, 1.31, 1.0);
+    gf_CreateLineFlame(PointFromId(1086), 225.0, 0.37, 2.5, 9.2, lv_duration, 0.3125, 0.375, 0.3, RegionEntireMap(), 1.0, 1.31, 1.0);
     Wait(2.0, c_timeGame);
     gf_CreateLineFlame(PointFromId(1085), 135.0, 0.37, 2.5, 9.2, lv_duration, 0.3125, 0.375, 0.3, RegionEntireMap(), 1.0, 1.31, 1.0);
     Wait(2.0, c_timeGame);
@@ -3877,19 +3881,19 @@ void gf_setTriggersOnOrOffLevel05(bool lp_onOrOff) {
 }
 
 void gf_initlvl06AND07_Common_terrain() {
-    gf_NewTerrainDetectionRegionForLevel(3, RegionFromId(145));
-    gf_NewTerrainDetectionRegionForLevel(3, RegionFromId(146));
-    gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(137));
-    gf_NewTerrainDetectionRegionForLevel(7, RegionFromId(139));
-    gf_NewTerrainDetectionRegionForLevel(7, RegionFromId(143));
-    gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(138));
-    gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(141));
-    gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(144));
-    gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(148));
-    gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(235));
-    gf_NewTerrainDetectionRegionForLevel(8, RegionFromId(140));
-    gf_NewTerrainDetectionRegionForLevel(8, RegionFromId(142));
-    gf_NewTerrainDetectionRegionForLevel(8, RegionFromId(142));
+    // gf_NewTerrainDetectionRegionForLevel(3, RegionFromId(145));
+    // gf_NewTerrainDetectionRegionForLevel(3, RegionFromId(146));
+    // gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(137));
+    // gf_NewTerrainDetectionRegionForLevel(7, RegionFromId(139));
+    // gf_NewTerrainDetectionRegionForLevel(7, RegionFromId(143));
+    // gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(138));
+    // gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(141));
+    // gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(144));
+    // gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(148));
+    // gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(235));
+    // gf_NewTerrainDetectionRegionForLevel(8, RegionFromId(140));
+    // gf_NewTerrainDetectionRegionForLevel(8, RegionFromId(142));
+    // gf_NewTerrainDetectionRegionForLevel(8, RegionFromId(142));
 }
 
 void gf_setTriggersOnOrOffLevel06(bool lp_onOrOff) {
@@ -12242,7 +12246,9 @@ bool gt_initLevel03_Func(bool testConds, bool runActions) {
     gv_currentSpawnRegion = RegionFromId(56);
     gf_addFinishRegion(RegionFromId(41));
     gv_currentLevelFinishTrigger = gt_turnOffTriggersLevel03;
-    gf_NewTerrainDetectionRegionForLevel(10, RegionFromId(71));
+    
+    // ends dts
+    // gf_NewTerrainDetectionRegionForLevel(10, RegionFromId(71));
 
     // gf_NewEmptyTriangleStripForLevel(1, RegionFromId(91));
     // gf_AddPointNameRangeToTriangleStrip(0, "Point ", 316, 339);
@@ -12727,7 +12733,7 @@ bool gt_initLevel03Extra3_Func(bool testConds, bool runActions) {
     point lv_point;
     region lv_region;
     fixed lv_amountOfSineWave;
-    lv_numOfUnitsMinus1 = 30.0;
+    lv_numOfUnitsMinus1 = 15.0;
     lv_amountOfSineWave = 360.0;
     if (!runActions) {
         return true;
@@ -12746,7 +12752,7 @@ bool gt_initLevel03Extra3_Func(bool testConds, bool runActions) {
     }
     else {
         autoC0E4CAA1_ae = lv_numOfUnitsMinus1;
-        autoC0E4CAA1_ai = 1.5;
+        autoC0E4CAA1_ai = 1.0;
         lv_i = 0.0;
         for (; ((autoC0E4CAA1_ai >= 0) && (lv_i <= autoC0E4CAA1_ae)) || ((autoC0E4CAA1_ai <= 0) && (lv_i >= autoC0E4CAA1_ae)); lv_i += autoC0E4CAA1_ai) {
             lv_point = PointWithOffset(RegionGetBoundsMin(lv_region), 0.0, (lv_i / lv_numOfUnitsMinus1) * libNtve_gf_HeightOfRegion(lv_region));
@@ -13355,44 +13361,45 @@ bool gt_initLevel04_Func(bool testConds, bool runActions) {
     gf_addFinishRegion(RegionFromId(87));
     gv_currentLevelFinishTrigger = gt_finishTriggerLVL04;
     gv_randomIntsForLevel[0] = RandomInt(0, 1);
-    gf_NewTerrainDetectionRegionForLevel(3, RegionFromId(111));
-    gf_NewTerrainDetectionRegionForLevel(3, RegionFromId(79));
-    gf_NewTerrainDetectionRegionForLevel(3, RegionFromId(102));
-    gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(86));
-    gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(82));
-    gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(109));
-    gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(106));
-    gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(80));
-    gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(88));
-    gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(95));
-    gf_NewTerrainDetectionRegionForLevel(1, RegionFromId(85));
-    gf_NewTerrainDetectionRegionForLevel(1, RegionFromId(97));
-    gf_NewTerrainDetectionRegionForLevel(8, RegionFromId(84));
-    gf_NewTerrainDetectionRegionForLevel(8, RegionFromId(105));
-    gf_NewTerrainDetectionRegionForLevel(8, RegionFromId(618));
-    gf_NewTerrainDetectionRegionForLevel(7, RegionFromId(108));
-    gf_NewTerrainDetectionRegionForLevel(7, RegionFromId(77));
-    gf_NewTerrainDetectionRegionForLevel(7, RegionFromId(81));
-    gf_NewTerrainDetectionRegionForLevel(3, RegionFromId(607));
-    gf_NewTerrainDetectionRegionForLevel(3, RegionFromId(604));
-    gf_NewTerrainDetectionRegionForLevel(3, RegionFromId(605));
-    gf_NewTerrainDetectionRegionForLevel(3, RegionFromId(606));
-    gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(615));
-    gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(613));
-    gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(614));
-    gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(616));
-    gf_NewTerrainDetectionRegionForLevel(1, RegionFromId(617));
-    gf_NewEmptyTriangleStripForLevel(0, RegionFromId(90));
-    gf_AddPointNameRangeToTriangleStrip(gv_currentMaxTriangleStripIndex, "Point ", 393, 420);
-    gf_NewEmptyTriangleStripForLevel(0, RegionFromId(90));
-    gf_AddPointNameRangeToTriangleStrip(gv_currentMaxTriangleStripIndex, "Point ", 421, 440);
-    gf_NewEmptyTriangleStripForLevel(0, RegionFromId(92));
-    gf_AddPointNameRangeToTriangleStrip(gv_currentMaxTriangleStripIndex, "Point ", 586, 625);
-    gf_NewEmptyTriangleStripForLevel(0, RegionFromId(94));
-    gf_AddPointNameRangeToTriangleStrip(gv_currentMaxTriangleStripIndex, "Point ", 626, 687);
-    gf_NewEmptyTriangleStripForLevel(2, RegionFromId(107));
-    gf_AddPointNameRangeToTriangleStrip(gv_currentMaxTriangleStripIndex, "Point ", 898, 907);
-    gf_AddPointNameRangeToTriangleStrip(gv_currentMaxTriangleStripIndex, "Point ", 800, 874);
+    
+    // gf_NewTerrainDetectionRegionForLevel(3, RegionFromId(111));
+    // gf_NewTerrainDetectionRegionForLevel(3, RegionFromId(79));
+    // gf_NewTerrainDetectionRegionForLevel(3, RegionFromId(102));
+    // gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(86));
+    // gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(82));
+    // gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(109));
+    // gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(106));
+    // gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(80));
+    // gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(88));
+    // gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(95));
+    // gf_NewTerrainDetectionRegionForLevel(1, RegionFromId(97));
+    // gf_NewTerrainDetectionRegionForLevel(8, RegionFromId(84));
+    // gf_NewTerrainDetectionRegionForLevel(8, RegionFromId(105));
+    // gf_NewTerrainDetectionRegionForLevel(8, RegionFromId(618));
+    // gf_NewTerrainDetectionRegionForLevel(7, RegionFromId(108));
+    // gf_NewTerrainDetectionRegionForLevel(7, RegionFromId(77));
+    // gf_NewTerrainDetectionRegionForLevel(7, RegionFromId(81));
+    // gf_NewTerrainDetectionRegionForLevel(3, RegionFromId(607));
+    // gf_NewTerrainDetectionRegionForLevel(3, RegionFromId(604));
+    // gf_NewTerrainDetectionRegionForLevel(3, RegionFromId(605));
+    // gf_NewTerrainDetectionRegionForLevel(3, RegionFromId(606));
+    // gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(615));
+    // gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(613));
+    // gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(614));
+    // gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(616));
+    // gf_NewTerrainDetectionRegionForLevel(1, RegionFromId(617));
+    // gf_NewEmptyTriangleStripForLevel(0, RegionFromId(90));
+    // gf_AddPointNameRangeToTriangleStrip(gv_currentMaxTriangleStripIndex, "Point ", 393, 420);
+    // gf_NewEmptyTriangleStripForLevel(0, RegionFromId(90));
+    // gf_AddPointNameRangeToTriangleStrip(gv_currentMaxTriangleStripIndex, "Point ", 421, 440);
+    // gf_NewEmptyTriangleStripForLevel(0, RegionFromId(92));
+    // gf_AddPointNameRangeToTriangleStrip(gv_currentMaxTriangleStripIndex, "Point ", 586, 625);
+    // gf_NewEmptyTriangleStripForLevel(0, RegionFromId(94));
+    // gf_AddPointNameRangeToTriangleStrip(gv_currentMaxTriangleStripIndex, "Point ", 626, 687);
+    // gf_NewEmptyTriangleStripForLevel(2, RegionFromId(107));
+    // gf_AddPointNameRangeToTriangleStrip(gv_currentMaxTriangleStripIndex, "Point ", 898, 907);
+    // gf_AddPointNameRangeToTriangleStrip(gv_currentMaxTriangleStripIndex, "Point ", 800, 874);
+    
     gf_NewSlabSwitch(UnitFromId(1666), RegionFromId(101), true, gt_lvl04SlabDown01, gt_lvl04SlabUp01, true);
     gf_NewSlabSwitch(UnitFromId(1219), RegionFromId(111), true, gt_lvl04SlabDown02, gt_lvl04SlabUp02, false);
     gf_NewSlabSwitch(UnitFromId(1854), RegionFromId(75), false, gt_lvl04SlabDown03, gt_lvl04SlabUp03, false);
@@ -13544,11 +13551,18 @@ bool gt_initLevel04_Func(bool testConds, bool runActions) {
 
     libNtve_gf_CreateUnitsWithDefaultFacing(1, "PickupChronoRiftCharge", 0, 0, PointFromId(6548));
     libNtve_gf_CreateUnitsWithDefaultFacing(1, "PickupChronoRiftCharge", 0, 0, PointFromId(6549));
+    
+    // btn
+    libNtve_gf_CreateUnitsWithDefaultFacing(1, "PickupChronoRiftCharge", 0, 0, PointFromId(4749));
+    libNtve_gf_CreateUnitsWithDefaultFacing(1, "PickupChronoRiftCharge", 0, 0, PointFromId(4750));
 
     gf_initLevel04Extreme();
     UnitSetFacing(UnitFromId(1627), 0.0, 0.0);
     UnitSetFacing(UnitFromId(1628), 0.0, 0.0);
+    
     UnitIssueOrder(UnitFromId(359), Order(AbilityCommand("SecurityGateStraightVerticalLF2", 0)), c_orderQueueReplace);
+    UnitIssueOrder(UnitFromId(1855), Order(AbilityCommand("SecurityGateDiagonalULBR", 0)), c_orderQueueReplace);
+
     UnitSetHeight(UnitFromId(1666), 0.0, 0.0);
     gf_setTriggersOnOrOffLevel04(true);
     TriggerExecute(gt_lvl04AttackGroundLoop, true, false);
@@ -14772,6 +14786,9 @@ bool gt_initLevel06_Func(bool testConds, bool runActions) {
     libNtve_gf_CreateUnitsWithDefaultFacing(1, "PickupChronoRiftCharge", 0, 0, PointFromId(2220));
     libNtve_gf_CreateUnitsWithDefaultFacing(1, "PickupChronoRiftCharge", 0, 0, PointFromId(2262));
     libNtve_gf_CreateUnitsWithDefaultFacing(1, "PickupChronoRiftCharge", 0, 0, PointFromId(2264));
+
+    libNtve_gf_CreateUnitsWithDefaultFacing(1, "PickupChronoRiftCharge", 0, 0, PointFromId(2204));
+
     ActorSend(ActorFromDoodad(DoodadFromId(2214)), "SetTintColor {255,0,0 2.500000}");
     ActorSend(ActorFromDoodad(DoodadFromId(2215)), "SetTintColor 255,255,255");
     UnitIssueOrder(UnitFromId(2236), Order(AbilityCommand("SecurityGateStraightVerticalLF2", 0)), c_orderQueueReplace);
@@ -15310,17 +15327,17 @@ bool gt_initLevel07_Func(bool testConds, bool runActions) {
         UnitCreate(1, "PrisonZealot", 0, 15, RegionRandomPoint(RegionFromId(162)), libNtve_gf_RandomAngle());
     }
     IntLoopEnd();
-    IntLoopBegin(1, 2);
+    IntLoopBegin(1, 1);
     for (; !(IntLoopDone()); IntLoopStep()) {
         UnitCreate(1, "PrisonZealot", 0, 15, RegionRandomPoint(RegionFromId(160)), libNtve_gf_RandomAngle());
     }
     IntLoopEnd();
-    IntLoopBegin(1, 2);
+    IntLoopBegin(1, 1);
     for (; !(IntLoopDone()); IntLoopStep()) {
         UnitCreate(1, "PrisonZealot", 0, 15, RegionRandomPoint(RegionFromId(159)), libNtve_gf_RandomAngle());
     }
     IntLoopEnd();
-    IntLoopBegin(1, 2);
+    IntLoopBegin(1, 1);
     for (; !(IntLoopDone()); IntLoopStep()) {
         UnitCreate(1, "PrisonZealot", 0, 15, RegionRandomPoint(RegionFromId(165)), libNtve_gf_RandomAngle());
     }
@@ -15483,6 +15500,7 @@ bool gt_lvl07RandomZealots_Func(bool testConds, bool runActions) {
     unitgroup lv_possibleBanesToSurround;
     unit lv_bane;
     int lv_n;
+    unit inUnit;
     lv_possibleBanesToSurround = UnitGroupEmpty();
     if (!runActions) {
         return true;
@@ -15509,39 +15527,36 @@ bool gt_lvl07RandomZealots_Func(bool testConds, bool runActions) {
                     UnitGroupLoopBegin(UnitGroup("PrisonZealot", 15, RegionFromId(159), UnitFilter(0, 0, 1 << c_targetFilterMissile, ((1 << (c_targetFilterDead - 32)) | (1 << (c_targetFilterHidden - 32))) | (1 << (c_targetFilterInvulnerable - 32))), 0));
                     for (; !(UnitGroupLoopDone()); UnitGroupLoopStep()) {
                         UnitSetState(UnitGroupLoopCurrent(), c_unitStateInvulnerable, true);
+                        NotifyAboutMovement(UnitGroupLoopCurrent(), true);
                         UnitIssueOrder(UnitGroupLoopCurrent(), OrderTargetingPoint(AbilityCommand("move", 0), RegionRandomPoint(RegionFromId(160))), c_orderQueueReplace);
-                        UnitIssueOrder(UnitGroupLoopCurrent(), OrderTargetingPoint(AbilityCommand("move", 0), RegionRandomPoint(RegionFromId(162))), c_orderQueueAddToEnd);
-                        UnitIssueOrder(UnitGroupLoopCurrent(), OrderTargetingPoint(AbilityCommand("move", 0), RegionRandomPoint(RegionFromId(159))), c_orderQueueAddToEnd);
                     }
                     UnitGroupLoopEnd();
                     UnitGroupLoopBegin(UnitGroup("PrisonZealot", 15, RegionFromId(160), UnitFilter(0, 0, 1 << c_targetFilterMissile, ((1 << (c_targetFilterDead - 32)) | (1 << (c_targetFilterHidden - 32))) | (1 << (c_targetFilterInvulnerable - 32))), 0));
                     for (; !(UnitGroupLoopDone()); UnitGroupLoopStep()) {
                         UnitSetState(UnitGroupLoopCurrent(), c_unitStateInvulnerable, true);
+                        NotifyAboutMovement(UnitGroupLoopCurrent(), true);
                         UnitIssueOrder(UnitGroupLoopCurrent(), OrderTargetingPoint(AbilityCommand("move", 0), RegionRandomPoint(RegionFromId(162))), c_orderQueueReplace);
-                        UnitIssueOrder(UnitGroupLoopCurrent(), OrderTargetingPoint(AbilityCommand("move", 0), RegionRandomPoint(RegionFromId(160))), c_orderQueueAddToEnd);
                     }
                     UnitGroupLoopEnd();
                     UnitGroupLoopBegin(UnitGroup("PrisonZealot", 15, RegionFromId(167), UnitFilter(0, 0, 1 << c_targetFilterMissile, ((1 << (c_targetFilterDead - 32)) | (1 << (c_targetFilterHidden - 32))) | (1 << (c_targetFilterInvulnerable - 32))), 0));
                     for (; !(UnitGroupLoopDone()); UnitGroupLoopStep()) {
                         UnitSetState(UnitGroupLoopCurrent(), c_unitStateInvulnerable, true);
+                        NotifyAboutMovement(UnitGroupLoopCurrent(), true);
                         UnitIssueOrder(UnitGroupLoopCurrent(), OrderTargetingPoint(AbilityCommand("move", 0), RegionRandomPoint(RegionFromId(165))), c_orderQueueReplace);
-                        UnitIssueOrder(UnitGroupLoopCurrent(), OrderTargetingPoint(AbilityCommand("move", 0), RegionRandomPoint(RegionFromId(162))), c_orderQueueAddToEnd);
-                        UnitIssueOrder(UnitGroupLoopCurrent(), OrderTargetingPoint(AbilityCommand("move", 0), RegionRandomPoint(RegionFromId(167))), c_orderQueueAddToEnd);
                     }
                     UnitGroupLoopEnd();
                     UnitGroupLoopBegin(UnitGroup("PrisonZealot", 15, RegionFromId(167), UnitFilter(0, 0, 1 << c_targetFilterMissile, ((1 << (c_targetFilterDead - 32)) | (1 << (c_targetFilterHidden - 32))) | (1 << (c_targetFilterInvulnerable - 32))), 0));
                     for (; !(UnitGroupLoopDone()); UnitGroupLoopStep()) {
                         UnitSetState(UnitGroupLoopCurrent(), c_unitStateInvulnerable, true);
+                        NotifyAboutMovement(UnitGroupLoopCurrent(), true);
                         UnitIssueOrder(UnitGroupLoopCurrent(), OrderTargetingPoint(AbilityCommand("move", 0), RegionRandomPoint(RegionFromId(165))), c_orderQueueReplace);
-                        UnitIssueOrder(UnitGroupLoopCurrent(), OrderTargetingPoint(AbilityCommand("move", 0), RegionRandomPoint(RegionFromId(162))), c_orderQueueAddToEnd);
-                        UnitIssueOrder(UnitGroupLoopCurrent(), OrderTargetingPoint(AbilityCommand("move", 0), RegionRandomPoint(RegionFromId(167))), c_orderQueueAddToEnd);
                     }
                     UnitGroupLoopEnd();
                     UnitGroupLoopBegin(UnitGroup("PrisonZealot", 15, RegionFromId(165), UnitFilter(0, 0, 1 << c_targetFilterMissile, ((1 << (c_targetFilterDead - 32)) | (1 << (c_targetFilterHidden - 32))) | (1 << (c_targetFilterInvulnerable - 32))), 0));
                     for (; !(UnitGroupLoopDone()); UnitGroupLoopStep()) {
                         UnitSetState(UnitGroupLoopCurrent(), c_unitStateInvulnerable, true);
+                        NotifyAboutMovement(UnitGroupLoopCurrent(), true);
                         UnitIssueOrder(UnitGroupLoopCurrent(), OrderTargetingPoint(AbilityCommand("move", 0), RegionRandomPoint(RegionFromId(162))), c_orderQueueReplace);
-                        UnitIssueOrder(UnitGroupLoopCurrent(), OrderTargetingPoint(AbilityCommand("move", 0), RegionRandomPoint(RegionFromId(165))), c_orderQueueAddToEnd);
                     }
                     UnitGroupLoopEnd();
                 }
@@ -15559,19 +15574,29 @@ bool gt_lvl07RandomZealots_Func(bool testConds, bool runActions) {
         }
         lv_random = RandomInt(1, 5);
         if (lv_random == 1) {
-            UnitIssueOrder(UnitGroupRandomUnit(UnitGroup("PrisonZealot", 15, RegionFromId(159), UnitFilter(0, 0, 1 << c_targetFilterMissile, (1 << (c_targetFilterDead - 32)) | (1 << (c_targetFilterHidden - 32))), 0), c_unitCountAlive), OrderTargetingPoint(AbilityCommand("move", 0), RegionRandomPoint(RegionFromId(159))), c_orderQueueReplace);
+            inUnit = UnitGroupRandomUnit(UnitGroup("PrisonZealot", 15, RegionFromId(159), UnitFilter(0, 0, 1 << c_targetFilterMissile, (1 << (c_targetFilterDead - 32)) | (1 << (c_targetFilterHidden - 32))), 0), c_unitCountAlive);
+            NotifyAboutMovement(inUnit, true);
+            UnitIssueOrder(inUnit, OrderTargetingPoint(AbilityCommand("move", 0), RegionRandomPoint(RegionFromId(159))), c_orderQueueReplace);
         }
         else if (lv_random == 2) {
-            UnitIssueOrder(UnitGroupRandomUnit(UnitGroup("PrisonZealot", 15, RegionFromId(160), UnitFilter(0, 0, 1 << c_targetFilterMissile, (1 << (c_targetFilterDead - 32)) | (1 << (c_targetFilterHidden - 32))), 0), c_unitCountAlive), OrderTargetingPoint(AbilityCommand("move", 0), RegionRandomPoint(RegionFromId(160))), c_orderQueueReplace);
+            inUnit = UnitGroupRandomUnit(UnitGroup("PrisonZealot", 15, RegionFromId(160), UnitFilter(0, 0, 1 << c_targetFilterMissile, (1 << (c_targetFilterDead - 32)) | (1 << (c_targetFilterHidden - 32))), 0), c_unitCountAlive);
+            NotifyAboutMovement(inUnit, true);
+            UnitIssueOrder(inUnit, OrderTargetingPoint(AbilityCommand("move", 0), RegionRandomPoint(RegionFromId(160))), c_orderQueueReplace);
         }
         else if (lv_random == 3) {
-            UnitIssueOrder(UnitGroupRandomUnit(UnitGroup("PrisonZealot", 15, RegionFromId(162), UnitFilter(0, 0, 1 << c_targetFilterMissile, (1 << (c_targetFilterDead - 32)) | (1 << (c_targetFilterHidden - 32))), 0), c_unitCountAlive), OrderTargetingPoint(AbilityCommand("move", 0), RegionRandomPoint(RegionFromId(162))), c_orderQueueReplace);
+            inUnit = UnitGroupRandomUnit(UnitGroup("PrisonZealot", 15, RegionFromId(162), UnitFilter(0, 0, 1 << c_targetFilterMissile, (1 << (c_targetFilterDead - 32)) | (1 << (c_targetFilterHidden - 32))), 0), c_unitCountAlive);
+            NotifyAboutMovement(inUnit, true);
+            UnitIssueOrder(inUnit, OrderTargetingPoint(AbilityCommand("move", 0), RegionRandomPoint(RegionFromId(162))), c_orderQueueReplace);
         }
         else if (lv_random == 4) {
-            UnitIssueOrder(UnitGroupRandomUnit(UnitGroup("PrisonZealot", 15, RegionFromId(165), UnitFilter(0, 0, 1 << c_targetFilterMissile, (1 << (c_targetFilterDead - 32)) | (1 << (c_targetFilterHidden - 32))), 0), c_unitCountAlive), OrderTargetingPoint(AbilityCommand("move", 0), RegionRandomPoint(RegionFromId(165))), c_orderQueueReplace);
+            inUnit = UnitGroupRandomUnit(UnitGroup("PrisonZealot", 15, RegionFromId(165), UnitFilter(0, 0, 1 << c_targetFilterMissile, (1 << (c_targetFilterDead - 32)) | (1 << (c_targetFilterHidden - 32))), 0), c_unitCountAlive);
+            NotifyAboutMovement(inUnit, true);
+            UnitIssueOrder(inUnit, OrderTargetingPoint(AbilityCommand("move", 0), RegionRandomPoint(RegionFromId(165))), c_orderQueueReplace);
         }
         else if (lv_random == 5) {
-            UnitIssueOrder(UnitGroupRandomUnit(UnitGroup("PrisonZealot", 15, RegionFromId(167), UnitFilter(0, 0, 1 << c_targetFilterMissile, (1 << (c_targetFilterDead - 32)) | (1 << (c_targetFilterHidden - 32))), 0), c_unitCountAlive), OrderTargetingPoint(AbilityCommand("move", 0), RegionRandomPoint(RegionFromId(167))), c_orderQueueReplace);
+            inUnit = UnitGroupRandomUnit(UnitGroup("PrisonZealot", 15, RegionFromId(167), UnitFilter(0, 0, 1 << c_targetFilterMissile, (1 << (c_targetFilterDead - 32)) | (1 << (c_targetFilterHidden - 32))), 0), c_unitCountAlive);
+            NotifyAboutMovement(inUnit, true);
+            UnitIssueOrder(inUnit, OrderTargetingPoint(AbilityCommand("move", 0), RegionRandomPoint(RegionFromId(167))), c_orderQueueReplace);
         }
     }
     return true;
@@ -15892,8 +15917,8 @@ bool gt_initLevel08_Func(bool testConds, bool runActions) {
         libNtve_gf_CreateUnitsWithDefaultFacing(1, "HammerSecurity", 0, 15, PointFromId(2700));
         libNtve_gf_MakeUnitFacePoint(UnitLastCreated(), PointFromId(2703), 0.0);
         gv_triggeredLevelUnits[6] = UnitLastCreated();
-        libNtve_gf_CreateUnitsWithDefaultFacing(1, "SJWraith", 0, 15, PointFromId(2449));
-        UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(2450)), c_orderQueueReplace);
+        // libNtve_gf_CreateUnitsWithDefaultFacing(1, "SJWraith", 0, 15, PointFromId(2449));
+        // UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(2450)), c_orderQueueReplace);
         UnitCreate(1, "UrsadakMale", 0, 15, PointFromId(2655), 180.0);
         UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(2656)), c_orderQueueReplace);
         gf_CreateOrangeZealotAtPoint(PointFromId(2658));
@@ -16091,25 +16116,32 @@ bool gt_initLevel09_Func(bool testConds, bool runActions) {
     }
     gv_currentLevelRegion = RegionFromId(211);
     gv_currentSpawnRegion = RegionFromId(194);
-    if (gv_numOfPlayers == 5) {
-        ActorSend(ActorFromDoodad(DoodadFromId(2791)), "Destroy Immediate");
-        gf_addFinishRegion(RegionFromId(193));
-        gf_addFinishRegion(RegionFromId(191));
-    }
-    else {
-        if (gv_numOfPlayers <= 5) {
-            ActorSend(ActorFromDoodad(DoodadFromId(2792)), "SetPosition 172.970001,175.970001,8.000000");
-            ActorSend(ActorFromDoodad(DoodadFromId(2792)), "SetScale 0.500000,0.500000,1.000000");
-            ActorSend(ActorFromDoodad(DoodadFromId(2791)), "Destroy Immediate");
-            ActorSend(ActorFromDoodad(DoodadFromId(2793)), "Destroy Immediate");
-            gf_addFinishRegion(RegionFromId(572));
-        }
-        else {
-            gf_addFinishRegion(RegionFromId(192));
-            gf_addFinishRegion(RegionFromId(193));
-            gf_addFinishRegion(RegionFromId(191));
-        }
-    }
+
+    ActorSend(ActorFromDoodad(DoodadFromId(2792)), "SetPosition 172.970001,175.970001,8.000000");
+    ActorSend(ActorFromDoodad(DoodadFromId(2792)), "SetScale 0.500000,0.500000,1.000000");
+    ActorSend(ActorFromDoodad(DoodadFromId(2791)), "Destroy Immediate");
+    ActorSend(ActorFromDoodad(DoodadFromId(2793)), "Destroy Immediate");
+    gf_addFinishRegion(RegionFromId(572));
+
+    // if (gv_numOfPlayers == 5) {
+    //     ActorSend(ActorFromDoodad(DoodadFromId(2791)), "Destroy Immediate");
+    //     gf_addFinishRegion(RegionFromId(193));
+    //     gf_addFinishRegion(RegionFromId(191));
+    // }
+    // else {
+    //     if (gv_numOfPlayers <= 5) {
+    //         ActorSend(ActorFromDoodad(DoodadFromId(2792)), "SetPosition 172.970001,175.970001,8.000000");
+    //         ActorSend(ActorFromDoodad(DoodadFromId(2792)), "SetScale 0.500000,0.500000,1.000000");
+    //         ActorSend(ActorFromDoodad(DoodadFromId(2791)), "Destroy Immediate");
+    //         ActorSend(ActorFromDoodad(DoodadFromId(2793)), "Destroy Immediate");
+    //         gf_addFinishRegion(RegionFromId(572));
+    //     }
+    //     else {
+    //         gf_addFinishRegion(RegionFromId(192));
+    //         gf_addFinishRegion(RegionFromId(193));
+    //         gf_addFinishRegion(RegionFromId(191));
+    //     }
+    // }
     gv_currentLevelFinishTrigger = gt_finishTriggerLVL09;
     gv_randomIntsForLevel[0] = RandomInt(0, 1);
     gf_NewSlabSwitch(UnitFromId(3707), RegionFromId(237), true, gt_lvl09SlabDown1, null, true);
@@ -16206,6 +16238,7 @@ bool gt_initLevel09_Func(bool testConds, bool runActions) {
     // UnitIssueOrder(UnitFromId(2763), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(3144)), c_orderQueueAddToEnd);
     
     libNtve_gf_CreateUnitsWithDefaultFacing(1, "PickupChronoRiftCharge", 0, 0, PointFromId(1711));
+    libNtve_gf_CreateUnitsWithDefaultFacing(1, "PickupChronoRiftCharge", 0, 0, PointFromId(1067));
     libNtve_gf_CreateUnitsWithDefaultFacing(1, "PickupChronoRiftCharge", 0, 0, PointFromId(2772));
     gv_triggeredLevelUnits[0] = UnitLastCreated();
     libNtve_gf_CreateUnitsWithDefaultFacing(1, "PickupChronoRiftCharge", 0, 0, PointFromId(2773));
@@ -16469,19 +16502,22 @@ bool gt_lvl09Patrol05_Func(bool testConds, bool runActions) {
     // else {
     //     UnitSetPropertyFixed(EventUnit(), c_unitPropMovementSpeed, RandomFixed(3.0, 5.0));
     // }
-    if (RandomInt(1, 2) == 1) {
-        gf_AddPointNameRangeToUnitOrders(EventUnit(), true, "lvl09Patrol05_", 1, 17, AbilityCommand("move", 0));
-    }
-    else {
-        gf_AddPointNameRangeToUnitOrders(EventUnit(), true, "lvl09Patrol06_", 19, 1, AbilityCommand("move", 0));
-    }
+    gf_AddPointNameRangeToUnitOrders(EventUnit(), true, "lvl09Patrol05_", 1, 17, AbilityCommand("move", 0));
+    // if (UnitGetCustomValue(EventUnit(), 11) != 1.0) {
+    //     gf_AddPointNameRangeToUnitOrders(EventUnit(), true, "lvl09Patrol05_", 1, 17, AbilityCommand("move", 0));
+    //     UnitSetCustomValue(EventUnit(), 11, 1.0);
+    // }
+    // else {
+    //     gf_AddPointNameRangeToUnitOrders(EventUnit(), true, "lvl09Patrol06_", 19, 1, AbilityCommand("move", 0));
+    //     UnitSetCustomValue(EventUnit(), 11, 0.0);
+    // }
     return true;
 }
 
 void gt_lvl09Patrol05_Init() {
     gt_lvl09Patrol05 = TriggerCreate("gt_lvl09Patrol05_Func");
     TriggerEnable(gt_lvl09Patrol05, false);
-    TriggerAddEventUnitRangePoint(gt_lvl09Patrol05, null, PointFromId(3666), 0.1, true);
+    // TriggerAddEventUnitRangePoint(gt_lvl09Patrol05, null, PointFromId(3666), 0.1, true);
     TriggerAddEventUnitRangePoint(gt_lvl09Patrol05, null, PointFromId(3701), 0.1, true);
 }
 
@@ -16494,18 +16530,22 @@ bool gt_lvl09Patrol06_Func(bool testConds, bool runActions) {
     if (!runActions) {
         return true;
     }
-    if (gf_difficultyIsExtreme()) {
-        UnitSetPropertyFixed(EventUnit(), c_unitPropMovementSpeed, RandomFixed(4.0, 8.0));
-    }
-    else {
-        UnitSetPropertyFixed(EventUnit(), c_unitPropMovementSpeed, RandomFixed(3.0, 4.5));
-    }
-    if (RandomInt(1, 2) == 1) {
-        gf_AddPointNameRangeToUnitOrders(EventUnit(), true, "lvl09Patrol05_", 17, 1, AbilityCommand("move", 0));
-    }
-    else {
-        gf_AddPointNameRangeToUnitOrders(EventUnit(), true, "lvl09Patrol06_", 1, 19, AbilityCommand("move", 0));
-    }
+    // if (gf_difficultyIsExtreme()) {
+    //     UnitSetPropertyFixed(EventUnit(), c_unitPropMovementSpeed, RandomFixed(4.0, 8.0));
+    // }
+    // else {
+    //     UnitSetPropertyFixed(EventUnit(), c_unitPropMovementSpeed, RandomFixed(3.0, 4.5));
+    // }
+    
+    gf_AddPointNameRangeToUnitOrders(EventUnit(), true, "lvl09Patrol06_", 1, 19, AbilityCommand("move", 0));
+    // if (UnitGetCustomValue(EventUnit(), 11) != 1.0) {
+    //     gf_AddPointNameRangeToUnitOrders(EventUnit(), true, "lvl09Patrol05_", 17, 1, AbilityCommand("move", 0));
+    //     UnitSetCustomValue(EventUnit(), 11, 1.0);
+    // }
+    // else {
+    //     gf_AddPointNameRangeToUnitOrders(EventUnit(), true, "lvl09Patrol06_", 1, 19, AbilityCommand("move", 0));
+    //     UnitSetCustomValue(EventUnit(), 11, 0.0);
+    // }
     return true;
 }
 
@@ -16513,7 +16553,7 @@ void gt_lvl09Patrol06_Init() {
     gt_lvl09Patrol06 = TriggerCreate("gt_lvl09Patrol06_Func");
     TriggerEnable(gt_lvl09Patrol06, false);
     TriggerAddEventUnitRangePoint(gt_lvl09Patrol06, null, PointFromId(3682), 0.1, true);
-    TriggerAddEventUnitRangePoint(gt_lvl09Patrol06, null, PointFromId(3683), 0.1, true);
+    // TriggerAddEventUnitRangePoint(gt_lvl09Patrol06, null, PointFromId(3683), 0.1, true);
 }
 
 bool gt_lvl09Patrol07_Func(bool testConds, bool runActions) {
@@ -17202,12 +17242,12 @@ bool gt_lvl10Random_Func(bool testConds, bool runActions) {
     for (; !(UnitGroupLoopDone()); UnitGroupLoopStep()) {
         lv_rand = RandomFixed(0.0, 1.0);
         if (lv_rand <= 0.25) {
-            NotifyAboutMovement(UnitGroupLoopCurrent());
+            NotifyAboutMovement(UnitGroupLoopCurrent(), false);
             UnitIssueOrder(UnitGroupLoopCurrent(), OrderTargetingPoint(AbilityCommand("move", 0), RegionRandomPoint(RegionFromId(275))), c_orderQueueReplace);
         }
         else {
             if ((lv_rand <= 0.35) && (UnitGroupCount(UnitGroup("IceBaneling", c_playerAny, RegionFromId(275), UnitFilter(0, 0, 1 << c_targetFilterMissile, (1 << (c_targetFilterDead - 32)) | (1 << (c_targetFilterHidden - 32))), 0), c_unitCountAlive) > 0)) {
-                NotifyAboutMovement(UnitGroupLoopCurrent());
+                NotifyAboutMovement(UnitGroupLoopCurrent(), false);
                 UnitIssueOrder(UnitGroupLoopCurrent(), OrderTargetingPoint(AbilityCommand("move", 0), RegionRandomPoint(RegionCircle(UnitGetPosition(UnitGroupRandomUnit(UnitGroup("IceBaneling", c_playerAny, RegionFromId(275), UnitFilter(0, 0, 1 << c_targetFilterMissile, (1 << (c_targetFilterDead - 32)) | (1 << (c_targetFilterHidden - 32))), 0), c_unitCountAlive)), 1.0))), c_orderQueueReplace);
             }
             else {
@@ -17219,12 +17259,12 @@ bool gt_lvl10Random_Func(bool testConds, bool runActions) {
     for (; !(UnitGroupLoopDone()); UnitGroupLoopStep()) {
         lv_rand = RandomFixed(0.0, 1.0);
         if (lv_rand <= 0.25) {
-            NotifyAboutMovement(UnitGroupLoopCurrent());
+            NotifyAboutMovement(UnitGroupLoopCurrent(), false);
             UnitIssueOrder(UnitGroupLoopCurrent(), OrderTargetingPoint(AbilityCommand("move", 0), RegionRandomPoint(RegionFromId(557))), c_orderQueueReplace);
         }
         else {
             if ((lv_rand <= 0.35) && (UnitGroupCount(UnitGroup("IceBaneling", c_playerAny, RegionFromId(557), UnitFilter(0, 0, 1 << c_targetFilterMissile, (1 << (c_targetFilterDead - 32)) | (1 << (c_targetFilterHidden - 32))), 0), c_unitCountAlive) > 0)) {
-                NotifyAboutMovement(UnitGroupLoopCurrent());
+                NotifyAboutMovement(UnitGroupLoopCurrent(), false);
                 UnitIssueOrder(UnitGroupLoopCurrent(), OrderTargetingPoint(AbilityCommand("move", 0), RegionRandomPoint(RegionCircle(UnitGetPosition(UnitGroupRandomUnit(UnitGroup("IceBaneling", c_playerAny, RegionFromId(557), UnitFilter(0, 0, 1 << c_targetFilterMissile, (1 << (c_targetFilterDead - 32)) | (1 << (c_targetFilterHidden - 32))), 0), c_unitCountAlive)), 1.0))), c_orderQueueReplace);
             }
             else {
@@ -19197,6 +19237,7 @@ bool gt_initLevel16_Func(bool testConds, bool runActions) {
     libNtve_gf_CreateUnitsWithDefaultFacing(1, "PickupChronoRiftCharge", 0, 0, PointFromId(4827));
     libNtve_gf_CreateUnitsWithDefaultFacing(1, "PickupChronoRiftCharge", 0, 0, PointFromId(4729));
     libNtve_gf_CreateUnitsWithDefaultFacing(1, "PickupChronoRiftCharge", 0, 0, PointFromId(4730));
+    libNtve_gf_CreateUnitsWithDefaultFacing(1, "PickupChronoRiftCharge", 0, 0, PointFromId(1068));
 
     gf_setTriggersOnOrOffLevel16(true);
     gv_currentLevelExtraPeriodicTrigger = gt_lvl16ExtraPeriodic;
@@ -19285,7 +19326,7 @@ bool gt_lvl16Catapult1_Func(bool testConds, bool runActions) {
     if (!runActions) {
         return true;
     }
-    gf_CatapultIceBaneling(UnitGetOwner(EventUnit()), 8.0, 4.0, 90.0, 0.0, true, 0.4, 0.0, false);
+    gf_CatapultIceBaneling(UnitGetOwner(EventUnit()), 10.0, 4.0, 135.0, 0.0, true, 0.4, 0.0, false);
     gf_CatapultAnimIfAlive(UnitFromId(4928), 2, 3.5, EventUnit());
     return true;
 }
@@ -20910,40 +20951,47 @@ bool gt_initLevel21_Func(bool testConds, bool runActions) {
     gf_addFinishRegion(RegionFromId(449));
     gv_currentLevelFinishTrigger = gt_finishTriggerLVL21;
     gv_randomIntsForLevel[0] = RandomInt(0, 1);
-    gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(444));
-    gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(446));
-    gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(443));
-    gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(445));
-    gf_NewTerrainDetectionRegionForLevel(1, RegionFromId(440));
-    gf_NewTerrainDetectionRegionForLevel(1, RegionFromId(487));
-    gf_NewTerrainDetectionRegionForLevel(1, RegionFromId(553));
-    gf_NewTerrainDetectionRegionForLevel(3, RegionFromId(549));
-    gf_NewTerrainDetectionRegionForLevel(3, RegionFromId(551));
-    gf_NewTerrainDetectionRegionForLevel(3, RegionFromId(589));
-    gf_NewTerrainDetectionRegionForLevel(3, RegionFromId(598));
-    gf_NewTerrainDetectionRegionForLevel(8, RegionEntireMap());
-    gf_NewEmptyTriangleStripForLevel(3, RegionFromId(454));
-    gf_AddPointNameRangeToTriangleStrip(gv_currentMaxTriangleStripIndex, "Point ", 1917, 1920);
-    gf_NewEmptyTriangleStripForLevel(0, RegionFromId(451));
-    gf_AddPointNameRangeToTriangleStrip(gv_currentMaxTriangleStripIndex, "Point ", 2023, 2074);
-    gf_NewEmptyTriangleStripForLevel(0, RegionFromId(452));
-    gf_AddPointNameRangeToTriangleStrip(gv_currentMaxTriangleStripIndex, "Point ", 1975, 2022);
-    gf_NewEmptyTriangleStripForLevel(0, RegionFromId(453));
-    gf_AddPointNameRangeToTriangleStrip(gv_currentMaxTriangleStripIndex, "Point ", 1921, 1974);
-    if (gv_numOfPlayers == 1) {
-        gf_NewSlabSwitch(UnitFromId(5567), RegionFromId(456), true, gt_lvl21SlabDown01, gt_lvl21SlabUp01, true);
-    }
-    else {
-        gf_NewSlabSwitch(UnitFromId(5567), RegionFromId(456), false, gt_lvl21SlabDown01, gt_lvl21SlabUp01, true);
-    }
+    
+    // gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(444));
+    // gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(446));
+    // gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(443));
+    // gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(445));
+    // gf_NewTerrainDetectionRegionForLevel(1, RegionFromId(440));
+    // gf_NewTerrainDetectionRegionForLevel(1, RegionFromId(487));
+    // gf_NewTerrainDetectionRegionForLevel(1, RegionFromId(553));
+    // gf_NewTerrainDetectionRegionForLevel(3, RegionFromId(549));
+    // gf_NewTerrainDetectionRegionForLevel(3, RegionFromId(551));
+    // gf_NewTerrainDetectionRegionForLevel(3, RegionFromId(589));
+    // gf_NewTerrainDetectionRegionForLevel(3, RegionFromId(598));
+    // gf_NewTerrainDetectionRegionForLevel(8, RegionEntireMap());
+    // gf_NewEmptyTriangleStripForLevel(3, RegionFromId(454));
+    // gf_AddPointNameRangeToTriangleStrip(gv_currentMaxTriangleStripIndex, "Point ", 1917, 1920);
+    // gf_NewEmptyTriangleStripForLevel(0, RegionFromId(451));
+    // gf_AddPointNameRangeToTriangleStrip(gv_currentMaxTriangleStripIndex, "Point ", 2023, 2074);
+    // gf_NewEmptyTriangleStripForLevel(0, RegionFromId(452));
+    // gf_AddPointNameRangeToTriangleStrip(gv_currentMaxTriangleStripIndex, "Point ", 1975, 2022);
+    // gf_NewEmptyTriangleStripForLevel(0, RegionFromId(453));
+    // gf_AddPointNameRangeToTriangleStrip(gv_currentMaxTriangleStripIndex, "Point ", 1921, 1974);
+    
+    gf_NewSlabSwitch(UnitFromId(5567), RegionFromId(456), true, gt_lvl21SlabDown01, gt_lvl21SlabUp01, true);
+    UnitIssueOrder(UnitFromId(5567), Order(AbilityCommand("SecurityGateDiagonalBLUR", 0)), c_orderQueueReplace);
+    
     UnitCreate(1, "FemaleUrsadakLarge", 0, 15, PointFromId(5363), 180.0);
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5362)), c_orderQueueReplace);
-    gf_CreatePatrolUnitWithRandomStartPoint("KarakFemale", PointFromId(5523), PointFromId(5524));
-    gf_CreatePatrolUnitWithRandomStartPoint("KarakFemale", PointFromId(5528), PointFromId(5527));
-    gf_CreatePatrolUnitWithRandomStartPoint("KarakFemale", PointFromId(5525), PointFromId(5526));
+    
+    gf_CreatePatrolUnitWithRandomStartPoint("KarakFemale", PointFromName("lvl21_karak1_1"), PointFromName("lvl21_karak1_2"));
+    gf_CreatePatrolUnitWithRandomStartPoint("KarakFemale", PointFromName("lvl21_karak2_1"), PointFromName("lvl21_karak2_2"));
+    gf_CreatePatrolUnitWithRandomStartPoint("KarakFemale", PointFromName("lvl21_karak3_1"), PointFromName("lvl21_karak3_2"));
+    gf_CreatePatrolUnitWithRandomStartPoint("KarakFemale", PointFromName("lvl21_karak4_1"), PointFromName("lvl21_karak4_2"));
+
+    // gf_CreatePatrolUnitWithRandomStartPoint("KarakFemale", PointFromId(5523), PointFromId(5524));
+    // gf_CreatePatrolUnitWithRandomStartPoint("KarakFemale", PointFromId(5528), PointFromId(5527));
+    // gf_CreatePatrolUnitWithRandomStartPoint("KarakFemale", PointFromId(5525), PointFromId(5526));
+    
     gf_CreatePatrolUnitWithRandomStartPoint("KarakMale", PointFromId(5532), PointFromId(5531));
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5530)), c_orderQueueAddToEnd);
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5529)), c_orderQueueAddToEnd);
+    
     if (gf_difficultyIsExtreme()) {
         gf_CreatePatrolUnitWithRandomStartPoint("KarakFemale", PointFromId(5355), PointFromId(5356));
         gf_CreatePatrolUnitWithRandomStartPoint("KarakFemale", PointFromId(5533), PointFromId(5534));
@@ -20956,26 +21004,32 @@ bool gt_initLevel21_Func(bool testConds, bool runActions) {
         UnitCreate(1, "KarakMale", 0, 15, PointFromId(5359), 180.0);
         UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5358)), c_orderQueueReplace);
     }
-    gf_CreatePatrolUnitWithRandomStartPoint("UrsadakFemaleExotic", PointFromId(5535), PointFromId(5536));
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5537)), c_orderQueueAddToEnd);
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5538)), c_orderQueueAddToEnd);
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5539)), c_orderQueueAddToEnd);
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5540)), c_orderQueueAddToEnd);
-    gf_CreatePatrolUnitWithRandomStartPoint("UrsadakFemaleExotic", PointFromId(5541), PointFromId(5542));
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5543)), c_orderQueueAddToEnd);
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5544)), c_orderQueueAddToEnd);
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5545)), c_orderQueueAddToEnd);
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5546)), c_orderQueueAddToEnd);
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5554)), c_orderQueueAddToEnd);
-    gf_CreatePatrolUnitWithRandomStartPoint("UrsadakFemaleExotic", PointFromId(5555), PointFromId(5552));
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5551)), c_orderQueueAddToEnd);
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5550)), c_orderQueueAddToEnd);
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5549)), c_orderQueueAddToEnd);
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5548)), c_orderQueueAddToEnd);
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5547)), c_orderQueueAddToEnd);
-    gf_CreatePatrolUnitWithRandomStartPoint("UrsadakFemaleExotic", PointFromId(5559), PointFromId(5557));
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5556)), c_orderQueueAddToEnd);
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5553)), c_orderQueueAddToEnd);
+
+    gf_CreatePatrolUnitWithRandomStartPoint("UrsadakFemaleExotic", PointFromName("lvl16_t1_1"), PointFromName("lvl16_t1_2"));
+    gf_CreatePatrolUnitWithRandomStartPoint("UrsadakFemaleExotic", PointFromName("lvl16_t2_1"), PointFromName("lvl16_t2_2"));
+    gf_CreatePatrolUnitWithRandomStartPoint("UrsadakFemaleExotic", PointFromName("lvl16_t3_1"), PointFromName("lvl16_t3_2"));
+    
+    // gf_CreatePatrolUnitWithRandomStartPoint("UrsadakFemaleExotic", PointFromId(5535), PointFromId(5536));
+    // UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5537)), c_orderQueueAddToEnd);
+    // UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5538)), c_orderQueueAddToEnd);
+    // UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5539)), c_orderQueueAddToEnd);
+    // UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5540)), c_orderQueueAddToEnd);
+    // gf_CreatePatrolUnitWithRandomStartPoint("UrsadakFemaleExotic", PointFromId(5541), PointFromId(5542));
+    // UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5543)), c_orderQueueAddToEnd);
+    // UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5544)), c_orderQueueAddToEnd);
+    // UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5545)), c_orderQueueAddToEnd);
+    // UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5546)), c_orderQueueAddToEnd);
+    // UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5554)), c_orderQueueAddToEnd);
+    // gf_CreatePatrolUnitWithRandomStartPoint("UrsadakFemaleExotic", PointFromId(5555), PointFromId(5552));
+    // UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5551)), c_orderQueueAddToEnd);
+    // UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5550)), c_orderQueueAddToEnd);
+    // UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5549)), c_orderQueueAddToEnd);
+    // UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5548)), c_orderQueueAddToEnd);
+    // UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5547)), c_orderQueueAddToEnd);
+    // gf_CreatePatrolUnitWithRandomStartPoint("UrsadakFemaleExotic", PointFromId(5559), PointFromId(5557));
+    // UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5556)), c_orderQueueAddToEnd);
+    // UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5553)), c_orderQueueAddToEnd);
+    
     libNtve_gf_CreateUnitsWithDefaultFacing(1, "iceRingComponent", 0, 15, PointFromId(5352));
     gv_iceWheelCentreComponent[0] = UnitLastCreated();
     if (gf_difficultyIsExtreme()) {
@@ -20984,7 +21038,7 @@ bool gt_initLevel21_Func(bool testConds, bool runActions) {
     else {
         gv_iceWheelAngleIncrement[0] = 3.5;
     }
-    libNtve_gf_CreateUnitsWithDefaultFacing(15, "iceRingComponent", 0, 15, PointFromId(5352));
+    libNtve_gf_CreateUnitsWithDefaultFacing(12, "iceRingComponent", 0, 15, PointFromId(5352));
     UnitGroupAddUnitGroup(gv_iceWheelOuterComponents[0], UnitLastCreatedGroup());
     libNtve_gf_CreateUnitsWithDefaultFacing(1, "iceRingComponent", 0, 15, PointFromId(5357));
     gv_iceWheelCentreComponent[1] = UnitLastCreated();
@@ -21017,13 +21071,14 @@ bool gt_initLevel21Extra_Func(bool testConds, bool runActions) {
     else {
         lv_numHostiles = 3;
     }
-    lv_wait = 5.1875 / IntToFixed(lv_numHostiles);
+    lv_wait = 4.1875 / IntToFixed(lv_numHostiles);
     autoFF4E9A76_ae = lv_numHostiles;
     autoFF4E9A76_ai = 1;
     lv_z = 1;
     for (; ((autoFF4E9A76_ai >= 0) && (lv_z <= autoFF4E9A76_ae)) || ((autoFF4E9A76_ai <= 0) && (lv_z >= autoFF4E9A76_ae)); lv_z += autoFF4E9A76_ai) {
         Wait(lv_wait, c_timeGame);
         gf_CreateColoredZealotAtPoint(3, PointFromId(6041));
+        UnitSetPropertyFixed(UnitLastCreated(), c_unitPropMovementSpeed, gv_iceBanelingSpeedOnIceEst * 0.9);
         UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(5350)), c_orderQueueReplace);
     }
     return true;
@@ -21061,10 +21116,10 @@ bool gt_lvl21ExtraPeriodic_Func(bool testConds, bool runActions) {
         return true;
     }
     if (gf_difficultyIsExtreme()) {
-        gf_wiperIceWheelStick(0, -45.0, 145.0, 8.5, true);
+        gf_wiperIceWheelStick(0, -45.0, 145.0, 7.5, true);
     }
     else {
-        gf_wiperIceWheelStick(0, -45.0, 210.0, 8.5, true);
+        gf_wiperIceWheelStick(0, -45.0, 210.0, 7.5, true);
     }
     gf_rotateIceWheelStick(1, 5.0, 2.1, true);
     auto9F33021A_g = gv_currentGamePlayerGroup;
@@ -21073,15 +21128,15 @@ bool gt_lvl21ExtraPeriodic_Func(bool testConds, bool runActions) {
         lv_n = PlayerGroupPlayer(auto9F33021A_g, auto9F33021A_p);
         if ((UnitIsAlive(gv_slideHeroes[lv_n]) == true) && (gv_inFlight[lv_n] == false)) {
             if (libNtve_gf_UnitInRegion(gv_slideHeroes[lv_n], RegionFromId(487)) == true) {
-                gf_CatapultIceBanelingToPoint(lv_n, PointFromId(5880), 1.5, false, 0.4, 1.0, -1.0, false);
+                gf_CatapultIceBanelingToPoint(lv_n, PointFromId(5880), 3.0, false, 0.4, 1.0, -1.0, false);
                 gf_CatapultAnimIfAlive(UnitFromId(5349), 1, 3.8, gv_slideHeroes[lv_n]);
             }
             else if (libNtve_gf_UnitInRegion(gv_slideHeroes[lv_n], RegionFromId(549)) == true) {
-                gf_CatapultIceBanelingToPoint(lv_n, RegionGetCenter(RegionFromId(551)), 1.5, true, 0.4, 0.0, -1.0, false);
+                gf_CatapultIceBanelingToPoint(lv_n, PointFromId(1069), 4.5, true, 0.4, 0.0, -1.0, false);
                 gf_CatapultAnimIfAlive(UnitFromId(5822), 1, 3.8, gv_slideHeroes[lv_n]);
             }
             else if (libNtve_gf_UnitInRegion(gv_slideHeroes[lv_n], RegionFromId(551)) == true) {
-                gf_CatapultIceBanelingToPoint(lv_n, PointFromId(5879), 1.0, true, 0.4, 0.0, -1.0, false);
+                gf_CatapultIceBanelingToPoint(lv_n, PointFromId(5879), 1.5, true, 0.4, 0.0, -1.0, false);
                 gf_CatapultAnimIfAlive(UnitFromId(5823), 0, 3.8, gv_slideHeroes[lv_n]);
             }
         }
@@ -22320,6 +22375,8 @@ bool gt_initLevel24_Func(bool testConds, bool runActions) {
     gf_AddPointNameRangeToTriangleStrip(gv_currentMaxTriangleStripIndex, "Point ", 2222, 2246);
     
     gf_NewSlabSwitch(UnitFromId(5683), RegionFromId(503), true, gt_lvl24SlabSwitchDown, gt_lvl24SlabSwitchUp, true);
+    UnitIssueOrder(UnitFromId(5778), Order(AbilityCommand("SecurityGateStraightHorizontal", 0)), c_orderQueueReplace);
+    
     UnitCreate(1, "RedstoneLavaCritter", 0, 15, PointFromId(1431), 180.0);
     ActorSend(libNtve_gf_MainActorofUnit(UnitLastCreated()), libNtve_gf_SetTintColor(Color(0.0, 65.1, 100.0), 2.0, 0.0));
     UnitSetPropertyFixed(UnitLastCreated(), c_unitPropMovementSpeed, 4.0);

@@ -120,7 +120,7 @@
 <Terrain id="ZhakulDasEx1"/>
 <Unit id="ChangelingZerglingWings"/>
 <Unit id="Marine"/>
-<Unit id="DarkTemplar" Variations="0,1"/>
+<Unit id="DarkTemplar" Variations="1"/>
 <Unit id="WarpGate"/>
 <Unit id="VespeneGeyser"/>
 <Unit id="BraxisAlphaDestructible1x1"/>

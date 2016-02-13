@@ -71,7 +71,7 @@ Button/Tooltip/jumper=This is the Xel'Naga Artifact that you've been asked to re
 Button/Tooltip/jumper2=This is the Xel'Naga Artifact that you've been asked to retrieve.
 Button/Tooltip/largerpredator=Anti-infantry specialist that deals area damage with each attack.<n/><n/><c val="#ColorAttackInfo">Can attack ground units.</c>
 DocInfo/Author=DeltaV
-DocInfo/DescLong=You are an ice baneling, and once again, you and your friends find yourselves stuck in a mysterious land of snow and ice. Try to escape!<n/><n/>Co-op ice escape. 5 or more players recommended.<n/><n/>Warning: Some challenges may be intensely difficult.<n/><n/>Join the SC2 group "Ice Baneling Escape"!
+DocInfo/DescLong=(modded version of the original IBE2 by DeltaVelocity)<n/><n/>You are an ice baneling, and once again, you and your friends find yourselves stuck in a mysterious land of snow and ice. Try to escape!<n/><n/>Co-op ice escape. 5 or more players recommended.<n/><n/>Join the SC2 group "Ice Baneling Escape"!
 DocInfo/DescShort=5-10
 DocInfo/HowToPlayAdvanced00=Learn to identify the different types of ice. There is normal ice, no-turn ice, reverse ice, and super ice.
 DocInfo/HowToPlayAdvanced01=You can constantly right click on the same position of ice to slide in a circle.
@@ -87,7 +87,7 @@ DocInfo/PatchNote001= - Fixed an issue where clicks weren't properly translated 
 DocInfo/PatchNote002= - Fixed lobby attributes.
 DocInfo/PatchNote003= - It's now possible to add up to 2 Computer players into the game. Computer players shares the control with all the Human players,
 DocInfo/PatchNote004=   thus you can now play alone!
-DocInfo/PatchNote005= - Couldn't recreate the issue with dark templars being totally invisible in a test environment.
+DocInfo/PatchNote005= - Couldn't reproduce the issue with dark templars being totally invisible in a test environment.
 DocInfo/PatchNote006=   However it is likely that it got fixed unitentionally.. If not, it will certainly be in next update.
 DocInfo/PatchNote007= - Fixed custom models that caused random environment objects to appeark dark.
 DocInfo/PatchNote008= - Slim UI is now enabled as default.
@@ -107,6 +107,8 @@ DocInfo/PatchNote021=   on the fluidity of the game. Overall making the maps mor
 DocInfo/PatchNote022=   Currently there's 21 maps enabled (those that passed my subjective review).
 DocInfo/PatchNote023=   One got merged with another (byebye feederlings aka "creepers"). The other 6 is waiting for rework.
 DocInfo/PatchNote024= - Random move creatures will now notify in ~0.2 sec (Blizzard time) before they make the move.
+DocInfo/PatchNote025= - Fixed bank preloading (options and stats will now safe correctly).
+DocInfo/PatchNote026= - Further improvements to the existing maps.
 LoadingScreen/Help0001=Hint: You can use Ctrl+Shift+F to follow your baneling if you prefer not to have to move your camera. This is especially useful on reverse ice.
 LoadingScreen/Help01=You can use Ctrl+Shift+F to follow your baneling if you prefer not to have to move your camera. This can be especially useful on reverse ice.
 LoadingScreen/Help02=When thrown from ice, the Throw Essence ability can be used to save dead banelings from a distance. It can also be used to save yourself.
@@ -299,7 +301,7 @@ Param/Value/89697F53=Reverse saving is now switched on.
 Param/Value/898D94C7=
 Param/Value/89DBDA8F= got squashed by something large.
 Param/Value/8A59BE83=.
-Param/Value/8C4A96EA=<s val="ModCenterSize40Bold">THERE'S NO HAPPY ENDING</s>
+Param/Value/8C4A96EA=<s val="ModCenterSize40Bold">GAME OVER</s>
 Param/Value/8F1231F0=Difficulty: 
 Param/Value/8F6F64F2=
 Param/Value/911652BB=.

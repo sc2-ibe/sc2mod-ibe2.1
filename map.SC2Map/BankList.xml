@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<BankList>
+    <Bank Name="IBE2stats" Player="1"/>
+    <Bank Name="IBE2stats" Player="2"/>
+    <Bank Name="IBE2stats" Player="3"/>
+    <Bank Name="IBE2stats" Player="4"/>
+    <Bank Name="IBE2stats" Player="5"/>
+    <Bank Name="IBE2stats" Player="6"/>
+    <Bank Name="IBE2stats" Player="7"/>
+    <Bank Name="IBE2stats" Player="8"/>
+    <Bank Name="IBE2stats" Player="9"/>
+    <Bank Name="IBE2stats" Player="10"/>
+    <Bank Name="IBEops" Player="1"/>
+    <Bank Name="IBEops" Player="2"/>
+    <Bank Name="IBEops" Player="3"/>
+    <Bank Name="IBEops" Player="4"/>
+    <Bank Name="IBEops" Player="5"/>
+    <Bank Name="IBEops" Player="6"/>
+    <Bank Name="IBEops" Player="7"/>
+    <Bank Name="IBEops" Player="8"/>
+    <Bank Name="IBEops" Player="9"/>
+    <Bank Name="IBEops" Player="10"/>
+</BankList>
