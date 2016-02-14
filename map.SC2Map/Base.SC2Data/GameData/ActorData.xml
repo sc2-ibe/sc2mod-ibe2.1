@@ -238,7 +238,7 @@
         <On index="4" Terms="UnitConstruction.IceBanelingShadow"/>
         <On index="5" Terms="UnitConstruction.IceBanelingShadow"/>
         <On index="71" Terms="ActorCreation" Target="" Send="SetTintColor {31,87,139 2.000000}"/>
-        <On Terms="ActorCreation" Send="SetOpacity 0.600000"/>
+        <On Terms="ActorCreation" Send="SetOpacity 0.78000"/>
         <HighlightTooltip value="Unit/Name/IceBanelingShadow"/>
         <StatusBarFlags index="Progress" value="1"/>
     </CActorUnit>

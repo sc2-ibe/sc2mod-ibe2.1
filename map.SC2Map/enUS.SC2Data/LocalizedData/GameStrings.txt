@@ -109,6 +109,9 @@ DocInfo/PatchNote023=   One got merged with another (byebye feederlings aka "cre
 DocInfo/PatchNote024= - Random move creatures will now notify in ~0.2 sec (Blizzard time) before they make the move.
 DocInfo/PatchNote025= - Fixed bank preloading (options and stats will now safe correctly).
 DocInfo/PatchNote026= - Further improvements to the existing maps.
+DocInfo/PatchNote027= - EXPERIMENTAL: speedy mode (*1.4) replaced with fast (*1.2)
+DocInfo/PatchNote028= - Shade live time is now 6 seconds as tooltip says, not 3.5s as it was before.
+DocInfo/PatchNote029= - Fixed bug where using shade while baneling was in middle of turning would affect facing angle of the shade.
 LoadingScreen/Help0001=Hint: You can use Ctrl+Shift+F to follow your baneling if you prefer not to have to move your camera. This is especially useful on reverse ice.
 LoadingScreen/Help01=You can use Ctrl+Shift+F to follow your baneling if you prefer not to have to move your camera. This can be especially useful on reverse ice.
 LoadingScreen/Help02=When thrown from ice, the Throw Essence ability can be used to save dead banelings from a distance. It can also be used to save yourself.
@@ -166,7 +169,7 @@ Param/Value/11DBCB08=Retire.
 Param/Value/12E0127D=Close
 Param/Value/13E38F3D=<n/><c val="00FF00">Normal </c><c val="00FF00">Normal</c>: 
 Param/Value/13E9F9B8=None
-Param/Value/1457BC77=<c val="C30100">Speedy!</c>
+Param/Value/1457BC77=<c val="C30100">Fast!</c>
 Param/Value/14C4847E=Bold">Player</s>
 Param/Value/1747C2AC=
 Param/Value/1769576C= votes to kick 
@@ -214,7 +217,7 @@ Param/Value/386AB94D=
 Param/Value/387AE96F=Players in Team
 Param/Value/3887223E=Select Difficulty
 Param/Value/3A34BCA6=
-Param/Value/3A71CC69=<n/><c val="00FF00">Normal </c><c val="FF0000">Speedy</c>: 
+Param/Value/3A71CC69=<n/><c val="00FF00">Normal </c><c val="FF0000">Fast</c>: 
 Param/Value/3A86783B=
 Param/Value/3BEC0BCB= is no more.
 Param/Value/3C7E903E=Revives
@@ -235,7 +238,7 @@ Param/Value/468EB92F=pLAYER 2 slow
 Param/Value/480EABC6=Unknown
 Param/Value/4A832B89=Challenge: 
 Param/Value/4C70B492=
-Param/Value/4D1B15E2=<s val="ModLeftSize16Bold">Fastest Escapes by Difficulty:</s><n/><n/><c val="00FF00">Normal </c><c val="00FF00">Normal</c>: <n/><c val="00FF00">Normal </c><c val="FF0000">Speedy</c>: <n/><c val="FF0000">Extreme</c> <c val="00FF00">Normal</c>: <n/><c val="FF0000">Extreme Speedy</c>: 
+Param/Value/4D1B15E2=<s val="ModLeftSize16Bold">Fastest Escapes by Difficulty:</s><n/><n/><c val="00FF00">Normal </c><c val="00FF00">Normal</c>: <n/><c val="00FF00">Normal </c><c val="FF0000">Fast</c>: <n/><c val="FF0000">Extreme</c> <c val="00FF00">Normal</c>: <n/><c val="FF0000">Extreme Fast</c>: 
 Param/Value/50F0F519=!</c></s>
 Param/Value/5148C1CB=
 Param/Value/51F929BC=Top Teams of:
@@ -249,9 +252,9 @@ Param/Value/54AF11DE=was canceled.
 Param/Value/55B3772E=Var set to 
 Param/Value/55B74ECF=<n/><n/>
 Param/Value/573B8A88=
-Param/Value/57E670D9=<c val="FF0000">Speedy</c>
+Param/Value/57E670D9=<c val="FF0000">Fast</c>
 Param/Value/580AF4CD=
-Param/Value/58AD27F8=Speedy
+Param/Value/58AD27F8=Fast
 Param/Value/59970CA9=
 Param/Value/59D6BF6D=Challenges Completed
 Param/Value/5A5C38E4=0
@@ -273,7 +276,7 @@ Param/Value/6F54935C=<n/><n/>
 Param/Value/70A427AD=.arachnid an by bumped got 
 Param/Value/70D56916=
 Param/Value/70E7ECCE=Top 10 Teams of 
-Param/Value/736AB7CC=<c val="C30100">Speedy</c>
+Param/Value/736AB7CC=<c val="C30100">Fast</c>
 Param/Value/737FE109= is no more.
 Param/Value/74DB2A04=<c val="FFff00">Instructions:</c><n/>Stay off the cold snow — it kills you.<n/>Dodge deadly looking objects and creatures.<n/>To revive a friendly baneling, touch their revive circle.<n/>Remember to level up your baneling. Each ability you learn can be very useful.<n/>To gain levels for more abilities, pick up a chrono (the green rectangular objects), or complete a challenge.<n/><n/><n/><c val="FFff00">Teamwork:</c><n/>The better your teamwork is, the better chance you have of surviving.<n/>In unity there is strength!<n/>If you're an experienced player, please be nice to newbs and help them out :)<n/><n/><n/><c val="FFFF00">Types of Ice:</c><n/><c val="00FFFF">Normal Ice: </c>You can turn on this ice. Click in the same spot to do a circle.<n/><c val="00FFFF">No-turn Ice:</c> You can't turn on this ice. Once you enter it you will travel in a straight line until leaving it.<n/><c val="00FFFF">Reverse Ice: </c>You can turn on this ice but will turn the opposite direction to where you click. (Your baneling will  turn AWAY from wherever you click)<n/><n/><n/><c val="FFFF00">Your objective:</c> <n/>Escape! To escape you must complete all the challenges in a (semi) random order, whilst always keeping at least one member of your team alive. The final challenge  occurs after all the other challenges.<n/><n/><n/>
 Param/Value/76767CF2=<c val="00FF00"> Normal</c>
@@ -320,7 +323,7 @@ Param/Value/97016CAA= couldn't handle the cold.
 Param/Value/98BB8EA5=
 Param/Value/9A5C9E84=
 Param/Value/9AD056FA=Fastest Escape Time
-Param/Value/9C236A34=<n/><c val="FF0000">Extreme Speedy</c>: 
+Param/Value/9C236A34=<n/><c val="FF0000">Extreme Fast</c>: 
 Param/Value/9C557762=No point named: 
 Param/Value/9CCFF71C=Difficulty: 
 Param/Value/9D9BD74B=Extreme
@@ -419,7 +422,7 @@ Param/Value/E56D54FB=Times <n/>Escaped
 Param/Value/E5BF37AD=Basics
 Param/Value/E5E1FF13=
 Param/Value/E9215E52=Cannot turn on that ice.
-Param/Value/EA943505=Speedy
+Param/Value/EA943505=Fast
 Param/Value/EAE696A3=Var set to 
 Param/Value/EB9F4C68=
 Param/Value/EBC9F402=
@@ -428,7 +431,7 @@ Param/Value/ED6572D0=Minimap commands disabled.
 Param/Value/ED821BFB=Challenges Completed (Self)
 Param/Value/EDD99BE8=which. way's what know didn't 
 Param/Value/EDE62237=in 10 seconds... type -cancel to cancel your vote.
-Param/Value/EE73F23A=Speedy
+Param/Value/EE73F23A=Fast
 Param/Value/EED098B5= got walked-over.
 Param/Value/EF1F3227= owned Lyote A
 Param/Value/F0A99C2A=

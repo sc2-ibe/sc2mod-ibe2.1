@@ -4,18 +4,18 @@
         <EditorCategories value="AbilityorEffectType:Units"/>
         <Flags index="Transient" value="1"/>
         <Cost>
-            <Vital index="Energy" value="40"/>
+            <Vital index="Energy" value="30"/>
             <Cooldown TimeUse="30"/>
         </Cost>
         <Cost>
-            <Vital index="Energy" value="40"/>
+            <Vital index="Energy" value="30"/>
             <Cooldown TimeUse="15"/>
         </Cost>
         <AbilSetId value="Shade"/>
     </CAbilEffectInstant>
     <CAbilEffectInstant id="ShadeSelfKill">
         <EditorCategories value="AbilityorEffectType:Units"/>
-        <CastIntroTime value="3.5"/>
+        <CastIntroTime value="6"/>
         <ShowProgressArray index="Cast" value="1"/>
         <UninterruptibleArray index="Cast" value="1"/>
     </CAbilEffectInstant>

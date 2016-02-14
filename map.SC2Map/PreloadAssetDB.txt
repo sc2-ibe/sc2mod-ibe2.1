@@ -1670,6 +1670,7 @@ Abil=move,stop
 Actor=BlipVisual,ConfirmationLocalAirAttack,ConfirmationLocalGroundAttack,ConfirmationSyncAirAttack,ConfirmationSyncGroundAttack,ConstructionRefundTextAlly,ConstructionRefundTextEnemy,FlyerShadow,GroundShadow,MediumTastyCorpseBlip,Rain,SalvagedTextAlly,SalvagedTextEnemy,ShieldImpact,TerrainMgr,Thunder,UnitPointsTextAll,Wind,WinterWind,WinterWind2,vortexSmallART
 parent=IceBaneling
 id=IceBanelingShadow
+Abil=ShadeSelfKill
 Actor=BanelingShadow
 Unit=IceBaneling
 

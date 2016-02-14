@@ -73,6 +73,9 @@ bool ab_onAbilityShadeUse(bool testConds, bool runActions) {
     // ab_shadeRemove(gv_slideShades[UnitGetOwner(EventUnit())]);
     fakeFacing = UnitGetFacing(gv_slideShades[UnitGetOwner(EventUnit())]);
     lv_n = UnitGetOwner(EventUnit());
+
+    UnitIssueOrder(gv_slideHeroes[lv_n], Order(AbilityCommand("stop", 0)), c_orderQueueReplace);
+    UnitIssueOrder(gv_slideFacings[lv_n], Order(AbilityCommand("stop", 0)), c_orderQueueReplace);
     
     if (DistanceBetweenPoints(UnitGetPosition(gv_slideHeroes[lv_n]), gv_shadeSnapshot[lv_n].lv_pos) >= 5.0) {
         UnitSetPosition(gv_slideHeroes[lv_n], gv_shadeSnapshot[lv_n].lv_pos, false);
