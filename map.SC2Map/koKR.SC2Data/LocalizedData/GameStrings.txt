@@ -1,3 +1,10 @@
+Abil/Name/Shade=Shade
+Abil/Name/ShadeSelfKill=Shade - Self Kill
+Abil/Name/ShadeUse=Shade - Use
+Button/Name/Shade=Shade
+Button/Name/ShadeUse=Shade Use
+Button/Tooltip/Shade=The ice baneling is able to create a temporary shade of itself at the current position. It can then transfer essence out of its body into the shade.<n/>Shade automatically disappears within 6 seconds if no essence transfer will happen.<n/><n/><c val="33CBE6">Level 1:</c> 30 seconds cooldown<n/><c val="33CBE6">Level 2:</c> 15 seconds cooldown
+Button/Tooltip/ShadeUse=The ice baneling transfers its essnce into the shade leaveing current body.
 Abil/Name/ART=견인=견인
 Abil/Name/PowerBoost=Power Boost=촉진
 Abil/Name/Propel=Propel=급가속
@@ -77,7 +84,35 @@ DocInfo/HowToPlayBasic01=팀워크가 필수입니다. 부활 표식에 닿으�
 DocInfo/HowToPlayBasic02=항상 최소 1명은 살아 있어야 하며 탈출까지 무작위로 나오는 모든 스테이지를 깨는 것이 목적입니다.
 DocInfo/HowToPlayWinning00=스킬과 팀워크를 살려 무작위로 나타나는 모든 스테이지를 전부 완료해야 합니다. 결코 쉬운 일이 아닙니다.
 DocInfo/Name=맹독충의 빙판탈출 2
-DocInfo/PatchNote001=v1.0 - Have fun!
+DocInfo/PatchNote001= - Fixed an issue where clicks weren't properly translated into world position in some areas (below certain terrain height).
+DocInfo/PatchNote002= - Fixed lobby attributes.
+DocInfo/PatchNote003= - It's now possible to add up to 2 Computer players into the game. Computer players shares the control with all the Human players,
+DocInfo/PatchNote004=   thus you can now play alone!
+DocInfo/PatchNote005= - Couldn't reproduce the issue with dark templars being totally invisible in a test environment.
+DocInfo/PatchNote006=   However it is likely that it got fixed unitentionally.. If not, it will certainly be in next update.
+DocInfo/PatchNote007= - Fixed custom models that caused random environment objects to appeark dark.
+DocInfo/PatchNote008= - Slim UI is now enabled as default.
+DocInfo/PatchNote009= - The timeshift ability has beeen removed. It might have been quite good looking ability, unfortunately from the gameplay perspective
+DocInfo/PatchNote010=   it was abusive and didin't leave much room for flexibility of its usage. New ability called Shade has been introduced to replace 
+DocInfo/PatchNote011=   purpose of the timeshift. Shade currently doesn't quite work with catapults.. will attempt to fix it someday.
+DocInfo/PatchNote012= - Players that didin't click the Try Again button before timeout, will not be dropped from the game anymore.
+DocInfo/PatchNote013= - Shared control will now persist through the game reset.
+DocInfo/PatchNote014= - Skid behavior from super fast ice has been removed.
+DocInfo/PatchNote015= - Super fast ice speed multiplier changed from 2.5 to 2.0
+DocInfo/PatchNote016= - Reworked internal method of evaluating surface type - there's no more need for mapping surfaces into regions or any other tedious work.
+DocInfo/PatchNote017=   This will easy up eventual further development. Note that it might affect the gameplay - some shortcuts might become easier/harder,
+DocInfo/PatchNote018=   even if terrain visually hasn't changed.
+DocInfo/PatchNote019= - Reviewed and reworked some of the maps. In some cases i wanted to make maps more appealing to newbies by adding safe zones etc.
+DocInfo/PatchNote020=   In other cases i just simply reworked parts that i found plain and boring.. or overcomplicated that had negative effect
+DocInfo/PatchNote021=   on the fluidity of the game. Overall making the maps more balanced and thoughful (to some degree, haha).
+DocInfo/PatchNote022=   Currently there's 21 maps enabled (those that passed my subjective review).
+DocInfo/PatchNote023=   One got merged with another (byebye feederlings aka "creepers"). The other 6 is waiting for rework.
+DocInfo/PatchNote024= - Random move creatures will now notify in ~0.2 sec (Blizzard time) before they make the move.
+DocInfo/PatchNote025= - Fixed bank preloading (options and stats will now safe correctly).
+DocInfo/PatchNote026= - Further improvements to the existing maps.
+DocInfo/PatchNote027= - EXPERIMENTAL: speedy mode (*1.4) replaced with fast (*1.2)
+DocInfo/PatchNote028= - Shade live time is now 6 seconds as tooltip says, not 3.5s as it was before.
+DocInfo/PatchNote029= - Fixed bug where using shade while baneling was in middle of turning would affect facing angle of the shade.
 LoadingScreen/Help0001=(힌트) Ctrl+Shift+F를 누르면 화면이 특정 유닛에 고정됩니다. 리버스 빙판에서 특히 유용합니다.
 LoadingScreen/Help01=(힌트) Ctrl+Shift+F를 누르면 화면이 특정 유닛에 고정됩니다. 리버스 빙판에서 특히 유용합니다.
 LoadingScreen/Help02=빙판 위에서 정수투척을 사용하면 정수가 미끄러져 날아가서 멀리 있는 죽은 맹독충을 살릴 수 있습니다. 정수투척으로 자기 자신을 부활시킬 수도 있습니다.
