@@ -115,7 +115,7 @@
     <region id="38">
         <name value="lvl02Catapult02"/>
         <shape type="rect">
-            <quad value="89.2583,217.4997,90.7253,218.7424"/>
+            <quad value="89.2583,217.3408,90.7253,218.7424"/>
         </shape>
     </region>
     <region id="39">
@@ -13674,6 +13674,21 @@
         <shape type="circle">
             <center value="18.8708,207.97"/>
             <radius value="0.6535"/>
+        </shape>
+    </region>
+    <region id="8">
+        <name value="lvl02_ex_bush"/>
+        <shape type="circle">
+            <center value="87.002,195.0283"/>
+            <radius value="0.5522"/>
+        </shape>
+        <shape type="circle">
+            <center value="68.4533,199.2656"/>
+            <radius value="0.51"/>
+        </shape>
+        <shape type="circle">
+            <center value="65.394,206.2963"/>
+            <radius value="0.4772"/>
         </shape>
     </region>
 </Regions>

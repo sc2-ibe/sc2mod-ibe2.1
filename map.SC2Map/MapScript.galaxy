@@ -11575,6 +11575,8 @@ void gt_C6D4715E_Init() {
     TriggerEnable(gt_turnOffTriggersLevel01, false);
 }
 
+int gv_lvl02_bearsCounter = 0;
+
 bool gt_initLevel02_Func(bool testConds, bool runActions) {
     bool lv_onORoff;
     lv_onORoff = true;
@@ -11585,6 +11587,14 @@ bool gt_initLevel02_Func(bool testConds, bool runActions) {
     gv_currentSpawnRegion = RegionFromId(34);
     gf_addFinishRegion(RegionFromId(35));
     gv_currentLevelFinishTrigger = gt_turnOffTriggersLevel02;
+
+    if (gf_difficultyIsExtreme()) {
+        libNtve_gf_ShowHideDoodadsInRegion(true, RegionFromName("lvl02_ex_bush"), null);
+        gf_NewTerrainDetectionRegionForLevel(9, RegionFromName("lvl02_ex_bush"));
+    }
+    else {
+        libNtve_gf_ShowHideDoodadsInRegion(false, RegionFromName("lvl02_ex_bush"), null);
+    }
 
     gf_NewSlabSwitch(UnitFromId(406), RegionFromId(31), true, gt_lvl02SlabDown01, gt_lvl02SlabUp01, true);
     gf_NewSlabSwitch(UnitFromId(394), RegionFromId(20), true, gt_lvl02SlabDown02, gt_lvl02SlabUp02, true);
@@ -11599,8 +11609,11 @@ bool gt_initLevel02_Func(bool testConds, bool runActions) {
 
     libNtve_gf_CreateUnitsWithDefaultFacing(1, "UrsadakCalfSmall", 0, 15, PointFromId(395));
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(398)), c_orderQueueReplace);
-    libNtve_gf_CreateUnitsWithDefaultFacing(1, "UrsadakCalfSmall", 0, 15, PointFromId(396));
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(397)), c_orderQueueReplace);
+
+    // before gate crossing grass
+    libNtve_gf_CreateUnitsWithDefaultFacing(1, "UrsadakCalfSmall", 0, 15, PointFromName("Point 568"));
+    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromName("Point 569")), c_orderQueueReplace);
+    
     libNtve_gf_CreateUnitsWithDefaultFacing(1, "UrsadakCalfSmall", 0, 15, PointFromId(392));
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(393)), c_orderQueueReplace);
     libNtve_gf_CreateUnitsWithDefaultFacing(1, "largerpredator", 0, 15, PointFromId(405));
@@ -11610,6 +11623,40 @@ bool gt_initLevel02_Func(bool testConds, bool runActions) {
     libNtve_gf_CreateUnitsWithDefaultFacing(1, "Predator", 0, 15, PointFromId(455));
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(451)), c_orderQueueReplace);
     UnitSetTeamColorIndex(UnitLastCreated(), 1);
+    
+    if (gf_difficultyIsExtreme()) {
+        libNtve_gf_CreateUnitsWithDefaultFacing(1, "Predator", 0, 15, PointFromName("Point 073"));
+        UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromName("Point 093")), c_orderQueueAddToEnd);
+        UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(451)), c_orderQueueAddToEnd);
+        UnitSetTeamColorIndex(UnitLastCreated(), 1);
+
+        libNtve_gf_CreateUnitsWithDefaultFacing(1, "Predator", 0, 15, PointFromId(459));
+        UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(416)), c_orderQueueAddToEnd);
+        UnitSetTeamColorIndex(UnitLastCreated(), 1);
+
+        // zealot at portal
+        // gf_CreateBlueZealotAtPoint(PointFromName("Point 562"));
+        // UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromName("Point 563")), c_orderQueueReplace);
+
+        // bear at gate
+        gf_CreatePatrolUnitWithRandomStartPoint("UrsadakCalf", PointFromName("Point 564"), PointFromName("Point 565"));
+
+        // bear at finish
+        gf_CreatePatrolUnitWithRandomStartPoint("UrsadakCalf", PointFromName("Point 562"), PointFromName("Point 563"));
+
+        // after catapult
+        gf_CreatePatrolUnitWithRandomStartPoint("UrsadakMale", PointFromName("Point 566"), PointFromName("Point 567"));
+
+        // around catapult
+        gf_CreateBlueZealotAtPoint(PointFromName("lvl02_zc1"));
+        UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromName("lvl02_zc2")), c_orderQueueAddToEnd);
+        UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromName("lvl02_zc3")), c_orderQueueAddToEnd);
+        UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromName("lvl02_zc4")), c_orderQueueAddToEnd);
+
+        // before gate
+        libNtve_gf_CreateUnitsWithDefaultFacing(1, "UrsadakCalfSmall", 0, 15, PointFromId(396));
+        UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(397)), c_orderQueueReplace);
+    }
     
     libNtve_gf_UnitCreateFacingPoint(1, "DominionKillTeam", 0, 15, PointFromId(526), PointFromId(525));
     gv_triggeredLevelUnits[0] = UnitLastCreated();
@@ -11639,6 +11686,7 @@ bool gt_initLevel02_Func(bool testConds, bool runActions) {
     UnitIssueOrder(UnitFromId(389), Order(AbilityCommand("SecurityGateStraightVerticalLF2", 0)), c_orderQueueReplace);
     UnitSetHeight(UnitFromId(406), 0.0, 0.0);
     UnitSetHeight(UnitFromId(394), 0.0, 0.0);
+    gv_lvl02_bearsCounter = 0;
     TriggerExecute(gt_lvl02PeriodicPatrol01Loop, false, false);
     TriggerExecute(gt_lvl02attackGround_2, false, false);
     TriggerExecute(gt_lvl02attackGround, false, false);
@@ -11726,12 +11774,13 @@ bool gt_lvl02attackGround_Func(bool testConds, bool runActions) {
     if (!runActions) {
         return true;
     }
-    if (gf_difficultyIsExtreme()) {
-        lv_wait = 1.1;
-    }
-    else {
-        lv_wait = 1.5625;
-    }
+    // if (gf_difficultyIsExtreme()) {
+    //     lv_wait = 1.1;
+    // }
+    // else {
+    //     lv_wait = 1.5625;
+    // }
+    lv_wait = 1.5625;
     while (true) {
         gf_CreateLineFlame(PointFromId(411), 180.0, 0.35, 1.5, 7.0, 1.4, 0.3125, 0.375, 0.3, null, 1.0, 1.0, 1.0);
         gf_CreateLineFlame(PointFromId(413), 270.0, 0.35, 1.6, 7.0, 1.4, 0.3125, 0.375, 0.3, null, 1.0, 1.0, 1.0);
@@ -11752,12 +11801,13 @@ bool gt_lvl02attackGround_2_Func(bool testConds, bool runActions) {
     if (!runActions) {
         return true;
     }
-    if (gf_difficultyIsExtreme()) {
-        lv_wait = 1.5;
-    }
-    else {
-        lv_wait = 2.5;
-    }
+    // if (gf_difficultyIsExtreme()) {
+    //     lv_wait = 1.5;
+    // }
+    // else {
+    //     lv_wait = 2.5;
+    // }
+    lv_wait = 2.5;
     while (true) {
         Wait(lv_wait, c_timeGame);
         gf_ShootLargeMissile(gv_triggeredLevelUnits[0], PointFromId(525), 0.2, 0.0);
@@ -11955,11 +12005,17 @@ bool gt_lvl02PeriodicPatrol01Loop_Func(bool testConds, bool runActions) {
         lv_wait = 3.5;
     }
     else {
-        lv_wait = 6.25;
+        lv_wait = 6.5;
     }
     while (gv_currentLevel == 2) {
         TriggerExecute(gt_lvl02PeriodicPatrol01, true, false);
-        Wait(lv_wait, c_timeGame);
+        if (gf_difficultyIsExtreme() && gv_lvl02_bearsCounter < 5) {
+            Wait(1.3, c_timeGame);
+            gv_lvl02_bearsCounter += 1;
+        }
+        else {
+            Wait(lv_wait, c_timeGame);
+        }
     }
     return true;
 }
@@ -12058,7 +12114,7 @@ bool gt_lvl02PeriodicPatrol01_Func(bool testConds, bool runActions) {
     autoED0BB611_ai = 1;
     lv_unitNum = 0;
     for (; ((autoED0BB611_ai >= 0) && (lv_unitNum <= autoED0BB611_ae)) || ((autoED0BB611_ai <= 0) && (lv_unitNum >= autoED0BB611_ae)); lv_unitNum += autoED0BB611_ai) {
-        UnitSetPropertyFixed(lv_units[lv_unitNum], c_unitPropMovementSpeed, 1.8);
+        // UnitSetPropertyFixed(lv_units[lv_unitNum], c_unitPropMovementSpeed, 1.8);
         if (lv_routeForUnit[lv_unitNum] == 0) {
             UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(587)), c_orderQueueReplace);
         }
@@ -12131,7 +12187,7 @@ bool gt_lvl02PeriodicPatrolSpeedChange_Func(bool testConds, bool runActions) {
     if (!runActions) {
         return true;
     }
-    UnitSetPropertyFixed(EventUnit(), c_unitPropMovementSpeed, 2.6);
+    // UnitSetPropertyFixed(EventUnit(), c_unitPropMovementSpeed, 2.6);
     return true;
 }
 
