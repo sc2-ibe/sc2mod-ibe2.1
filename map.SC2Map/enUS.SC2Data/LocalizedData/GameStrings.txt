@@ -238,7 +238,7 @@ Param/Value/468EB92F=pLAYER 2 slow
 Param/Value/480EABC6=Unknown
 Param/Value/4A832B89=Challenge: 
 Param/Value/4C70B492=
-Param/Value/4D1B15E2=<s val="ModLeftSize16Bold">Fastest Escapes by Difficulty:</s><n/><n/><c val="00FF00">Normal </c><c val="00FF00">Normal</c>: <n/><c val="00FF00">Normal </c><c val="FF0000">Fast</c>: <n/><c val="FF0000">Extreme</c> <c val="00FF00">Normal</c>: <n/><c val="FF0000">Extreme Fast</c>: 
+Param/Value/4D1B15E2=<s val="ModLeftSize16Bold">Fastest Escapes by Difficulty:</s><n/><n/><c val="00FF00">Normal </c><c val="00FF00">Normal</c>: <n/><c val="00FF00">Normal </c><c val="FF0000">Fast</c>: <n/><c val="FF0000">Expert</c> <c val="00FF00">Normal</c>: <n/><c val="FF0000">Expert Fast</c>: 
 Param/Value/50F0F519=!</c></s>
 Param/Value/5148C1CB=
 Param/Value/51F929BC=Top Teams of:
@@ -323,16 +323,16 @@ Param/Value/97016CAA= couldn't handle the cold.
 Param/Value/98BB8EA5=
 Param/Value/9A5C9E84=
 Param/Value/9AD056FA=Fastest Escape Time
-Param/Value/9C236A34=<n/><c val="FF0000">Extreme Fast</c>: 
+Param/Value/9C236A34=<n/><c val="FF0000">Expert Fast</c>: 
 Param/Value/9C557762=No point named: 
 Param/Value/9CCFF71C=Difficulty: 
-Param/Value/9D9BD74B=Extreme
+Param/Value/9D9BD74B=Expert
 Param/Value/9DAFE1B5=.slashed got 
 Param/Value/9F3487C9=Created by <c val="00FFFF">DeltaVelocity</c>.<n/><n/>Weather by <c val="00FFFF">DarlD</c>.<n/><n/><c val="FFFF00">Music:</c><n/><c val="00FFFF">m4rt3z</c> - Tribal Fusion <n/><c val="00FFFF">Blizzard</c> - Lost Viking (SC2 music)<n/><c val="00FFFF">Kvaleoun</c> - Life is Strike<n/><c val="00FFFF">DJ Epsilon</c> - Raving Melodies<n/><c val="00FFFF">DST</c> - DatBeat<n/><c val="00FFFF">DST</c> - GreenSky<n/><n/><n/><c val="FFFF00">Thanks to:</c><n/><c val="00FFFF">SC2Mapster</c> community.<n/><c val="00FFFF">Everyone</c> who helps with testing!
 Param/Value/9F8835DA=<n/><n/>
 Param/Value/A05282E2=stoneInlaySwitch index exceeds MAX_STONE_INLAY_SWITCH_INDEX
 Param/Value/A05D6A5F=
-Param/Value/A1980BAC=<c val="FF0000">Extreme</c>
+Param/Value/A1980BAC=<c val="FF0000">Expert</c>
 Param/Value/A1D430F3=<n/>Speed: 
 Param/Value/A2D5E2AF=<s val="ModCenterSize16">Commands</s>
 Param/Value/A33A1B6B=.large something by squashed got 
@@ -391,7 +391,7 @@ Param/Value/CC4CC826=<n/><n/>
 Param/Value/CDC92919=<n/>Deaths: 
 Param/Value/CE008656=
 Param/Value/CE505F51=
-Param/Value/CE76C7F1=Extreme
+Param/Value/CE76C7F1=Expert
 Param/Value/CEC5732E=Debug real set to 
 Param/Value/CF54106A=
 Param/Value/CFC06738=
@@ -437,19 +437,19 @@ Param/Value/EF1F3227= owned Lyote A
 Param/Value/F0A99C2A=
 Param/Value/F0F92255=<c val="35F63A">Normal</c>
 Param/Value/F1B4327F=No point named: 
-Param/Value/F372CE62=Extreme
+Param/Value/F372CE62=Expert
 Param/Value/F4B67017=<c val="7ADEEF">CHALLENGE 
 Param/Value/F73E32E4=<s val="ModLeftSize16Bold">Fastest Escapes by Difficulty</s><n/><n/>
 Param/Value/F74C5C7C=
 Param/Value/F76646F8=
 Param/Value/F818F1C0= exploded.
 Param/Value/F8A2ABAB=Reverse saving is now switched off.
-Param/Value/F90A2DA3=<n/><c val="FF0000">Extreme</c> <c val="00FF00">Normal</c>: 
+Param/Value/F90A2DA3=<n/><c val="FF0000">Expert</c> <c val="00FF00">Normal</c>: 
 Param/Value/FA7838A9=<c val="35F63A">Normal!</c>
 Param/Value/FAA5D20F=<s val="MercenaryPanelHireButton"><c val="00FF00">You have been revived by 
 Param/Value/FB4CCE21=.
 Param/Value/FE28C863=Level: 
-Param/Value/FE6902A3=<c val="C30100">Extreme</c>
+Param/Value/FE6902A3=<c val="C30100">Expert</c>
 Param/Value/FF10B7C4=<s val="MercenaryPanelHireButton"><c val="ffFF00">Received an extra level-up for finishing the 
 Param/Value/FF4D254F=
 Param/Value/FFA425B1=Stats
