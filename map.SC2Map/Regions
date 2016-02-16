@@ -24,12 +24,8 @@
         <name value="lvl01BushDeathReg01"/>
         <color value="255,0,128,64"/>
         <shape type="circle">
-            <center value="37.693,205.5446"/>
+            <center value="37.8925,205.5446"/>
             <radius value="0.7497"/>
-        </shape>
-        <shape type="rect">
-            <negative/>
-            <quad value="37.833,204.7624,38.2995,205.3188"/>
         </shape>
         <shape type="circle">
             <center value="38.7512,202.9621"/>
@@ -40,33 +36,24 @@
             <radius value="0.7302"/>
         </shape>
         <shape type="circle">
-            <center value="38.2331,200.18"/>
+            <center value="38.1696,200.167"/>
             <radius value="0.6977"/>
         </shape>
-        <shape type="rect">
-            <negative/>
-            <quad value="38.1872,199.3024,38.4372,199.6862"/>
-        </shape>
         <shape type="circle">
-            <center value="39.5983,202.9545"/>
+            <center value="39.0971,202.7543"/>
             <radius value="0.678"/>
         </shape>
         <shape type="circle">
-            <center value="39.1667,202.6008"/>
+            <center value="39.466,202.7006"/>
             <radius value="0.3488"/>
         </shape>
         <shape type="circle">
-            <center value="40.2504,197.9487"/>
-            <radius value="0.7224"/>
+            <center value="40.2653,197.6533"/>
+            <radius value="0.2968"/>
         </shape>
         <shape type="circle">
-            <center value="39.7458,197.5932"/>
+            <center value="39.7841,197.4653"/>
             <radius value="0.72"/>
-        </shape>
-        <shape type="circle">
-            <negative/>
-            <center value="39.3325,196.706"/>
-            <radius value="0.42"/>
         </shape>
     </region>
     <region id="13">
@@ -13655,6 +13642,38 @@
         <name value="lvl21Cata01"/>
         <shape type="rect">
             <quad value="65.161,56.9577,66.2502,57.9343"/>
+        </shape>
+    </region>
+    <region id="6">
+        <name value="lvl01_dexh"/>
+        <shape type="rect">
+            <quad value="18.4833,205.3574,23.0227,208.7375"/>
+        </shape>
+        <shape type="rect">
+            <quad value="30.871,217.8276,33.4455,219.6193"/>
+        </shape>
+    </region>
+    <region id="7">
+        <name value="lvl01_ex_bush"/>
+        <shape type="circle">
+            <center value="20.893,207.1137"/>
+            <radius value="0.653"/>
+        </shape>
+        <shape type="circle">
+            <center value="22.7121,205.7504"/>
+            <radius value="0.6457"/>
+        </shape>
+        <shape type="circle">
+            <center value="22.5603,208.3242"/>
+            <radius value="0.6093"/>
+        </shape>
+        <shape type="circle">
+            <center value="18.894,206.0622"/>
+            <radius value="0.6464"/>
+        </shape>
+        <shape type="circle">
+            <center value="18.8708,207.97"/>
+            <radius value="0.6535"/>
         </shape>
     </region>
 </Regions>
