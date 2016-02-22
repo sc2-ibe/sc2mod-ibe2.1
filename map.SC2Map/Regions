@@ -9,7 +9,7 @@
     <region id="2">
         <name value="lvl01Spawn"/>
         <shape type="rect">
-            <quad value="17.0043,223.0434,20.0043,228.0432"/>
+            <quad value="18.6127,223.0434,20.5036,228.0432"/>
         </shape>
     </region>
     <region id="3">
@@ -484,14 +484,6 @@
         </shape>
         <shape type="rect">
             <quad value="71.831,166.5795,77.095,171.1303"/>
-        </shape>
-    </region>
-    <region id="91">
-        <name value="lvl03ReqTSReg"/>
-        <shape type="diamond">
-            <center value="125.724,229.4704"/>
-            <width value="8.274"/>
-            <height value="9"/>
         </shape>
     </region>
     <region id="92">
@@ -13689,6 +13681,42 @@
         <shape type="circle">
             <center value="65.394,206.2963"/>
             <radius value="0.4772"/>
+        </shape>
+    </region>
+    <region id="9">
+        <name value="lvl03_ex_bush"/>
+        <shape type="circle">
+            <center value="120.8034,235.9165"/>
+            <radius value="0.6843"/>
+        </shape>
+        <shape type="circle">
+            <center value="119.7551,233.9711"/>
+            <radius value="0.5524"/>
+        </shape>
+        <shape type="circle">
+            <center value="119.2434,233.4626"/>
+            <radius value="0.5908"/>
+        </shape>
+        <shape type="circle">
+            <center value="121.906,233.5925"/>
+            <radius value="0.5158"/>
+        </shape>
+        <shape type="circle">
+            <center value="120.3686,234.366"/>
+            <radius value="0.515"/>
+        </shape>
+        <shape type="circle">
+            <center value="122.8088,235.2912"/>
+            <radius value="0.2993"/>
+        </shape>
+        <shape type="circle">
+            <center value="121.3828,232.847"/>
+            <radius value="0.5187"/>
+        </shape>
+        <shape type="diamond">
+            <center value="122.858,234.8308"/>
+            <width value="2.1616"/>
+            <height value="0.813"/>
         </shape>
     </region>
 </Regions>
