@@ -11468,13 +11468,13 @@ bool gt_lvl01attackGround_2_Func(bool testConds, bool runActions) {
     if (!runActions) {
         return true;
     }
-    gf_CreateLineFlame(PointFromId(317), 90.0, 0.35, 1.5, 7.0, 1.4, 0.3125, 0.375, 0.3, null, 1.0, 1.0, 1.0);
+    gf_CreateLineFlame(PointFromId(317), 0.0, 0.35, 1.5, 7.0, 1.4, 0.3125, 0.375, 0.3, null, 1.0, 1.0, 1.0);
     Wait(2.8, c_timeGame);
-    gf_CreateLineFlame(PointFromId(318), 270.0, 0.35, 1.2, 7.0, 1.4, 0.3125, 0.375, 0.3, null, 1.0, 1.0, 1.0);
+    gf_CreateLineFlame(PointFromId(318), 180.0, 0.35, 1.2, 7.0, 1.4, 0.3125, 0.375, 0.3, null, 1.0, 1.0, 1.0);
     Wait(2.8, c_timeGame);
     Wait(0.2, c_timeGame);
-    gf_CreateLineFlame(PointFromId(318), 270.0, 0.35, 1.2, 7.0, 0.8, 0.3125, 0.375, 0.3, null, 1.0, 1.0, 1.0);
-    gf_CreateLineFlame(PointFromId(317), 90.0, 0.35, 1.5, 7.0, 0.8, 0.3125, 0.375, 0.3, null, 1.0, 1.0, 1.0);
+    gf_CreateLineFlame(PointFromId(318), 180.0, 0.35, 1.2, 7.0, 0.8, 0.3125, 0.375, 0.3, null, 1.0, 1.0, 1.0);
+    gf_CreateLineFlame(PointFromId(317), 0.0, 0.35, 1.5, 7.0, 0.8, 0.3125, 0.375, 0.3, null, 1.0, 1.0, 1.0);
     
     if (gf_difficultyIsExtreme()) {
         gf_CreateLineFlame(PointFromName("Point 561"), 180.0, 0.35, 1.5, 7.0, 0.8, 0.3125, 0.375, 0.3, null, 1.0, 1.0, 1.0);
@@ -14769,7 +14769,7 @@ bool gt_lvl05Catapult01_Func(bool testConds, bool runActions) {
     if (!runActions) {
         return true;
     }
-    gf_CatapultIceBaneling(UnitGetOwner(EventUnit()), 7.8, 1.95, 270.0, 0.0, false, 0.4, 0.0, false);
+    gf_CatapultIceBaneling(UnitGetOwner(EventUnit()), 4.3, 1.7, 180.0, 0.0, false, 0.4, 0.0, false);
     gf_CatapultAnimIfAlive(UnitFromId(2053), 2, 3.5, EventUnit());
     return true;
 }
@@ -23850,10 +23850,15 @@ bool gt_OrderIssued_Func(bool testConds, bool runActions) {
                             UnitSetFacing(gv_slideFacings[lv_n], gv_reverseAngle[lv_n], 0.32);
                         }
                         else {
-                            if ((gv_lastTerrainTypeOn[lv_n] == 0) || (gv_lastTerrainTypeOn[lv_n] == 5)) {
+                            if ((gv_lastTerrainTypeOn[lv_n] == 0)) {
                                 gv_makingfacing[lv_n] = true;
                                 UnitSetFacing(gv_slideFacings[lv_n], gv_nonReverseAngle[lv_n], 0.32);
                                 UnitSetFacing(gv_slideHeroes[lv_n], gv_nonReverseAngle[lv_n], 0.32);
+                            }
+                            else if (gv_lastTerrainTypeOn[lv_n] == 5) {
+                                gv_makingfacing[lv_n] = true;
+                                UnitSetFacing(gv_slideFacings[lv_n], gv_nonReverseAngle[lv_n], 0.28);
+                                UnitSetFacing(gv_slideHeroes[lv_n], gv_nonReverseAngle[lv_n], 0.28);
                             }
                             else {
                             }
