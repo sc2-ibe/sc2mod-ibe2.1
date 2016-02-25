@@ -8,10 +8,6 @@
         <VeterancyLevelArray>
             <Modification>
                 <DeathResponse>
-                    <Cost>
-                        <Charge Link="" Location="Abil"/>
-                        <Cooldown Link="" Location="Abil"/>
-                    </Cost>
                     <Type index="Remove" value="1"/>
                 </DeathResponse>
             </Modification>
@@ -19,10 +15,6 @@
         <VeterancyLevelArray MinVeterancyXP="1">
             <Modification>
                 <DeathResponse>
-                    <Cost>
-                        <Charge Link="" Location="Abil"/>
-                        <Cooldown Link="" Location="Abil"/>
-                    </Cost>
                     <Type index="Remove" value="1"/>
                 </DeathResponse>
             </Modification>
@@ -30,10 +22,6 @@
         <VeterancyLevelArray MinVeterancyXP="2">
             <Modification>
                 <DeathResponse>
-                    <Cost>
-                        <Charge Link="" Location="Abil"/>
-                        <Cooldown Link="" Location="Abil"/>
-                    </Cost>
                     <Type index="Remove" value="1"/>
                 </DeathResponse>
             </Modification>
@@ -41,10 +29,6 @@
         <VeterancyLevelArray MinVeterancyXP="3">
             <Modification>
                 <DeathResponse>
-                    <Cost>
-                        <Charge Link="" Location="Abil"/>
-                        <Cooldown Link="" Location="Abil"/>
-                    </Cost>
                     <Type index="Remove" value="1"/>
                 </DeathResponse>
             </Modification>
@@ -52,10 +36,6 @@
         <VeterancyLevelArray MinVeterancyXP="4">
             <Modification>
                 <DeathResponse>
-                    <Cost>
-                        <Charge Link="" Location="Abil"/>
-                        <Cooldown Link="" Location="Abil"/>
-                    </Cost>
                     <Type index="Remove" value="1"/>
                 </DeathResponse>
             </Modification>
@@ -63,10 +43,6 @@
         <VeterancyLevelArray MinVeterancyXP="5">
             <Modification>
                 <DeathResponse>
-                    <Cost>
-                        <Charge Link="" Location="Abil"/>
-                        <Cooldown Link="" Location="Abil"/>
-                    </Cost>
                     <Type index="Remove" value="1"/>
                 </DeathResponse>
             </Modification>
@@ -74,10 +50,6 @@
         <VeterancyLevelArray MinVeterancyXP="6">
             <Modification>
                 <DeathResponse>
-                    <Cost>
-                        <Charge Link="" Location="Abil"/>
-                        <Cooldown Link="" Location="Abil"/>
-                    </Cost>
                     <Type index="Remove" value="1"/>
                 </DeathResponse>
             </Modification>
@@ -85,10 +57,6 @@
         <VeterancyLevelArray MinVeterancyXP="7">
             <Modification>
                 <DeathResponse>
-                    <Cost>
-                        <Charge Link="" Location="Abil"/>
-                        <Cooldown Link="" Location="Abil"/>
-                    </Cost>
                     <Type index="Remove" value="1"/>
                 </DeathResponse>
             </Modification>
@@ -96,10 +64,6 @@
         <VeterancyLevelArray MinVeterancyXP="8">
             <Modification>
                 <DeathResponse>
-                    <Cost>
-                        <Charge Link="" Location="Abil"/>
-                        <Cooldown Link="" Location="Abil"/>
-                    </Cost>
                     <Type index="Remove" value="1"/>
                 </DeathResponse>
             </Modification>
@@ -107,10 +71,6 @@
         <VeterancyLevelArray MinVeterancyXP="9">
             <Modification>
                 <DeathResponse>
-                    <Cost>
-                        <Charge Link="" Location="Abil"/>
-                        <Cooldown Link="" Location="Abil"/>
-                    </Cost>
                     <Type index="Remove" value="1"/>
                 </DeathResponse>
             </Modification>
@@ -118,10 +78,6 @@
         <VeterancyLevelArray MinVeterancyXP="10">
             <Modification>
                 <DeathResponse>
-                    <Cost>
-                        <Charge Link="" Location="Abil"/>
-                        <Cooldown Link="" Location="Abil"/>
-                    </Cost>
                     <Type index="Remove" value="1"/>
                 </DeathResponse>
             </Modification>
@@ -129,10 +85,6 @@
         <VeterancyLevelArray MinVeterancyXP="11">
             <Modification>
                 <DeathResponse>
-                    <Cost>
-                        <Charge Link="" Location="Abil"/>
-                        <Cooldown Link="" Location="Abil"/>
-                    </Cost>
                     <Type index="Remove" value="1"/>
                 </DeathResponse>
             </Modification>
@@ -140,10 +92,6 @@
         <VeterancyLevelArray MinVeterancyXP="12">
             <Modification>
                 <DeathResponse>
-                    <Cost>
-                        <Charge Link="" Location="Abil"/>
-                        <Cooldown Link="" Location="Abil"/>
-                    </Cost>
                     <Type index="Remove" value="1"/>
                 </DeathResponse>
             </Modification>
@@ -151,10 +99,6 @@
         <VeterancyLevelArray MinVeterancyXP="13">
             <Modification>
                 <DeathResponse>
-                    <Cost>
-                        <Charge Link="" Location="Abil"/>
-                        <Cooldown Link="" Location="Abil"/>
-                    </Cost>
                     <Type index="Remove" value="1"/>
                 </DeathResponse>
             </Modification>
@@ -162,10 +106,6 @@
         <VeterancyLevelArray MinVeterancyXP="14">
             <Modification>
                 <DeathResponse>
-                    <Cost>
-                        <Charge Link="" Location="Abil"/>
-                        <Cooldown Link="" Location="Abil"/>
-                    </Cost>
                     <Type index="Remove" value="1"/>
                 </DeathResponse>
             </Modification>
@@ -173,10 +113,6 @@
         <VeterancyLevelArray MinVeterancyXP="15">
             <Modification>
                 <DeathResponse>
-                    <Cost>
-                        <Charge Link="" Location="Abil"/>
-                        <Cooldown Link="" Location="Abil"/>
-                    </Cost>
                     <Type index="Remove" value="1"/>
                 </DeathResponse>
             </Modification>
@@ -184,10 +120,6 @@
         <VeterancyLevelArray MinVeterancyXP="16">
             <Modification>
                 <DeathResponse>
-                    <Cost>
-                        <Charge Link="" Location="Abil"/>
-                        <Cooldown Link="" Location="Abil"/>
-                    </Cost>
                     <Type index="Remove" value="1"/>
                 </DeathResponse>
             </Modification>
@@ -195,10 +127,6 @@
         <VeterancyLevelArray MinVeterancyXP="17">
             <Modification>
                 <DeathResponse>
-                    <Cost>
-                        <Charge Link="" Location="Abil"/>
-                        <Cooldown Link="" Location="Abil"/>
-                    </Cost>
                     <Type index="Remove" value="1"/>
                 </DeathResponse>
             </Modification>
@@ -206,10 +134,6 @@
         <VeterancyLevelArray MinVeterancyXP="18">
             <Modification>
                 <DeathResponse>
-                    <Cost>
-                        <Charge Link="" Location="Abil"/>
-                        <Cooldown Link="" Location="Abil"/>
-                    </Cost>
                     <Type index="Remove" value="1"/>
                 </DeathResponse>
             </Modification>
@@ -217,10 +141,6 @@
         <VeterancyLevelArray MinVeterancyXP="19">
             <Modification>
                 <DeathResponse>
-                    <Cost>
-                        <Charge Link="" Location="Abil"/>
-                        <Cooldown Link="" Location="Abil"/>
-                    </Cost>
                     <Type index="Remove" value="1"/>
                 </DeathResponse>
             </Modification>
@@ -228,10 +148,6 @@
         <VeterancyLevelArray MinVeterancyXP="20">
             <Modification>
                 <DeathResponse>
-                    <Cost>
-                        <Charge Link="" Location="Abil"/>
-                        <Cooldown Link="" Location="Abil"/>
-                    </Cost>
                     <Type index="Remove" value="1"/>
                 </DeathResponse>
             </Modification>
@@ -239,10 +155,6 @@
         <VeterancyLevelArray MinVeterancyXP="21">
             <Modification>
                 <DeathResponse>
-                    <Cost>
-                        <Charge Link="" Location="Abil"/>
-                        <Cooldown Link="" Location="Abil"/>
-                    </Cost>
                     <Type index="Remove" value="1"/>
                 </DeathResponse>
             </Modification>
@@ -250,10 +162,6 @@
         <VeterancyLevelArray MinVeterancyXP="22">
             <Modification>
                 <DeathResponse>
-                    <Cost>
-                        <Charge Link="" Location="Abil"/>
-                        <Cooldown Link="" Location="Abil"/>
-                    </Cost>
                     <Type index="Remove" value="1"/>
                 </DeathResponse>
             </Modification>
@@ -261,10 +169,6 @@
         <VeterancyLevelArray MinVeterancyXP="23">
             <Modification>
                 <DeathResponse>
-                    <Cost>
-                        <Charge Link="" Location="Abil"/>
-                        <Cooldown Link="" Location="Abil"/>
-                    </Cost>
                     <Type index="Remove" value="1"/>
                 </DeathResponse>
             </Modification>
@@ -272,10 +176,6 @@
         <VeterancyLevelArray MinVeterancyXP="24">
             <Modification>
                 <DeathResponse>
-                    <Cost>
-                        <Charge Link="" Location="Abil"/>
-                        <Cooldown Link="" Location="Abil"/>
-                    </Cost>
                     <Type index="Remove" value="1"/>
                 </DeathResponse>
             </Modification>
@@ -283,10 +183,6 @@
         <VeterancyLevelArray MinVeterancyXP="25">
             <Modification>
                 <DeathResponse>
-                    <Cost>
-                        <Charge Link="" Location="Abil"/>
-                        <Cooldown Link="" Location="Abil"/>
-                    </Cost>
                     <Type index="Remove" value="1"/>
                 </DeathResponse>
             </Modification>
@@ -294,10 +190,6 @@
         <VeterancyLevelArray MinVeterancyXP="26">
             <Modification>
                 <DeathResponse>
-                    <Cost>
-                        <Charge Link="" Location="Abil"/>
-                        <Cooldown Link="" Location="Abil"/>
-                    </Cost>
                     <Type index="Remove" value="1"/>
                 </DeathResponse>
             </Modification>
@@ -305,10 +197,6 @@
         <VeterancyLevelArray MinVeterancyXP="27">
             <Modification>
                 <DeathResponse>
-                    <Cost>
-                        <Charge Link="" Location="Abil"/>
-                        <Cooldown Link="" Location="Abil"/>
-                    </Cost>
                     <Type index="Remove" value="1"/>
                 </DeathResponse>
             </Modification>
@@ -316,10 +204,6 @@
         <VeterancyLevelArray MinVeterancyXP="28">
             <Modification>
                 <DeathResponse>
-                    <Cost>
-                        <Charge Link="" Location="Abil"/>
-                        <Cooldown Link="" Location="Abil"/>
-                    </Cost>
                     <Type index="Remove" value="1"/>
                 </DeathResponse>
             </Modification>
@@ -327,16 +211,16 @@
         <VeterancyLevelArray MinVeterancyXP="29">
             <Modification>
                 <DeathResponse>
-                    <Cost>
-                        <Charge Link="" Location="Abil"/>
-                        <Cooldown Link="" Location="Abil"/>
-                    </Cost>
                     <Type index="Remove" value="1"/>
                 </DeathResponse>
             </Modification>
         </VeterancyLevelArray>
         <XPFraction index="Kills" value="0"/>
     </CBehaviorVeterancy>
+    <CBehaviorBuff id="InFlight">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units"/>
+    </CBehaviorBuff>
     <CBehaviorBuff id="PowerBoostLevel1">
         <Alignment value="Positive"/>
         <Cost>

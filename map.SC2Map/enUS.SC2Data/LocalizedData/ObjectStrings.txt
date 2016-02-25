@@ -239,5 +239,6 @@ Unit/EditorSuffix/jumper=- 3
 Unit/EditorSuffix/jumper2=- 3
 Validator/Name/IsFlying2=Is Flying Copy
 Validator/Name/IsNotFlying2=Is Not Flying Copy
+Validator/Name/IsNotInFlight=Is Not In Flight
 Weapon/EditorPrefix/VolatileBurst2=Baneling -
 Weapon/EditorSuffix/VolatileBurst2=(Actual Weapon)

@@ -5,6 +5,9 @@
         <Field value="Height"/>
         <Value value="1"/>
     </CValidatorUnitCompareField>
+    <CValidatorUnitCompareBehaviorCount id="IsNotInFlight">
+        <Behavior value="InFlight"/>
+    </CValidatorUnitCompareBehaviorCount>
     <CValidatorUnitCompareField id="IsNotFlying2">
         <Compare value="LT"/>
         <Field value="Height"/>

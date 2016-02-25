@@ -112,6 +112,10 @@
         <Marker Link="Effect/PowerBoost1"/>
         <Behavior value="PowerBoostLevel032"/>
     </CEffectApplyBehavior>
+    <CEffectSet id="Shade">
+        <ValidatorArray value="IsNotInFlight"/>
+        <EditorCategories value=""/>
+    </CEffectSet>
     <!--                                                                             -->
     <!--M.a.p b.y D.e.l.t.a.V.e.l.o.c.i.t.y A.K.A D e l t a V   e m a i l       d 3 l t a v 3 l o c i t y @ g m a i l . c o m -->
     <CEffectModifyUnit id="slabSwitchPutUpInstantly">

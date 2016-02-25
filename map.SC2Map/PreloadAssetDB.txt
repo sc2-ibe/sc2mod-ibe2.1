@@ -28,6 +28,7 @@ id=Shade
 asset=Assets\Textures\WayPointLine.dds
 asset=Assets\UI\Feedback\WayPointConfirm\WayPointConfirm.m3
 Actor=Rain,TerrainMgr,Thunder,Wind,WinterWind,WinterWind2
+Effect
 id=ShadeSelfKill
 asset=Assets\Textures\WayPointLine.dds
 asset=Assets\UI\Feedback\WayPointConfirm\WayPointConfirm.m3
@@ -781,6 +782,9 @@ id=switchSlabPutUpInit
 asset=Assets\Textures\btn-missing-kaeo.dds
 Actor=Rain,TerrainMgr,Thunder,Wind,WinterWind,WinterWind2
 Effect=slabSwitchPutUpInstantly
+id=InFlight
+asset=Assets\Textures\btn-missing-kaeo.dds
+Actor=Rain,TerrainMgr,Thunder,Wind,WinterWind,WinterWind2
 
 [Button]
 id=ART
@@ -854,6 +858,8 @@ id=DominionKillTeamSet
 Actor=Rain,TerrainMgr,Thunder,Wind,WinterWind,WinterWind2
 Effect=DominionKillTeamDamage,DominionKillTeamSlowAOE
 id=DominionKillTeamDamage
+Actor=Rain,TerrainMgr,Thunder,Wind,WinterWind,WinterWind2
+id=Shade
 Actor=Rain,TerrainMgr,Thunder,Wind,WinterWind,WinterWind2
 id=PowerBoost1
 Actor=Rain,TerrainMgr,Thunder,Wind,WinterWind,WinterWind2
