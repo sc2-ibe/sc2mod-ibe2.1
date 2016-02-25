@@ -3466,6 +3466,7 @@
     </region>
     <region id="287">
         <name value="lvl13Region"/>
+        <invisible/>
         <shape type="rect">
             <quad value="165.9873,235.0805,209.987,243.518"/>
         </shape>
@@ -9671,6 +9672,7 @@
     <region id="531">
         <name value="lvl13Minimap"/>
         <color value="255,0,255,0"/>
+        <invisible/>
         <shape type="rect">
             <quad value="165.8647,235.0461,214.203,247.1586"/>
         </shape>

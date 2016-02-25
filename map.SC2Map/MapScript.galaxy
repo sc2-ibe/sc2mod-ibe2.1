@@ -23432,11 +23432,11 @@ bool gt_initLevel27_Func(bool testConds, bool runActions) {
     gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(292));
     gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(293));
     gf_NewTerrainDetectionRegionForLevel(8, RegionFromId(294));
-    auto21DA0F02_ae = 4;
+    auto21DA0F02_ae = 3;
     auto21DA0F02_ai = 1;
     lv_i = 0;
     for (; ((auto21DA0F02_ai >= 0) && (lv_i <= auto21DA0F02_ae)) || ((auto21DA0F02_ai <= 0) && (lv_i >= auto21DA0F02_ae)); lv_i += auto21DA0F02_ai) {
-        gf_CreatePatrolUnit("DarkTemplarNoAttack", gf_EquallySpacedPointOnLine(PointFromId(6067), PointFromId(6065), 4, lv_i), gf_EquallySpacedPointOnLine(PointFromId(4306), PointFromId(6068), 4, lv_i));
+        gf_CreatePatrolUnit("DarkTemplarNoAttack", gf_EquallySpacedPointOnLine(PointFromId(6067), PointFromId(6065), 3, lv_i), gf_EquallySpacedPointOnLine(PointFromId(4306), PointFromId(6068), 3, lv_i));
     }
     lv_rows = 3;
     lv_cols = 6;
