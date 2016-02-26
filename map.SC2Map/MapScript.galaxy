@@ -22554,6 +22554,7 @@ bool gt_initLevel24_Func(bool testConds, bool runActions) {
     gv_currentLevelFinishTrigger = gt_finishTriggerLVL24;
     gv_randomIntsForLevel[0] = RandomInt(0, 1);
 
+    gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(513));
     
     gf_NewSlabSwitch(UnitFromId(5683), RegionFromId(503), true, gt_lvl24SlabSwitchDown, gt_lvl24SlabSwitchUp, true);
     UnitIssueOrder(UnitFromId(5778), Order(AbilityCommand("SecurityGateStraightHorizontal", 0)), c_orderQueueReplace);
