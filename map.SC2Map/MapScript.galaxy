@@ -22530,28 +22530,7 @@ bool gt_initLevel24_Func(bool testConds, bool runActions) {
     gf_addFinishRegion(RegionFromId(506));
     gv_currentLevelFinishTrigger = gt_finishTriggerLVL24;
     gv_randomIntsForLevel[0] = RandomInt(0, 1);
-    gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(509));
-    gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(507));
-    gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(526));
-    gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(528));
-    gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(510));
-    gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(512));
-    gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(513));
-    gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(525));
-    gf_NewTerrainDetectionRegionForLevel(5, RegionFromId(511));
-    gf_NewTerrainDetectionRegionForLevel(3, RegionFromId(508));
-    gf_NewTerrainDetectionRegionForLevel(3, RegionFromId(520));
-    // gf_NewTerrainDetectionRegionForLevel(8, RegionEntireMap());
-    gf_NewTerrainDetectionRegionForLevel(9, RegionFromId(527));
-    
-    gf_NewEmptyTriangleStripForLevel(0, gv_currentLevelRegion);
-    gf_AddPointNameRangeToTriangleStrip(gv_currentMaxTriangleStripIndex, "Point ", 2201, 2223);
-    
-    // gf_NewEmptyTriangleStripForLevel(0, gv_currentLevelRegion);
-    // gf_AddPointNameRangeToTriangleStrip(gv_currentMaxTriangleStripIndex, "Point ", 2245, 2285);
-    
-    gf_NewEmptyTriangleStripForLevel(5, gv_currentLevelRegion);
-    gf_AddPointNameRangeToTriangleStrip(gv_currentMaxTriangleStripIndex, "Point ", 2222, 2246);
+
     
     gf_NewSlabSwitch(UnitFromId(5683), RegionFromId(503), true, gt_lvl24SlabSwitchDown, gt_lvl24SlabSwitchUp, true);
     UnitIssueOrder(UnitFromId(5778), Order(AbilityCommand("SecurityGateStraightHorizontal", 0)), c_orderQueueReplace);
@@ -22893,7 +22872,7 @@ bool gt_lvl24Catapult02_Func(bool testConds, bool runActions) {
 void gt_F4F55E50_Init() {
     gt_lvl24Catapult02 = TriggerCreate("gt_lvl24Catapult02_Func");
     TriggerEnable(gt_lvl24Catapult02, false);
-    TriggerAddEventUnitRegion(gt_lvl24Catapult02, null, RegionFromId(519), true);
+    // TriggerAddEventUnitRegion(gt_lvl24Catapult02, null, RegionFromId(519), true);
 }
 
 bool gt_lvl24Catapult03_Func(bool testConds, bool runActions) {
@@ -22908,7 +22887,7 @@ bool gt_lvl24Catapult03_Func(bool testConds, bool runActions) {
 void gt_FBAFFFC6_Init() {
     gt_lvl24Catapult03 = TriggerCreate("gt_lvl24Catapult03_Func");
     TriggerEnable(gt_lvl24Catapult03, false);
-    TriggerAddEventUnitRegion(gt_lvl24Catapult03, null, RegionFromId(523), true);
+    // TriggerAddEventUnitRegion(gt_lvl24Catapult03, null, RegionFromId(523), true);
 }
 
 bool gt_lvl24SpeedJump_Func(bool testConds, bool runActions) {

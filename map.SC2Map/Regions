@@ -7142,7 +7142,7 @@
     <region id="503">
         <name value="lvl24SlabSwitch1"/>
         <shape type="rect">
-            <quad value="160.1987,39.4064,162.1445,40.9011"/>
+            <quad value="125.1372,27.4587,127.083,28.9533"/>
         </shape>
     </region>
     <region id="504">
