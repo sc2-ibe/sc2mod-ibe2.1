@@ -16958,13 +16958,13 @@ bool gt_initLevel10_Func(bool testConds, bool runActions) {
     gf_addFinishRegion(RegionFromId(234));
     gv_currentLevelFinishTrigger = gt_finishTriggerLVL10;
     gv_randomIntsForLevel[0] = RandomInt(0, 1);
-    libNtve_gf_CreateUnitsWithDefaultFacing(1, "Scantipede", 0, 15, PointFromId(3871));
+    libNtve_gf_CreateUnitsWithDefaultFacing(1, "Yeti", 0, 15, PointFromId(3871));
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(3872)), c_orderQueueReplace);
-    libNtve_gf_CreateUnitsWithDefaultFacing(1, "Scantipede", 0, 15, PointFromId(3870));
+    libNtve_gf_CreateUnitsWithDefaultFacing(1, "Yeti", 0, 15, PointFromId(3870));
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(3869)), c_orderQueueReplace);
-    libNtve_gf_CreateUnitsWithDefaultFacing(1, "Scantipede", 0, 15, PointFromId(3867));
+    libNtve_gf_CreateUnitsWithDefaultFacing(1, "Yeti", 0, 15, PointFromId(3867));
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(3868)), c_orderQueueReplace);
-    libNtve_gf_CreateUnitsWithDefaultFacing(1, "Scantipede", 0, 15, PointFromId(4108));
+    libNtve_gf_CreateUnitsWithDefaultFacing(1, "Yeti", 0, 15, PointFromId(4108));
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4109)), c_orderQueueReplace);
     libNtve_gf_CreateUnitsWithDefaultFacing(1, "YetiMomma", 0, 15, PointFromId(3851));
     UnitSetPropertyFixed(UnitLastCreated(), c_unitPropMovementSpeed, 1.8);
@@ -16973,28 +16973,35 @@ bool gt_initLevel10_Func(bool testConds, bool runActions) {
         libNtve_gf_CreateUnitsWithDefaultFacing(1, "YetiMomma", 0, 15, PointFromId(3843));
         UnitSetPropertyFixed(UnitLastCreated(), c_unitPropMovementSpeed, 1.8);
         UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(3844)), c_orderQueueReplace);
-        libNtve_gf_CreateUnitsWithDefaultFacing(1, "Yeti", 0, 15, PointFromId(3862));
-        UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(3861)), c_orderQueueReplace);
-        libNtve_gf_CreateUnitsWithDefaultFacing(1, "Yeti", 0, 15, PointFromId(3859));
+
+        libNtve_gf_CreateUnitsWithDefaultFacing(1, "UrsadakMale", 0, 15, PointFromId(3859));
         UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(3860)), c_orderQueueReplace);
-        libNtve_gf_CreateUnitsWithDefaultFacing(1, "Scantipede", 0, 15, PointFromId(3865));
+        
+        libNtve_gf_CreateUnitsWithDefaultFacing(1, "Yeti", 0, 15, PointFromId(3865));
         UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(3866)), c_orderQueueReplace);
         ActorSend(libNtve_gf_MainActorofUnit(UnitLastCreated()), "SetMinimapVisibility 1");
     }
     else {
     }
-    libNtve_gf_CreateUnitsWithDefaultFacing(1, "Yeti", 0, 15, PointFromId(3864));
+
+
+    libNtve_gf_CreateUnitsWithDefaultFacing(1, "UrsadakMale", 0, 15, PointFromId(3862));
+    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(3861)), c_orderQueueReplace);
+    
+
+    libNtve_gf_CreateUnitsWithDefaultFacing(1, "UrsadakMale", 0, 15, PointFromId(3864));
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(3863)), c_orderQueueReplace);
-    libNtve_gf_CreateUnitsWithDefaultFacing(1, "Scantipede", 0, 15, PointFromId(3879));
+
+    libNtve_gf_CreateUnitsWithDefaultFacing(1, "Yeti", 0, 15, PointFromId(3879));
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(3880)), c_orderQueueReplace);
     ActorSend(libNtve_gf_MainActorofUnit(UnitLastCreated()), "SetMinimapVisibility 1");
-    libNtve_gf_CreateUnitsWithDefaultFacing(1, "Scantipede", 0, 15, PointFromId(3882));
+    libNtve_gf_CreateUnitsWithDefaultFacing(1, "Yeti", 0, 15, PointFromId(3882));
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(3881)), c_orderQueueReplace);
     ActorSend(libNtve_gf_MainActorofUnit(UnitLastCreated()), "SetMinimapVisibility 1");
-    libNtve_gf_CreateUnitsWithDefaultFacing(1, "Scantipede", 0, 15, PointFromId(3877));
+    libNtve_gf_CreateUnitsWithDefaultFacing(1, "Yeti", 0, 15, PointFromId(3877));
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(3878)), c_orderQueueReplace);
     ActorSend(libNtve_gf_MainActorofUnit(UnitLastCreated()), "SetMinimapVisibility 1");
-    libNtve_gf_CreateUnitsWithDefaultFacing(1, "Scantipede", 0, 15, PointFromId(4137));
+    libNtve_gf_CreateUnitsWithDefaultFacing(1, "Yeti", 0, 15, PointFromId(4137));
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4142)), c_orderQueueReplace);
     if (gf_difficultyIsExtreme()) {
         gf_CreateYellowZealotAtPoint(PointFromId(4145));
@@ -17008,19 +17015,15 @@ bool gt_initLevel10_Func(bool testConds, bool runActions) {
         UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4153)), c_orderQueueAddToEnd);
         gf_CreateGreenZealotAtPoint(PointFromId(4111));
         UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4110)), c_orderQueueReplace);
-        libNtve_gf_CreateUnitsWithDefaultFacing(1, "Scantipede", 0, 15, PointFromId(4143));
+        libNtve_gf_CreateUnitsWithDefaultFacing(1, "Yeti", 0, 15, PointFromId(4143));
         UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4144)), c_orderQueueReplace);
         gf_CreateYellowZealotAtPoint(PointFromId(4120));
         UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4121)), c_orderQueueReplace);
-        libNtve_gf_CreateUnitsWithDefaultFacing(1, "Scantipede", 0, 15, PointFromId(3873));
+        libNtve_gf_CreateUnitsWithDefaultFacing(1, "Yeti", 0, 15, PointFromId(3873));
         UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(3874)), c_orderQueueReplace);
-        libNtve_gf_CreateUnitsWithDefaultFacing(1, "Scantipede", 0, 15, PointFromId(3875));
+        libNtve_gf_CreateUnitsWithDefaultFacing(1, "Yeti", 0, 15, PointFromId(3875));
         UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(3876)), c_orderQueueReplace);
-        gf_CreateColoredZealotAtPoint(5, PointFromId(4129));
-        UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(4101)), c_orderQueueReplace);
-        gf_CreateColoredZealotAtPoint(3, PointFromId(4129));
-        UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(4084)), c_orderQueueReplace);
-        
+
         // zealot at bonus
         // gf_CreateColoredZealotAtPoint(1, PointFromId(4130));
         // UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4131)), c_orderQueueReplace);
@@ -17031,18 +17034,33 @@ bool gt_initLevel10_Func(bool testConds, bool runActions) {
         // UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4136)), c_orderQueueAddToEnd);
     }
     else {
-        gf_CreateColoredZealotAtPoint(3, PointFromId(4126));
-        UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(4101)), c_orderQueueReplace);
-        gf_CreateColoredZealotAtPoint(3, PointFromId(4129));
-        UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(4084)), c_orderQueueReplace);
+        
     }
 
-    lv_r = RandomInt(0, 3);
-    IntLoopBegin(0, 3);
+    // 
+    gf_CreatePatrolUnit("Yeti", PointFromName("Point 322"), PointFromName("Point 323"));
+    gf_CreatePatrolUnit("Yeti", PointFromName("Point 325"), PointFromName("Point 324"));
+    gf_CreatePatrolUnit("Yeti", PointFromName("Point 326"), PointFromName("Point 327"));
+    gf_CreatePatrolUnit("Yeti", PointFromName("Point 328"), PointFromName("Point 329"));
+    gf_CreatePatrolUnit("Yeti", PointFromName("Point 331"), PointFromName("Point 330"));
+
+    // 
+    libNtve_gf_CreateUnitsWithDefaultFacing(1, "YetiMomma", 0, 15, PointFromId(4126));
+    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(4101)), c_orderQueueReplace);
+    libNtve_gf_CreateUnitsWithDefaultFacing(1, "YetiMomma", 0, 15, PointFromId(4129));
+    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(4084)), c_orderQueueReplace);
+
+    if (gf_difficultyIsExtreme()) {
+        IntLoopBegin(0, 3);
+    }
+    else {
+        IntLoopBegin(1, 2);
+    }
+    // lv_r = RandomInt(0, 3);
     for (; !(IntLoopDone()); IntLoopStep()) {
-        if (lv_r == IntLoopCurrent()) {
-            continue;
-        }
+        // if (lv_r == IntLoopCurrent()) {
+        //     continue;
+        // }
         libNtve_gf_CreateUnitsWithDefaultFacing(1, "FemaleUrsadakLarge", 0, 15, gf_EquallySpacedPointOnLine(PointFromId(4103), PointFromId(4106), 3, IntLoopCurrent()));
         UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), gf_EquallySpacedPointOnLine(PointFromId(4095), PointFromId(4098), 3, IntLoopCurrent())), c_orderQueueReplace);
         UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), gf_EquallySpacedPointOnLine(PointFromId(4087), PointFromId(4090), 3, IntLoopCurrent())), c_orderQueueAddToEnd);
@@ -17059,8 +17077,8 @@ bool gt_initLevel10_Func(bool testConds, bool runActions) {
     // libNtve_gf_MakeUnitFacePoint(UnitLastCreated(), PointFromId(4141), 0.0);
     // gv_triggeredLevelUnits[1] = UnitLastCreated();
     
-    libNtve_gf_CreateUnitsWithDefaultFacing(1, "PickupChronoRiftCharge", 0, 0, PointFromId(3652));
-    libNtve_gf_CreateUnitsWithDefaultFacing(1, "PickupChronoRiftCharge", 0, 0, PointFromId(5882));
+    // libNtve_gf_CreateUnitsWithDefaultFacing(1, "PickupChronoRiftCharge", 0, 0, PointFromId(3652));
+    // libNtve_gf_CreateUnitsWithDefaultFacing(1, "PickupChronoRiftCharge", 0, 0, PointFromId(5882));
     
     gf_setTriggersOnOrOffLevel10(true);
     TriggerExecute(gt_initLevel10Extra, true, false);
@@ -17083,33 +17101,38 @@ bool gt_initLevel10Extra_Func(bool testConds, bool runActions) {
     else {
         lv_numHostiles = 6;
     }
-    IntLoopBegin(1, lv_numHostiles);
-    for (; !(IntLoopDone()); IntLoopStep()) {
-        UnitCreate(1, "Scantipede", 0, 15, RegionRandomPoint(RegionFromId(275)), libNtve_gf_RandomAngle());
-    }
-    IntLoopEnd();
-    IntLoopBegin(1, lv_numHostiles - 1);
-    for (; !(IntLoopDone()); IntLoopStep()) {
-        UnitCreate(1, "Scantipede", 0, 15, RegionRandomPoint(RegionFromId(557)), libNtve_gf_RandomAngle());
-    }
-    IntLoopEnd();
-    gf_CreateGreenZealotAtPoint(PointFromId(4118));
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4117)), c_orderQueueReplace);
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4116)), c_orderQueueAddToEnd);
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4115)), c_orderQueueAddToEnd);
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4114)), c_orderQueueAddToEnd);
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4113)), c_orderQueueAddToEnd);
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4112)), c_orderQueueAddToEnd);
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4118)), c_orderQueueAddToEnd);
-    Wait(2.25, c_timeGame);
-    gf_CreateGreenZealotAtPoint(PointFromId(4118));
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4117)), c_orderQueueReplace);
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4116)), c_orderQueueAddToEnd);
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4115)), c_orderQueueAddToEnd);
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4114)), c_orderQueueAddToEnd);
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4113)), c_orderQueueAddToEnd);
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4112)), c_orderQueueAddToEnd);
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4118)), c_orderQueueAddToEnd);
+    
+    // random move
+    // IntLoopBegin(1, lv_numHostiles);
+    // for (; !(IntLoopDone()); IntLoopStep()) {
+    //     UnitCreate(1, "Scantipede", 0, 15, RegionRandomPoint(RegionFromId(275)), libNtve_gf_RandomAngle());
+    // }
+    // IntLoopEnd();
+    // IntLoopBegin(1, lv_numHostiles - 1);
+    // for (; !(IntLoopDone()); IntLoopStep()) {
+    //     UnitCreate(1, "Scantipede", 0, 15, RegionRandomPoint(RegionFromId(557)), libNtve_gf_RandomAngle());
+    // }
+    // IntLoopEnd();
+    
+    // zealots at the end
+    // gf_CreateGreenZealotAtPoint(PointFromId(4118));
+    // UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4117)), c_orderQueueReplace);
+    // UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4116)), c_orderQueueAddToEnd);
+    // UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4115)), c_orderQueueAddToEnd);
+    // UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4114)), c_orderQueueAddToEnd);
+    // UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4113)), c_orderQueueAddToEnd);
+    // UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4112)), c_orderQueueAddToEnd);
+    // UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4118)), c_orderQueueAddToEnd);
+    // Wait(2.25, c_timeGame);
+    // gf_CreateGreenZealotAtPoint(PointFromId(4118));
+    // UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4117)), c_orderQueueReplace);
+    // UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4116)), c_orderQueueAddToEnd);
+    // UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4115)), c_orderQueueAddToEnd);
+    // UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4114)), c_orderQueueAddToEnd);
+    // UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4113)), c_orderQueueAddToEnd);
+    // UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4112)), c_orderQueueAddToEnd);
+    // UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4118)), c_orderQueueAddToEnd);
+    
     return true;
 }
 
@@ -17419,7 +17442,7 @@ bool gt_lvl10Random_Func(bool testConds, bool runActions) {
 void gt_lvl10Random_Init() {
     gt_lvl10Random = TriggerCreate("gt_lvl10Random_Func");
     TriggerEnable(gt_lvl10Random, false);
-    TriggerAddEventTimePeriodic(gt_lvl10Random, 2.5, c_timeGame);
+    // TriggerAddEventTimePeriodic(gt_lvl10Random, 2.5, c_timeGame);
 }
 
 bool gt_lvl10Catapult01_Func(bool testConds, bool runActions) {

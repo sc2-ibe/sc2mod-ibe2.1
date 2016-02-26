@@ -1824,7 +1824,7 @@
         <color value="255,255,255,255"/>
         <invisible/>
         <shape type="rect">
-            <quad value="0.9682,58.5793,55.8527,116.6606"/>
+            <quad value="0.9682,70.7805,55.8527,125.5246"/>
         </shape>
     </region>
     <region id="227">
@@ -1910,13 +1910,13 @@
     <region id="233">
         <name value="lvl10Catapult02"/>
         <shape type="rect">
-            <quad value="12.469,111.472,13.8227,112.8251"/>
+            <quad value="4.23,113.999,5.5837,115.3522"/>
         </shape>
     </region>
     <region id="234">
         <name value="lvl10Finish"/>
         <shape type="circle">
-            <center value="31.2431,62.1447"/>
+            <center value="23.7,95.41"/>
             <radius value="1.2695"/>
         </shape>
     </region>
@@ -2741,74 +2741,74 @@
     <region id="269">
         <name value="lvl10Catapult03"/>
         <shape type="circle">
-            <center value="15.8178,90.79"/>
+            <center value="3.5893,111.9897"/>
             <radius value="0.6828"/>
         </shape>
         <shape type="rect">
-            <quad value="15.1801,90.0961,15.7421,90.642"/>
+            <quad value="2.9516,111.296,3.5136,111.8417"/>
         </shape>
         <shape type="rect">
-            <quad value="16.006,90.2492,16.5075,90.7814"/>
+            <quad value="3.7775,111.449,4.279,111.9812"/>
         </shape>
         <shape type="rect">
-            <quad value="15.738,90.1584,16.4501,90.4775"/>
+            <quad value="3.5095,111.3581,4.2216,111.6772"/>
         </shape>
         <shape type="rect">
-            <quad value="15.7841,90.7907,16.402,91.4558"/>
+            <quad value="3.5556,111.9904,4.1735,112.6555"/>
         </shape>
         <shape type="rect">
-            <quad value="15.11,90.933,15.7717,91.375"/>
+            <quad value="2.8815,112.1328,3.5432,112.5747"/>
         </shape>
         <shape type="circle">
-            <center value="16.013,91.0856"/>
+            <center value="3.7844,112.2854"/>
             <radius value="0.4792"/>
         </shape>
         <shape type="circle">
-            <center value="15.592,91.0224"/>
+            <center value="3.3635,112.2221"/>
             <radius value="0.4792"/>
         </shape>
         <shape type="circle">
-            <center value="15.55,91.0056"/>
+            <center value="3.3215,112.2053"/>
             <radius value="0.4792"/>
         </shape>
         <shape type="circle">
-            <center value="15.5544,90.7402"/>
+            <center value="3.326,111.94"/>
             <radius value="0.4792"/>
         </shape>
         <shape type="circle">
-            <center value="15.593,90.5773"/>
+            <center value="3.3645,111.777"/>
             <radius value="0.4792"/>
         </shape>
         <shape type="circle">
-            <center value="15.4333,90.2307"/>
+            <center value="3.2048,111.4304"/>
             <radius value="0.2434"/>
         </shape>
         <shape type="circle">
-            <center value="15.6308,90.2756"/>
+            <center value="3.4023,111.4753"/>
             <radius value="0.2507"/>
         </shape>
         <shape type="circle">
-            <center value="15.8107,90.3144"/>
+            <center value="3.5822,111.5141"/>
             <radius value="0.261"/>
         </shape>
         <shape type="circle">
-            <center value="16.0285,90.3735"/>
+            <center value="3.8,111.5732"/>
             <radius value="0.2775"/>
         </shape>
         <shape type="circle">
-            <center value="16.2226,90.4042"/>
+            <center value="3.9941,111.604"/>
             <radius value="0.2653"/>
         </shape>
         <shape type="circle">
-            <center value="16.3156,90.3625"/>
+            <center value="4.0871,111.5622"/>
             <radius value="0.245"/>
         </shape>
         <shape type="circle">
-            <center value="15.3034,91.1601"/>
+            <center value="3.075,112.3598"/>
             <radius value="0.2626"/>
         </shape>
         <shape type="circle">
-            <center value="16.2441,91.3415"/>
+            <center value="4.0156,112.5412"/>
             <radius value="0.2321"/>
         </shape>
     </region>

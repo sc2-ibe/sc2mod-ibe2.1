@@ -67,7 +67,7 @@
 <Actor id="ShakurasCurtain" Variations="3"/>
 <Actor id="ShakurasTree" Variations="0,1,2"/>
 <Actor id="SignsIcons" Variations="19"/>
-<Actor id="SignsWarning" Variations="1,9,12,19,21"/>
+<Actor id="SignsWarning" Variations="1,12,17,19,21"/>
 <Actor id="SpacePlatformGenerator" Variations="0"/>
 <Actor id="Streetlight" Variations="0"/>
 <Actor id="TempleArch" Variations="1"/>
