@@ -26,6 +26,7 @@ Behavior/Name/InFlight=In Flight
 Behavior/Name/PowerBoostLevel03=Power Boost Level 3
 Behavior/Name/PowerBoostLevel1=Power Boost Level 1
 Behavior/Name/PowerBoostLevel2=Power Boost Level 2
+Behavior/Name/ShadeTimeout=Shade Timeout
 Behavior/Name/playerNotCollidewithUnits=playerNotCollidewithUnits
 Behavior/Name/switchSlabPutUpInit=switchSlabPutUpInit
 Behavior/Tooltip/PowerBoostLevel03=This unit moves 80% more quickly on land while under the effects of power boost.

@@ -151,8 +151,6 @@
         <StatusBarFlags index="Life" value="0"/>
         <StatusBarFlags index="Energy" value="0"/>
         <StatusBarFlags index="Cargo" value="0"/>
-        <StatusBarFlags index="Progress" value="0"/>
-        <StatusBarFlags index="Duration" value="0"/>
         <InfoText value="Unit/IceBane/Info"/>
     </CActorUnit>
     <CActorUnit id="Baneling2" parent="Baneling" unitName="IceBaneling2">
@@ -229,18 +227,19 @@
         <On index="70" removed="1"/>
         <Model value="Invisible"/>
         <HighlightTooltip value="Unit/Name/Baneling2"/>
+        <StatusBarFlags index="Progress" value="0"/>
+        <StatusBarFlags index="Duration" value="0"/>
     </CActorUnit>
     <CActorUnit id="BanelingShadow" parent="Baneling" unitName="IceBanelingShadow">
-        <On index="0" Terms="UnitBirth.IceBanelingShadow"/>
+        <On index="0" Terms="UnitBirth.IceBanelingShadow" Send="Create SoundEmitter IceBaneling_Ambience"/>
         <On index="1" Terms="UnitBirth.IceBanelingShadow"/>
         <On index="2" Terms="UnitRevive.IceBanelingShadow"/>
         <On index="3" Terms="UnitRevive.IceBanelingShadow"/>
         <On index="4" Terms="UnitConstruction.IceBanelingShadow"/>
         <On index="5" Terms="UnitConstruction.IceBanelingShadow"/>
-        <On index="71" Terms="ActorCreation" Target="" Send="SetTintColor {31,87,139 2.000000}"/>
-        <On Terms="ActorCreation" Send="SetOpacity 0.78000"/>
+        <On Terms="ActorCreation" Target="" Send="SetTintColor {31,87,139 2.000000}"/>
+        <On Terms="ActorCreation" Target="" Send="SetOpacity 0.350000"/>
         <HighlightTooltip value="Unit/Name/IceBanelingShadow"/>
-        <StatusBarFlags index="Progress" value="1"/>
     </CActorUnit>
     <CActorModel id="CreatureWarmupNotify" parent="ModelAnimationStyleOneShot">
         <EditorCategories value=""/>
@@ -310,6 +309,8 @@
         <On index="69" removed="1"/>
         <On index="70" removed="1"/>
         <HighlightTooltip value="Unit/Name/IceBanelingTimeShadow"/>
+        <StatusBarFlags index="Progress" value="0"/>
+        <StatusBarFlags index="Duration" value="0"/>
     </CActorUnit>
     <CActorUnit id="Beacon_Protoss2" parent="GenericUnitStandard" unitName="Beacon_Protoss2">
         <WalkAnimMoveSpeed value="0"/>

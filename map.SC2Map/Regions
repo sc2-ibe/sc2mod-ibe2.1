@@ -9,7 +9,7 @@
     <region id="2">
         <name value="lvl01Spawn"/>
         <shape type="rect">
-            <quad value="16.6308,232.816,19.7587,234.4558"/>
+            <quad value="16.6308,233.6147,19.7587,235.2546"/>
         </shape>
     </region>
     <region id="3">
@@ -1803,8 +1803,20 @@
     <region id="224">
         <name value="lvl10Spawn"/>
         <shape type="circle">
-            <center value="25.0053,96.1423"/>
-            <radius value="1.8288"/>
+            <center value="35.9965,119.105"/>
+            <radius value="0.609"/>
+        </shape>
+        <shape type="circle">
+            <center value="35.813,121.952"/>
+            <radius value="0.6975"/>
+        </shape>
+        <shape type="circle">
+            <center value="34.5883,116.5144"/>
+            <radius value="0.6252"/>
+        </shape>
+        <shape type="circle">
+            <center value="33.7651,124.0288"/>
+            <radius value="0.6784"/>
         </shape>
     </region>
     <region id="226">
@@ -8816,9 +8828,9 @@
     <region id="551">
         <name value="lvl21Cata03"/>
         <shape type="diamond">
-            <center value="76.9406,56.775"/>
-            <width value="1.2724"/>
-            <height value="1.339"/>
+            <center value="76.7116,57.1535"/>
+            <width value="2.3903"/>
+            <height value="2.1894"/>
         </shape>
     </region>
     <region id="550">

@@ -750,15 +750,15 @@
         <Flag Index="HeightAbsolute" Value="1"/>
         <Flag Index="NoDoodadFootprint" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="75" Variation="7" Position="24.7502,201.8452,7.159" Rotation="5.5961" Scale="1.1198,1.1198,1.1198" Type="AgriaTree">
+    <ObjectDoodad Id="75" Variation="7" Position="24.7502,201.8452,7.9821" Rotation="5.5961" Scale="1.1198,1.1198,1.1198" Type="AgriaTree">
         <Flag Index="HeightAbsolute" Value="1"/>
         <Flag Index="ForcePlacement" Value="1"/>
         <Flag Index="NoDoodadFootprint" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="83" Variation="1" Position="17.5,217.5,7.986" Rotation="3.346" Scale="0.9223,0.9223,0.9223" Type="AgriaTree">
+    <ObjectDoodad Id="83" Variation="1" Position="17.5,217.5,7.9807" Rotation="3.346" Scale="0.9223,0.9223,0.9223" Type="AgriaTree">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="84" Variation="4" Position="16.5,213.5,7.523" Rotation="5.9233" Scale="1.1965,1.1965,1.1965" Type="AgriaTree">
+    <ObjectDoodad Id="84" Variation="4" Position="16.5,213.5,7.947" Rotation="5.9233" Scale="1.1965,1.1965,1.1965" Type="AgriaTree">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
     <ObjectDoodad Id="100" Variation="5" Position="32.0573,220.111,7.979" Rotation="3.5136" Scale="1.0334,1.0334,1.0334" Type="AgriaTree">
@@ -1092,13 +1092,13 @@
     <ObjectDoodad Id="74" Variation="2" Position="28.5,199.5,8.0437" Scale="1,1,1" Type="AiurCurtain">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="85" Variation="3" Position="20.5,201.5,7.0646" Scale="1,1,1" Type="AiurCurtain">
+    <ObjectDoodad Id="85" Variation="3" Position="20.5,201.5,7.9775" Scale="1,1,1" Type="AiurCurtain">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="86" Position="13.5,201.5,5.4956" Scale="1,1,1" Type="AiurCurtain">
+    <ObjectDoodad Id="86" Position="13.5,201.5,8.0197" Scale="1,1,1" Type="AiurCurtain">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="87" Variation="1" Position="11.5,213.5,5.7407" Scale="1,1,1" Type="AiurCurtain">
+    <ObjectDoodad Id="87" Variation="1" Position="11.5,213.5,7.5986" Scale="1,1,1" Type="AiurCurtain">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
     <ObjectDoodad Id="88" Position="34.5,200.5,7.986" Scale="1,1,1" Type="AiurCurtain">
@@ -1146,103 +1146,103 @@
     <ObjectDoodad Id="104" Variation="3" Position="30.5,200.5,7.986" Scale="1,1,1" Type="AiurCurtain">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="105" Variation="1" Position="18.5,200.5,6.8317" Scale="1,1,1" Type="AiurCurtain">
+    <ObjectDoodad Id="105" Variation="1" Position="18.5,200.5,8.0107" Scale="1,1,1" Type="AiurCurtain">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="106" Variation="3" Position="14.5,200.5,5.8525" Scale="1,1,1" Type="AiurCurtain">
+    <ObjectDoodad Id="106" Variation="3" Position="14.5,200.5,8.0214" Scale="1,1,1" Type="AiurCurtain">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="107" Variation="3" Position="16.5,198.5,6.8" Scale="1,1,1" Type="AiurCurtain">
+    <ObjectDoodad Id="107" Variation="3" Position="16.5,198.5,8.014" Scale="1,1,1" Type="AiurCurtain">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="108" Variation="2" Position="16.5,197.5,7.4865" Scale="1,1,1" Type="AiurCurtain">
+    <ObjectDoodad Id="108" Variation="2" Position="16.5,197.5,8.0046" Scale="1,1,1" Type="AiurCurtain">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="109" Position="18.5,199.5,7.083" Scale="1,1,1" Type="AiurCurtain">
+    <ObjectDoodad Id="109" Position="18.5,199.5,8.0004" Scale="1,1,1" Type="AiurCurtain">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="110" Variation="3" Position="19.5,200.5,7.1416" Scale="1,1,1" Type="AiurCurtain">
+    <ObjectDoodad Id="110" Variation="3" Position="19.5,200.5,7.9804" Scale="1,1,1" Type="AiurCurtain">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="111" Variation="1" Position="11.5,214.5,5.9687" Scale="1,1,1" Type="AiurCurtain">
+    <ObjectDoodad Id="111" Variation="1" Position="11.5,214.5,7.6105" Scale="1,1,1" Type="AiurCurtain">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="112" Variation="3" Position="19.5,199.5,7.5715" Scale="1,1,1" Type="AiurCurtain">
+    <ObjectDoodad Id="112" Variation="3" Position="19.5,199.5,7.9677" Scale="1,1,1" Type="AiurCurtain">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="113" Variation="2" Position="13.5,215.5,7.6601" Scale="1,1,1" Type="AiurCurtain">
+    <ObjectDoodad Id="113" Variation="2" Position="13.5,215.5,7.8066" Scale="1,1,1" Type="AiurCurtain">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="114" Position="12.5,198.5,7.5815" Scale="1,1,1" Type="AiurCurtain">
+    <ObjectDoodad Id="114" Position="12.5,198.5,8.016" Scale="1,1,1" Type="AiurCurtain">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="115" Variation="3" Position="16.5,200.5,5.527" Scale="1,1,1" Type="AiurCurtain">
+    <ObjectDoodad Id="115" Variation="3" Position="16.5,200.5,8.0222" Scale="1,1,1" Type="AiurCurtain">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="116" Variation="3" Position="13.5,198.5,7.4606" Scale="1,1,1" Type="AiurCurtain">
+    <ObjectDoodad Id="116" Variation="3" Position="13.5,198.5,8.0175" Scale="1,1,1" Type="AiurCurtain">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="117" Variation="1" Position="14.5,195.5,7.982" Scale="1,1,1" Type="AiurCurtain">
+    <ObjectDoodad Id="117" Variation="1" Position="14.5,195.5,7.9956" Scale="1,1,1" Type="AiurCurtain">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="118" Variation="3" Position="12.5,216.5,7.986" Scale="1,1,1" Type="AiurCurtain">
+    <ObjectDoodad Id="118" Variation="3" Position="12.5,216.5,7.8107" Scale="1,1,1" Type="AiurCurtain">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="119" Position="14.5,197.5,7.7282" Scale="1,1,1" Type="AiurCurtain">
+    <ObjectDoodad Id="119" Position="14.5,197.5,8.0134" Scale="1,1,1" Type="AiurCurtain">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="120" Variation="2" Position="9.5,215.5,7.986" Scale="1,1,1" Type="AiurCurtain">
+    <ObjectDoodad Id="120" Variation="2" Position="9.5,215.5,7.5546" Scale="1,1,1" Type="AiurCurtain">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="121" Variation="2" Position="18.5,197.5,7.6748" Scale="1,1,1" Type="AiurCurtain">
+    <ObjectDoodad Id="121" Variation="2" Position="18.5,197.5,7.985" Scale="1,1,1" Type="AiurCurtain">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="122" Variation="3" Position="18.5,196.5,7.8791" Scale="1,1,1" Type="AiurCurtain">
+    <ObjectDoodad Id="122" Variation="3" Position="18.5,196.5,7.9758" Scale="1,1,1" Type="AiurCurtain">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="123" Variation="2" Position="17.5,195.5,7.986" Scale="1,1,1" Type="AiurCurtain">
+    <ObjectDoodad Id="123" Variation="2" Position="17.5,195.5,7.9802" Scale="1,1,1" Type="AiurCurtain">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="124" Variation="1" Position="21.5,200.5,7.0646" Scale="1,1,1" Type="AiurCurtain">
+    <ObjectDoodad Id="124" Variation="1" Position="21.5,200.5,7.896" Scale="1,1,1" Type="AiurCurtain">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="125" Variation="1" Position="15.5,196.5,7.9433" Scale="1,1,1" Type="AiurCurtain">
+    <ObjectDoodad Id="125" Variation="1" Position="15.5,196.5,8.0031" Scale="1,1,1" Type="AiurCurtain">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="126" Variation="2" Position="14.5,199.5,6.165" Scale="1,1,1" Type="AiurCurtain">
+    <ObjectDoodad Id="126" Variation="2" Position="14.5,199.5,8.0202" Scale="1,1,1" Type="AiurCurtain">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="127" Variation="2" Position="16.5,199.5,6.262" Scale="1,1,1" Type="AiurCurtain">
+    <ObjectDoodad Id="127" Variation="2" Position="16.5,199.5,8.0202" Scale="1,1,1" Type="AiurCurtain">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="128" Variation="3" Position="16.5,196.5,7.9421" Scale="1,1,1" Type="AiurCurtain">
+    <ObjectDoodad Id="128" Variation="3" Position="16.5,196.5,7.9921" Scale="1,1,1" Type="AiurCurtain">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="129" Variation="3" Position="16.5,195.5,7.986" Scale="1,1,1" Type="AiurCurtain">
+    <ObjectDoodad Id="129" Variation="3" Position="16.5,195.5,7.9904" Scale="1,1,1" Type="AiurCurtain">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="130" Variation="1" Position="18.5,201.5,6.7856" Scale="1,1,1" Type="AiurCurtain">
+    <ObjectDoodad Id="130" Variation="1" Position="18.5,201.5,8.0183" Scale="1,1,1" Type="AiurCurtain">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="131" Variation="1" Position="12.5,200.5,5.8193" Scale="1,1,1" Type="AiurCurtain">
+    <ObjectDoodad Id="131" Variation="1" Position="12.5,200.5,8.0151" Scale="1,1,1" Type="AiurCurtain">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="132" Variation="1" Position="17.5,200.5,6.213" Scale="1,1,1" Type="AiurCurtain">
+    <ObjectDoodad Id="132" Variation="1" Position="17.5,200.5,8.0214" Scale="1,1,1" Type="AiurCurtain">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="133" Variation="3" Position="10.5,216.5,7.986" Scale="1,1,1" Type="AiurCurtain">
+    <ObjectDoodad Id="133" Variation="3" Position="10.5,216.5,7.707" Scale="1,1,1" Type="AiurCurtain">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="134" Variation="3" Position="11.5,216.5,7.986" Scale="1,1,1" Type="AiurCurtain">
+    <ObjectDoodad Id="134" Variation="3" Position="11.5,216.5,7.7573" Scale="1,1,1" Type="AiurCurtain">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="135" Variation="2" Position="11.5,215.5,6.321" Scale="1,1,1" Type="AiurCurtain">
+    <ObjectDoodad Id="135" Variation="2" Position="11.5,215.5,7.6728" Scale="1,1,1" Type="AiurCurtain">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="136" Position="10.5,214.5,4.955" Scale="1,1,1" Type="AiurCurtain">
+    <ObjectDoodad Id="136" Position="10.5,214.5,7.526" Scale="1,1,1" Type="AiurCurtain">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="137" Position="12.5,214.5,6.704" Scale="1,1,1" Type="AiurCurtain">
+    <ObjectDoodad Id="137" Position="12.5,214.5,7.688" Scale="1,1,1" Type="AiurCurtain">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
     <ObjectDoodad Id="190" Position="2.5,192.5,7.986" Scale="1,1,1" Type="AiurCurtain">
@@ -2316,7 +2316,7 @@
         <Flag Index="ForcePlacement" Value="1"/>
         <Flag Index="NoDoodadFootprint" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="145" Position="21.1396,196.0205,8.006" Rotation="5.805" Scale="2.5397,2.5397,2.5397" Type="Bush" TintColor="27,125,235 2.000000" TileSet="Agria">
+    <ObjectDoodad Id="145" Position="21.1396,196.0205,8.011" Rotation="5.805" Scale="2.5397,2.5397,2.5397" Type="Bush" TintColor="27,125,235 2.000000" TileSet="Agria">
         <Flag Index="HeightOffset" Value="1"/>
         <Flag Index="HeightAbsolute" Value="1"/>
         <Flag Index="ForcePlacement" Value="1"/>
@@ -2433,31 +2433,31 @@
     <ObjectDoodad Id="4346" Position="217.067,227.9311,7.9765" Rotation="4.2397" Scale="1.16,1.16,1.16" Type="Bush">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="4786" Variation="2" Position="18.99,206.1403,7.1967" Rotation="4.5468" Scale="1.5295,1.5295,1.5295" Type="Bush" TintColor="15,121,179 2.000000" TileSet="Agria">
+    <ObjectDoodad Id="4786" Variation="2" Position="18.99,206.1403,8.0451" Rotation="4.5468" Scale="1.5295,1.5295,1.5295" Type="Bush" TintColor="15,121,179 2.000000" TileSet="Agria">
         <Flag Index="HeightOffset" Value="1"/>
         <Flag Index="HeightAbsolute" Value="1"/>
         <Flag Index="ForcePlacement" Value="1"/>
         <Flag Index="NoDoodadFootprint" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="4787" Variation="2" Position="20.9626,207.1691,7.413" Rotation="4.5468" Scale="1.5295,1.5295,1.5295" Type="Bush" TintColor="15,121,179 2.000000" TileSet="Agria">
+    <ObjectDoodad Id="4787" Variation="2" Position="20.9626,207.1691,8.045" Rotation="4.5468" Scale="1.5295,1.5295,1.5295" Type="Bush" TintColor="15,121,179 2.000000" TileSet="Agria">
         <Flag Index="HeightOffset" Value="1"/>
         <Flag Index="HeightAbsolute" Value="1"/>
         <Flag Index="ForcePlacement" Value="1"/>
         <Flag Index="NoDoodadFootprint" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="4788" Variation="2" Position="22.5495,208.4104,7.6604" Rotation="4.5468" Scale="1.5295,1.5295,1.5295" Type="Bush" TintColor="15,121,179 2.000000" TileSet="Agria">
+    <ObjectDoodad Id="4788" Variation="2" Position="22.5495,208.4104,8.045" Rotation="4.5468" Scale="1.5295,1.5295,1.5295" Type="Bush" TintColor="15,121,179 2.000000" TileSet="Agria">
         <Flag Index="HeightOffset" Value="1"/>
         <Flag Index="HeightAbsolute" Value="1"/>
         <Flag Index="ForcePlacement" Value="1"/>
         <Flag Index="NoDoodadFootprint" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="4789" Variation="2" Position="22.7145,205.751,7.3715" Rotation="4.5468" Scale="1.5295,1.5295,1.5295" Type="Bush" TintColor="15,121,179 2.000000" TileSet="Agria">
+    <ObjectDoodad Id="4789" Variation="2" Position="22.7145,205.751,8.0454" Rotation="4.5468" Scale="1.5295,1.5295,1.5295" Type="Bush" TintColor="15,121,179 2.000000" TileSet="Agria">
         <Flag Index="HeightOffset" Value="1"/>
         <Flag Index="HeightAbsolute" Value="1"/>
         <Flag Index="ForcePlacement" Value="1"/>
         <Flag Index="NoDoodadFootprint" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="4790" Variation="2" Position="18.9895,207.9914,7.3173" Rotation="4.5468" Scale="1.5295,1.5295,1.5295" Type="Bush" TintColor="15,121,179 2.000000" TileSet="Agria">
+    <ObjectDoodad Id="4790" Variation="2" Position="18.9895,207.9914,8.045" Rotation="4.5468" Scale="1.5295,1.5295,1.5295" Type="Bush" TintColor="15,121,179 2.000000" TileSet="Agria">
         <Flag Index="HeightOffset" Value="1"/>
         <Flag Index="HeightAbsolute" Value="1"/>
         <Flag Index="ForcePlacement" Value="1"/>
@@ -4092,20 +4092,20 @@
         <Flag Index="ForcePlacement" Value="1"/>
         <Flag Index="NoDoodadFootprint" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="448" Variation="7" Position="5.9291,107.2783,7.8981" Rotation="0.7946" Scale="1.0163,1.0163,1.0163" Type="IceRockGiant">
+    <ObjectDoodad Id="448" Variation="7" Position="14.3435,64.2097,10.7714" Rotation="0.7946" Scale="1.0163,1.0163,1.0163" Type="IceRockGiant">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="452" Variation="3" Position="43.692,117.2463,8.089" Rotation="1.924" Scale="1.1796,1.1796,1.1796" Type="IceRockGiant">
-        <Flag Index="HeightAbsolute" Value="1"/>
-        <Flag Index="ForcePlacement" Value="1"/>
-        <Flag Index="NoDoodadFootprint" Value="1"/>
-    </ObjectDoodad>
-    <ObjectDoodad Id="453" Variation="6" Position="52.3271,109.153,8.0852" Rotation="6.2182" Scale="1.034,1.034,1.034" Type="IceRockGiant">
+    <ObjectDoodad Id="452" Variation="3" Position="43.692,117.2463,8.3234" Rotation="1.924" Scale="1.1796,1.1796,1.1796" Type="IceRockGiant">
         <Flag Index="HeightAbsolute" Value="1"/>
         <Flag Index="ForcePlacement" Value="1"/>
         <Flag Index="NoDoodadFootprint" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="454" Variation="4" Position="49.0805,110.1491,7.9648" Rotation="4.0104" Scale="0.8745,0.8745,0.8745" Type="IceRockGiant">
+    <ObjectDoodad Id="453" Variation="6" Position="52.3271,109.153,8.0881" Rotation="6.2182" Scale="1.034,1.034,1.034" Type="IceRockGiant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="454" Variation="4" Position="49.0805,110.1491,7.941" Rotation="4.0104" Scale="0.8745,0.8745,0.8745" Type="IceRockGiant">
         <Flag Index="HeightAbsolute" Value="1"/>
         <Flag Index="ForcePlacement" Value="1"/>
         <Flag Index="NoDoodadFootprint" Value="1"/>
@@ -4259,7 +4259,7 @@
         <Flag Index="ForcePlacement" Value="1"/>
         <Flag Index="NoDoodadFootprint" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="1498" Variation="6" Position="37.504,70.146,8.2268" Rotation="3.528" Scale="1,1,1" Type="IceShearedRocks">
+    <ObjectDoodad Id="1498" Variation="6" Position="37.504,70.146,8.2263" Rotation="3.528" Scale="1,1,1" Type="IceShearedRocks">
         <Flag Index="HeightAbsolute" Value="1"/>
         <Flag Index="ForcePlacement" Value="1"/>
         <Flag Index="NoDoodadFootprint" Value="1"/>
@@ -6333,7 +6333,7 @@
         <Flag Index="HeightOffset" Value="1"/>
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="6" Position="14.0202,207.0253,7.078" Scale="0.5,0.5,0.5" Type="ProtossSummoning">
+    <ObjectDoodad Id="6" Position="14.0202,207.0253,8.0383" Scale="0.5,0.5,0.5" Type="ProtossSummoning">
         <Flag Index="HeightOffset" Value="1"/>
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
@@ -6501,42 +6501,42 @@
     <ObjectDoodad Id="157" Variation="9" Position="3.5,212.5,7.986" Rotation="0.9992" Scale="0.8505,0.8505,0.8505" Type="Rock">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="158" Variation="1" Position="4.8237,210.7167,6.655" Rotation="2.783" Scale="1.1713,1.1713,1.1713" Type="Rock">
+    <ObjectDoodad Id="158" Variation="1" Position="4.8237,210.7167,8.0183" Rotation="2.783" Scale="1.1713,1.1713,1.1713" Type="Rock">
         <Flag Index="HeightAbsolute" Value="1"/>
         <Flag Index="ForcePlacement" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="159" Variation="8" Position="6.5,204.5,6.236" Rotation="3.9384" Scale="1.0366,1.0366,1.0366" Type="Rock">
+    <ObjectDoodad Id="159" Variation="8" Position="6.5,204.5,8.0251" Rotation="3.9384" Scale="1.0366,1.0366,1.0366" Type="Rock">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="160" Variation="3" Position="4.2126,205.6992,7.6962" Rotation="0.2226" Scale="1.1264,1.1264,1.1264" Type="Rock">
+    <ObjectDoodad Id="160" Variation="3" Position="4.2126,205.6992,7.9941" Rotation="0.2226" Scale="1.1264,1.1264,1.1264" Type="Rock">
         <Flag Index="HeightAbsolute" Value="1"/>
         <Flag Index="ForcePlacement" Value="1"/>
         <Flag Index="NoDoodadFootprint" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="161" Variation="8" Position="5.4257,206.4135,5.9345" Rotation="2.611" Scale="1.1718,1.1718,1.1718" Type="Rock">
+    <ObjectDoodad Id="161" Variation="8" Position="5.4257,206.4135,8.0251" Rotation="2.611" Scale="1.1718,1.1718,1.1718" Type="Rock">
         <Flag Index="HeightAbsolute" Value="1"/>
         <Flag Index="ForcePlacement" Value="1"/>
     </ObjectDoodad>
     <ObjectDoodad Id="162" Variation="1" Position="5.5,199.5,7.9343" Rotation="2.833" Scale="1.0981,1.0981,1.0981" Type="Rock">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="163" Variation="6" Position="6.0104,201.0141,7.6633" Rotation="1.9421" Scale="1.0021,1.0021,1.0021" Type="Rock">
+    <ObjectDoodad Id="163" Variation="6" Position="6.0104,201.0141,7.6796" Rotation="1.9421" Scale="1.0021,1.0021,1.0021" Type="Rock">
         <Flag Index="HeightAbsolute" Value="1"/>
         <Flag Index="ForcePlacement" Value="1"/>
         <Flag Index="NoDoodadFootprint" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="174" Variation="6" Position="5.8903,212.9118,7.986" Rotation="4.1906" Scale="0.9877,0.9877,0.9877" Type="Rock">
+    <ObjectDoodad Id="174" Variation="6" Position="5.8903,212.9118,7.7641" Rotation="4.1906" Scale="0.9877,0.9877,0.9877" Type="Rock">
         <Flag Index="HeightAbsolute" Value="1"/>
         <Flag Index="ForcePlacement" Value="1"/>
         <Flag Index="NoDoodadFootprint" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="175" Variation="3" Position="7.5,215.5,7.986" Rotation="1.083" Scale="1.179,1.179,1.179" Type="Rock">
+    <ObjectDoodad Id="175" Variation="3" Position="7.5,215.5,7.642" Rotation="1.083" Scale="1.179,1.179,1.179" Type="Rock">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="176" Variation="3" Position="7.5,214.5,7.986" Rotation="3.1208" Scale="1.0541,1.0541,1.0541" Type="Rock">
+    <ObjectDoodad Id="176" Variation="3" Position="7.5,214.5,7.5395" Rotation="3.1208" Scale="1.0541,1.0541,1.0541" Type="Rock">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="177" Variation="8" Position="8.4306,213.6875,5.3393" Rotation="6.003" Scale="1.1093,1.1093,1.1093" Type="Rock">
+    <ObjectDoodad Id="177" Variation="8" Position="8.4306,213.6875,7.4094" Rotation="6.003" Scale="1.1093,1.1093,1.1093" Type="Rock">
         <Flag Index="HeightAbsolute" Value="1"/>
         <Flag Index="ForcePlacement" Value="1"/>
         <Flag Index="NoDoodadFootprint" Value="1"/>
@@ -6551,14 +6551,14 @@
         <Flag Index="ForcePlacement" Value="1"/>
         <Flag Index="NoDoodadFootprint" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="180" Position="6.5,214.5,7.986" Rotation="3.2197" Scale="0.8041,0.8041,0.8041" Type="Rock">
+    <ObjectDoodad Id="180" Position="6.5,214.5,7.6948" Rotation="3.2197" Scale="0.8041,0.8041,0.8041" Type="Rock">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="181" Variation="3" Position="7.0832,213.3322,6.6215" Rotation="4.5817" Scale="1.018,1.018,1.018" Type="Rock">
+    <ObjectDoodad Id="181" Variation="3" Position="7.0832,213.3322,7.5493" Rotation="4.5817" Scale="1.018,1.018,1.018" Type="Rock">
         <Flag Index="HeightAbsolute" Value="1"/>
         <Flag Index="ForcePlacement" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="182" Variation="10" Position="8.5,217.5,7.986" Rotation="0.8706" Scale="0.8757,0.8757,0.8757" Type="Rock">
+    <ObjectDoodad Id="182" Variation="10" Position="8.5,217.5,7.8193" Rotation="0.8706" Scale="0.8757,0.8757,0.8757" Type="Rock">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
     <ObjectDoodad Id="183" Variation="9" Position="6.5,219.5,7.986" Rotation="4.6462" Scale="1.1015,1.1015,1.1015" Type="Rock">
@@ -6894,10 +6894,10 @@
         <Flag Index="ForcePlacement" Value="1"/>
         <Flag Index="NoDoodadFootprint" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="169" Variation="3" Position="9,196,7.986" Rotation="2.3237" Scale="0.8317,0.8317,0.8317" Type="RockLarge">
+    <ObjectDoodad Id="169" Variation="3" Position="9,196,7.9931" Rotation="2.3237" Scale="0.8317,0.8317,0.8317" Type="RockLarge">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="170" Variation="12" Position="9,198,7.9162" Rotation="0.56" Scale="1.1022,1.1022,1.1022" Type="RockLarge">
+    <ObjectDoodad Id="170" Variation="12" Position="9,198,7.986" Rotation="0.56" Scale="1.1022,1.1022,1.1022" Type="RockLarge">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
     <ObjectDoodad Id="171" Variation="18" Position="1,217,7.9711" Rotation="2.914" Scale="0.9963,0.9963,0.9963" Type="RockLarge">
@@ -7049,12 +7049,12 @@
         <Flag Index="HeightOffset" Value="1"/>
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="164" Variation="8" Position="4.6225,204.894,7.6147" Rotation="4.2434" Scale="0.9831,0.9831,0.9831" Type="RockSmall">
+    <ObjectDoodad Id="164" Variation="8" Position="4.6225,204.894,8.0102" Rotation="4.2434" Scale="0.9831,0.9831,0.9831" Type="RockSmall">
         <Flag Index="HeightAbsolute" Value="1"/>
         <Flag Index="ForcePlacement" Value="1"/>
         <Flag Index="NoDoodadFootprint" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="165" Variation="1" Position="4.286,209.4345,7.034" Rotation="0.5532" Scale="0.9836,0.9836,0.9836" Type="RockSmall">
+    <ObjectDoodad Id="165" Variation="1" Position="4.286,209.4345,7.623" Rotation="0.5532" Scale="0.9836,0.9836,0.9836" Type="RockSmall">
         <Flag Index="HeightAbsolute" Value="1"/>
         <Flag Index="ForcePlacement" Value="1"/>
         <Flag Index="NoDoodadFootprint" Value="1"/>
@@ -7064,10 +7064,10 @@
         <Flag Index="ForcePlacement" Value="1"/>
         <Flag Index="NoDoodadFootprint" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="167" Position="8.102,196.8713,7.9846" Rotation="2.7148" Scale="0.9448,0.9448,0.9448" Type="RockSmall">
+    <ObjectDoodad Id="167" Position="8.102,196.8713,7.986" Rotation="2.7148" Scale="0.9448,0.9448,0.9448" Type="RockSmall">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="168" Variation="10" Position="7.2641,197.5983,7.9807" Rotation="1.0751" Scale="0.8432,0.8432,0.8432" Type="RockSmall">
+    <ObjectDoodad Id="168" Variation="10" Position="7.2641,197.5983,7.9816" Rotation="1.0751" Scale="0.8432,0.8432,0.8432" Type="RockSmall">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
     <ObjectDoodad Id="428" Variation="9" Position="73.2558,72.688,0" Rotation="6.1374" Scale="0.8901,0.8901,0.8901" Type="RockSmall">
@@ -7359,19 +7359,19 @@
         <Flag Index="HeightOffset" Value="1"/>
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="7" Position="11.5,209.5,6.6098" Rotation="0.7851" Scale="1,1,1" Type="Searchlight">
+    <ObjectDoodad Id="7" Position="11.5,209.5,8.0393" Rotation="0.7851" Scale="1,1,1" Type="Searchlight">
         <Flag Index="HeightOffset" Value="1"/>
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="8" Position="16.5,209.5,7.2297" Rotation="5.4975" Scale="1,1,1" Type="Searchlight">
+    <ObjectDoodad Id="8" Position="16.5,209.5,8.0393" Rotation="5.4975" Scale="1,1,1" Type="Searchlight">
         <Flag Index="HeightOffset" Value="1"/>
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="9" Position="16.5,204.5,6.9724" Rotation="0.7851" Scale="1,1,1" Type="Searchlight">
+    <ObjectDoodad Id="9" Position="16.5,204.5,8.0393" Rotation="0.7851" Scale="1,1,1" Type="Searchlight">
         <Flag Index="HeightOffset" Value="1"/>
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="10" Variation="2" Position="11.5,204.5,6.6552" Rotation="5.4975" Scale="0.99,0.99,0.99" Type="Searchlight">
+    <ObjectDoodad Id="10" Variation="2" Position="11.5,204.5,8.0393" Rotation="5.4975" Scale="0.99,0.99,0.99" Type="Searchlight">
         <Flag Index="HeightOffset" Value="1"/>
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
@@ -7972,7 +7972,7 @@
         <Flag Index="ForcePlacement" Value="1"/>
         <Flag Index="NoDoodadFootprint" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="4294" Variation="9" Position="21.0903,98.8666,7.976" Scale="2,2,2" Type="SignsWarning">
+    <ObjectDoodad Id="4294" Variation="9" Position="21.0903,98.8666,7.9758" Scale="2,2,2" Type="SignsWarning">
         <Flag Index="HeightAbsolute" Value="1"/>
         <Flag Index="ForcePlacement" Value="1"/>
         <Flag Index="NoDoodadFootprint" Value="1"/>
@@ -10841,26 +10841,6 @@
     <ObjectPoint Id="3221" Position="25.4265,82.201,0" Scale="1,1,1" Type="Normal" Name="lvl10TS_01_63" Color="0,0,0,0">
         <Flag Index="PointHidden" Value="1"/>
     </ObjectPoint>
-    <ObjectPoint Id="3222" Position="23.135,88.9016,0" Scale="1,1,1" Type="Normal" Name="lvl10TS_01_64" Color="0,0,0,0"/>
-    <ObjectPoint Id="3223" Position="23.7304,82.3693,0" Scale="1,1,1" Type="Normal" Name="lvl10TS_01_65" Color="0,0,0,0"/>
-    <ObjectPoint Id="3224" Position="21.9301,89.2746,0" Scale="1,1,1" Type="Normal" Name="lvl10TS_01_66" Color="0,0,0,0"/>
-    <ObjectPoint Id="3225" Position="22.4157,82.4885,0" Scale="1,1,1" Type="Normal" Name="lvl10TS_01_67" Color="0,0,0,0"/>
-    <ObjectPoint Id="3226" Position="20.93,90.011,0" Scale="1,1,1" Type="Normal" Name="lvl10TS_01_68" Color="0,0,0,0"/>
-    <ObjectPoint Id="3227" Position="20.633,82.8625,0" Scale="1,1,1" Type="Normal" Name="lvl10TS_01_69" Color="0,0,0,0"/>
-    <ObjectPoint Id="3228" Position="20.1574,90.692,0" Scale="1,1,1" Type="Normal" Name="lvl10TS_01_70" Color="0,0,0,0"/>
-    <ObjectPoint Id="3229" Position="18.931,83.5483,0" Scale="1,1,1" Type="Normal" Name="lvl10TS_01_71" Color="0,0,0,0"/>
-    <ObjectPoint Id="3230" Position="19.302,91.6694,0" Scale="1,1,1" Type="Normal" Name="lvl10TS_01_72" Color="0,0,0,0"/>
-    <ObjectPoint Id="3231" Position="17.0412,84.662,0" Scale="1,1,1" Type="Normal" Name="lvl10TS_01_73" Color="0,0,0,0"/>
-    <ObjectPoint Id="3232" Position="18.6743,92.598,0" Scale="1,1,1" Type="Normal" Name="lvl10TS_01_74" Color="0,0,0,0"/>
-    <ObjectPoint Id="3233" Position="15.4204,85.3083,0" Scale="1,1,1" Type="Normal" Name="lvl10TS_01_75" Color="0,0,0,0"/>
-    <ObjectPoint Id="3234" Position="18.2944,93.1528,0" Scale="1,1,1" Type="Normal" Name="lvl10TS_01_76" Color="0,0,0,0"/>
-    <ObjectPoint Id="3235" Position="13.7622,88.236,0" Scale="1,1,1" Type="Normal" Name="lvl10TS_01_77" Color="0,0,0,0"/>
-    <ObjectPoint Id="3236" Position="17.8698,94.4675,0" Scale="1,1,1" Type="Normal" Name="lvl10TS_01_78" Color="0,0,0,0"/>
-    <ObjectPoint Id="3237" Position="12.891,90.118,0" Scale="1,1,1" Type="Normal" Name="lvl10TS_01_79" Color="0,0,0,0"/>
-    <ObjectPoint Id="3238" Position="17.6047,96.0024,0" Scale="1,1,1" Type="Normal" Name="lvl10TS_01_80" Color="0,0,0,0"/>
-    <ObjectPoint Id="3239" Position="12.0375,92.2443,0" Scale="1,1,1" Type="Normal" Name="lvl10TS_01_81" Color="0,0,0,0"/>
-    <ObjectPoint Id="3240" Position="17.2766,97.9746,0" Scale="1,1,1" Type="Normal" Name="lvl10TS_01_82" Color="0,0,0,0"/>
-    <ObjectPoint Id="3241" Position="11.3105,95.0871,0" Scale="1,1,1" Type="Normal" Name="lvl10TS_01_83" Color="0,0,0,0"/>
     <ObjectPoint Id="3242" Position="17.2192,99.028,0" Scale="1,1,1" Type="Normal" Name="lvl10TS_01_84" Color="0,0,0,0">
         <Flag Index="PointHidden" Value="1"/>
     </ObjectPoint>
@@ -12091,7 +12071,7 @@
     <ObjectPoint Id="3651" Position="14.037,111.0356,0" Scale="1,1,1" Type="Normal" Name="lvl10TS_05_105" Color="0,0,0,0">
         <Flag Index="PointHidden" Value="1"/>
     </ObjectPoint>
-    <ObjectPoint Id="3652" Position="8.916,112.1462,0" Scale="1,1,1" Type="Normal" Name="Point 1335" Color="0,0,0,0"/>
+    <ObjectPoint Id="3652" Position="8.916,112.1462,0" Scale="1,1,1" Type="Normal" Name="lvl10_bonus1" Color="0,0,0,0"/>
     <ObjectPoint Id="3654" Position="12.92,33,0" Scale="1,1,1" Type="Normal" Name="Point 2117" Color="0,0,0,0"/>
     <ObjectPoint Id="3655" Position="15.0798,33,0" Scale="1,1,1" Type="Normal" Name="Point 2118" Color="0,0,0,0"/>
     <ObjectPoint Id="3656" Position="12.92,35,0" Scale="1,1,1" Type="Normal" Name="Point 2119" Color="0,0,0,0"/>
@@ -12668,28 +12648,28 @@
         <Flag Index="PointHidden" Value="1"/>
     </ObjectPoint>
     <ObjectPoint Id="4083" Position="11.768,98.3947,0" Scale="1,1,1" Type="Normal" Name="Point 1442" Color="0,0,0,0"/>
-    <ObjectPoint Id="4084" Position="36.9067,114.6523,0" Scale="1,1,1" Type="Normal" Name="lvl10P2_1" Color="0,0,0,0"/>
-    <ObjectPoint Id="4085" Position="35.4304,115.8,0" Scale="1,1,1" Type="Normal" Name="lvl10P2_2" Color="0,0,0,0"/>
+    <ObjectPoint Id="4084" Position="7.0085,104.7968,0" Scale="1,1,1" Type="Normal" Name="lvl10P2_1" Color="0,0,0,0"/>
+    <ObjectPoint Id="4085" Position="6.4257,102.663,0" Scale="1,1,1" Type="Normal" Name="lvl10P2_2" Color="0,0,0,0"/>
     <ObjectPoint Id="4086" Position="16.428,98.5776,0" Scale="1,1,1" Type="Normal" Name="Point 1445" Color="0,0,0,0"/>
     <ObjectPoint Id="4087" Position="11.8615,96.1601,0" Scale="1,1,1" Type="Normal" Name="Point 1446" Color="0,0,0,0"/>
-    <ObjectPoint Id="4088" Position="33.7478,116.9748,0" Scale="1,1,1" Type="Normal" Name="lvl10P2_3" Color="0,0,0,0"/>
-    <ObjectPoint Id="4089" Position="32.1867,117.7392,0" Scale="1,1,1" Type="Normal" Name="lvl10P2_4" Color="0,0,0,0"/>
+    <ObjectPoint Id="4088" Position="5.9475,100.3662,0" Scale="1,1,1" Type="Normal" Name="lvl10P2_3" Color="0,0,0,0"/>
+    <ObjectPoint Id="4089" Position="5.3234,98.0412,0" Scale="1,1,1" Type="Normal" Name="lvl10P2_4" Color="0,0,0,0"/>
     <ObjectPoint Id="4090" Position="16.5214,96.343,0" Scale="1,1,1" Type="Normal" Name="Point 1449" Color="0,0,0,0"/>
     <ObjectPoint Id="4091" Position="12.1074,100.91,0" Scale="1,1,1" Type="Normal" Name="Point 1438" Color="0,0,0,0"/>
-    <ObjectPoint Id="4092" Position="30.4614,117.9548,0" Scale="1,1,1" Type="Normal" Name="lvl10P2_5" Color="0,0,0,0"/>
-    <ObjectPoint Id="4093" Position="28.539,117.3906,0" Scale="1,1,1" Type="Normal" Name="lvl10P2_6" Color="0,0,0,0"/>
+    <ObjectPoint Id="4092" Position="5.3698,96.21,0" Scale="1,1,1" Type="Normal" Name="lvl10P2_5" Color="0,0,0,0"/>
+    <ObjectPoint Id="4093" Position="5.0312,94.8444,0" Scale="1,1,1" Type="Normal" Name="lvl10P2_6" Color="0,0,0,0"/>
     <ObjectPoint Id="4094" Position="16.7673,101.0927,0" Scale="1,1,1" Type="Normal" Name="Point 1441" Color="0,0,0,0"/>
     <ObjectPoint Id="4095" Position="12.322,94.2182,0" Scale="1,1,1" Type="Normal" Name="Point 1450" Color="0,0,0,0"/>
-    <ObjectPoint Id="4096" Position="24.8303,116.2473,0" Scale="1,1,1" Type="Normal" Name="lvl10P2_7" Color="0,0,0,0"/>
-    <ObjectPoint Id="4097" Position="23.265,116.253,0" Scale="1,1,1" Type="Normal" Name="lvl10P2_8" Color="0,0,0,0"/>
+    <ObjectPoint Id="4096" Position="5.319,93.3154,0" Scale="1,1,1" Type="Normal" Name="lvl10P2_7" Color="0,0,0,0"/>
+    <ObjectPoint Id="4097" Position="5.519,91.1342,0" Scale="1,1,1" Type="Normal" Name="lvl10P2_8" Color="0,0,0,0"/>
     <ObjectPoint Id="4098" Position="16.982,94.4011,0" Scale="1,1,1" Type="Normal" Name="Point 1453" Color="0,0,0,0"/>
     <ObjectPoint Id="4099" Position="13.309,103.709,0" Scale="1,1,1" Type="Normal" Name="Point 1454" Color="0,0,0,0"/>
-    <ObjectPoint Id="4100" Position="22.0178,116.941,0" Scale="1,1,1" Type="Normal" Name="lvl10P2_9" Color="0,0,0,0"/>
-    <ObjectPoint Id="4101" Position="35.3767,114.183,0" Scale="1,1,1" Type="Normal" Name="lvl10P3_1" Color="0,0,0,0"/>
+    <ObjectPoint Id="4100" Position="5.8117,89.1115,0" Scale="1,1,1" Type="Normal" Name="lvl10P2_9" Color="0,0,0,0"/>
+    <ObjectPoint Id="4101" Position="9.428,104.6025,0" Scale="1,1,1" Type="Normal" Name="lvl10P3_1" Color="0,0,0,0"/>
     <ObjectPoint Id="4102" Position="17.969,103.8918,0" Scale="1,1,1" Type="Normal" Name="Point 1457" Color="0,0,0,0"/>
     <ObjectPoint Id="4103" Position="12.7395,92.9072,0" Scale="1,1,1" Type="Normal" Name="Point 1458" Color="0,0,0,0"/>
-    <ObjectPoint Id="4104" Position="33.9294,115.2531,0" Scale="1,1,1" Type="Normal" Name="lvl10P3_2" Color="0,0,0,0"/>
-    <ObjectPoint Id="4105" Position="32.433,116.25,0" Scale="1,1,1" Type="Normal" Name="lvl10P3_3" Color="0,0,0,0"/>
+    <ObjectPoint Id="4104" Position="8.5866,102.0222,0" Scale="1,1,1" Type="Normal" Name="lvl10P3_2" Color="0,0,0,0"/>
+    <ObjectPoint Id="4105" Position="7.922,98.7841,0" Scale="1,1,1" Type="Normal" Name="lvl10P3_3" Color="0,0,0,0"/>
     <ObjectPoint Id="4106" Position="17.3994,93.09,0" Scale="1,1,1" Type="Normal" Name="Point 1461" Color="0,0,0,0"/>
     <ObjectPoint Id="4108" Position="22.5598,90.1108,0" Scale="1,1,1" Type="Normal" Name="Point 1430" Color="0,0,0,0"/>
     <ObjectPoint Id="4109" Position="20.2814,82.187,0" Scale="1,1,1" Type="Normal" Name="Point 1431" Color="0,0,0,0"/>
@@ -12705,26 +12685,19 @@
     <ObjectPoint Id="4119" Position="8.2431,72.0244,0" Scale="1,1,1" Type="Normal" Name="Point 1465" Color="0,0,0,0"/>
     <ObjectPoint Id="4120" Position="17.2092,66.4316,0" Scale="1,1,1" Type="Normal" Name="Point 1466" Color="0,0,0,0"/>
     <ObjectPoint Id="4121" Position="12.1464,60.8364,0" Scale="1,1,1" Type="Normal" Name="Point 1467" Color="0,0,0,0"/>
-    <ObjectPoint Id="4122" Position="31.548,116.4782,0" Scale="1,1,1" Type="Normal" Name="lvl10P3_4" Color="0,0,0,0"/>
-    <ObjectPoint Id="4123" Position="30.038,116.5881,0" Scale="1,1,1" Type="Normal" Name="lvl10P3_5" Color="0,0,0,0"/>
-    <ObjectPoint Id="4124" Position="28.7873,115.983,0" Scale="1,1,1" Type="Normal" Name="lvl10P3_6" Color="0,0,0,0"/>
-    <ObjectPoint Id="4125" Position="27.1726,115.3977,0" Scale="1,1,1" Type="Normal" Name="lvl10P3_7" Color="0,0,0,0"/>
-    <ObjectPoint Id="4126" Position="24.7231,114.9401,0" Scale="1,1,1" Type="Normal" Name="lvl10P3_8" Color="0,0,0,0"/>
-    <ObjectPoint Id="4127" Position="22.6364,115.0871,0" Scale="1,1,1" Type="Normal" Name="lvl10P3_9" Color="0,0,0,0"/>
-    <ObjectPoint Id="4128" Position="20.992,116.0202,0" Scale="1,1,1" Type="Normal" Name="lvl10P3_10" Color="0,0,0,0"/>
-    <ObjectPoint Id="4129" Position="36.482,117.4165,0" Scale="1,1,1" Type="Normal" Name="Point 1439" Color="0,0,0,0"/>
-    <ObjectPoint Id="4130" Position="17.8046,121.5085,0" Scale="1,1,1" Type="Normal" Name="Point 1440" Color="0,0,0,0"/>
-    <ObjectPoint Id="4131" Position="16.0266,120.6066,0" Scale="1,1,1" Type="Normal" Name="Point 1443" Color="0,0,0,0"/>
-    <ObjectPoint Id="4132" Position="15.7407,122.6845,0" Scale="1,1,1" Type="Normal" Name="Point 1444" Color="0,0,0,0"/>
-    <ObjectPoint Id="4133" Position="14.272,120.6767,0" Scale="1,1,1" Type="Normal" Name="Point 1447" Color="0,0,0,0"/>
-    <ObjectPoint Id="4134" Position="12.1386,122.3464,0" Scale="1,1,1" Type="Normal" Name="Point 1448" Color="0,0,0,0"/>
-    <ObjectPoint Id="4135" Position="12.1428,119.5227,0" Scale="1,1,1" Type="Normal" Name="Point 1451" Color="0,0,0,0"/>
-    <ObjectPoint Id="4136" Position="9.4758,119.4965,0" Scale="1,1,1" Type="Normal" Name="Point 1452" Color="0,0,0,0"/>
+    <ObjectPoint Id="4122" Position="7.7124,96.0102,0" Scale="1,1,1" Type="Normal" Name="lvl10P3_4" Color="0,0,0,0"/>
+    <ObjectPoint Id="4123" Position="8.9045,96.9506,0" Scale="1,1,1" Type="Normal" Name="lvl10P3_5" Color="0,0,0,0"/>
+    <ObjectPoint Id="4124" Position="9.3945,94.539,0" Scale="1,1,1" Type="Normal" Name="lvl10P3_6" Color="0,0,0,0"/>
+    <ObjectPoint Id="4125" Position="7.9135,93.703,0" Scale="1,1,1" Type="Normal" Name="lvl10P3_7" Color="0,0,0,0"/>
+    <ObjectPoint Id="4126" Position="8.41,92.3076,0" Scale="1,1,1" Type="Normal" Name="lvl10P3_8" Color="0,0,0,0"/>
+    <ObjectPoint Id="4127" Position="10.8691,86.515,0" Scale="1,1,1" Type="Normal" Name="lvl10P3_9" Color="0,0,0,0"/>
+    <ObjectPoint Id="4128" Position="6.8437,88.2878,0" Scale="1,1,1" Type="Normal" Name="lvl10P3_10" Color="0,0,0,0"/>
+    <ObjectPoint Id="4129" Position="42.1577,119.0122,0" Scale="1,1,1" Type="Normal" Name="Point 1439" Color="0,0,0,0"/>
     <ObjectPoint Id="4137" Position="25.2802,106.1186,0" Scale="1,1,1" Type="Normal" Name="Point 1455" Color="0,0,0,0"/>
-    <ObjectPoint Id="4138" Position="7.0063,115.0637,0" Scale="1,1,1" Type="Normal" Name="Point 1456" Color="0,0,0,0"/>
-    <ObjectPoint Id="4139" Position="15.0297,115.104,0" Scale="1,1,1" Type="Normal" Name="Point 1459" Color="0,0,0,0"/>
-    <ObjectPoint Id="4140" Position="10.3906,114.501,0" Scale="1,1,1" Type="Normal" Name="Point 1460" Color="0,0,0,0"/>
-    <ObjectPoint Id="4141" Position="11.6054,114.4841,0" Scale="1,1,1" Type="Normal" Name="Point 1468" Color="0,0,0,0"/>
+    <ObjectPoint Id="4138" Position="21.8708,69.0993,0" Scale="1,1,1" Type="Normal" Name="lvl10_mar2" Color="0,0,0,0"/>
+    <ObjectPoint Id="4139" Position="29.8942,69.1396,0" Scale="1,1,1" Type="Normal" Name="lvl10_mar1" Color="0,0,0,0"/>
+    <ObjectPoint Id="4140" Position="25.2551,68.5366,0" Scale="1,1,1" Type="Normal" Name="lvl10_mar2_t" Color="0,0,0,0"/>
+    <ObjectPoint Id="4141" Position="26.47,68.5197,0" Scale="1,1,1" Type="Normal" Name="lvl10_mar1_t" Color="0,0,0,0"/>
     <ObjectPoint Id="4142" Position="20.9467,112.7546,0" Scale="1,1,1" Type="Normal" Name="Point 1469" Color="0,0,0,0"/>
     <ObjectPoint Id="4143" Position="20.6154,105.0556,0" Scale="1,1,1" Type="Normal" Name="Point 1470" Color="0,0,0,0"/>
     <ObjectPoint Id="4144" Position="16.488,109.8574,0" Scale="1,1,1" Type="Normal" Name="Point 1471" Color="0,0,0,0"/>
@@ -14009,8 +13982,8 @@
     </ObjectPoint>
     <ObjectPoint Id="6068" Position="175.5,243.5,0" Scale="1,1,1" Type="Normal" Name="Point 1908" Color="0,0,0,0"/>
     <ObjectPoint Id="6074" Position="109.4355,62.968,0" Scale="1,1,1" Type="Normal" Name="Point 1909" Color="0,0,0,0"/>
-    <ObjectPoint Id="6075" Position="19.3833,119.299,0" Scale="1,1,1" Type="Normal" Name="lvl10P2_10" Color="0,0,0,0"/>
-    <ObjectPoint Id="6076" Position="17.1713,119.6843,0" Scale="1,1,1" Type="Normal" Name="lvl10P3_11" Color="0,0,0,0"/>
+    <ObjectPoint Id="6075" Position="5.4711,105.6315,0" Scale="1,1,1" Type="Normal" Name="lvl10P2_10" Color="0,0,0,0"/>
+    <ObjectPoint Id="6076" Position="9.7673,98.6354,0" Scale="1,1,1" Type="Normal" Name="lvl10P3_11" Color="0,0,0,0"/>
     <ObjectPoint Id="6077" Position="224.4675,44.4313,0" Scale="1,1,1" Type="Normal" Name="lvl0_p1_1" Color="0,0,0,0"/>
     <ObjectPoint Id="6078" Position="224.5212,44.7875,0" Scale="1,1,1" Type="Normal" Name="lvl0_p1_2" Color="0,0,0,0"/>
     <ObjectPoint Id="6079" Position="224.5422,45.0903,0" Scale="1,1,1" Type="Normal" Name="lvl0_p1_3" Color="0,0,0,0"/>

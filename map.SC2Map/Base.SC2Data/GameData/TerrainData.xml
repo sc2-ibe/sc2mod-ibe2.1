@@ -11,6 +11,7 @@
     <CTerrain id="ZhakulDasEx1">
         <BlendTextures index="2" value="AiurDirt"/>
         <BlendTextures index="3" value="ShakurasSandDark"/>
+        <BlendTextures index="7" value="IceWorld6"/>
         <CliffSets index="0" value="IceWorldCliff1"/>
         <CliffSets value="ZhakulDasEx1Cliff0"/>
         <CliffSets value="IceWorldCliff0"/>

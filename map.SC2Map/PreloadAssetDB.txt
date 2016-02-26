@@ -766,6 +766,9 @@ Actor=Rain,TerrainMgr,Thunder,Wind,WinterWind,WinterWind2
 id=IceBaneLeveling
 asset=Assets\Textures\btn-missing-kaeo.dds
 Actor=Rain,TerrainMgr,Thunder,Wind,WinterWind,WinterWind2
+id=InFlight
+asset=Assets\Textures\btn-missing-kaeo.dds
+Actor=Rain,TerrainMgr,Thunder,Wind,WinterWind,WinterWind2
 id=PowerBoostLevel1
 asset=Assets\Textures\btn-ability-zerg-rapidregeneration.dds
 Actor=Rain,TerrainMgr,Thunder,Wind,WinterWind,WinterWind2
@@ -782,7 +785,7 @@ id=switchSlabPutUpInit
 asset=Assets\Textures\btn-missing-kaeo.dds
 Actor=Rain,TerrainMgr,Thunder,Wind,WinterWind,WinterWind2
 Effect=slabSwitchPutUpInstantly
-id=InFlight
+id=ShadeTimeout
 asset=Assets\Textures\btn-missing-kaeo.dds
 Actor=Rain,TerrainMgr,Thunder,Wind,WinterWind,WinterWind2
 
@@ -1183,7 +1186,7 @@ Actor=Rain,TerrainMgr,Thunder,Wind,WinterWind,WinterWind2
 Light=ZhakulDas
 Model=BelShirSkyBox
 Soundtrack=Ambience_ZhakulDas
-TerrainTex=AiurDirt,ShakurasSandDark,ZhakulDasBricks,ZhakulDasDirtCracked,ZhakulDasGrass,ZhakulDasLightRock,ZhakulDasMercuryCracks,ZhakulDasTiles
+TerrainTex=AiurDirt,IceWorld6,ShakurasSandDark,ZhakulDasDirtCracked,ZhakulDasGrass,ZhakulDasLightRock,ZhakulDasMercuryCracks,ZhakulDasTiles
 
 [TerrainTex]
 id=ShakurasSandDark

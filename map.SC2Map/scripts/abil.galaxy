@@ -33,6 +33,10 @@ bool ab_onAbilityShade(bool testConds, bool runActions) {
     }
     UnitSetHeight(UnitLastCreated(), UnitGetHeight(gv_slideHeroes[lv_n]), 0.0625);
     UnitIssueOrder(UnitLastCreated(), Order(AbilityCommand("ShadeSelfKill", 0)), c_orderQueueReplace);
+    ActorSend(
+        ActorFromScope(ActorScopeFromUnit(UnitLastCreated()), "::Main"),
+        gf_ReturnSetTintColourMessageForPlayerColour(lv_n)
+    );
     // UnitSetCustomValue(UnitLastCreated(), UNIT_CUSTOM_SHADE_ANGLE, UnitGetFacing(gv_slideFacings[UnitGetOwner(EventUnit())]));
     gv_slideShades[UnitGetOwner(EventUnit())] = UnitLastCreated();
 
@@ -54,6 +58,9 @@ bool ab_onAbilityShade(bool testConds, bool runActions) {
     gv_shadeSnapshot[lv_n].lv_facing = UnitGetFacing(gv_slideHeroes[lv_n]);
     gv_shadeSnapshot[lv_n].lv_slideFacing = UnitGetFacing(gv_slideFacings[lv_n]);
 
+    UnitBehaviorAdd(EventUnit(), "ShadeTimeout", EventUnit(), 1);
+    // UnitBehaviorAdd(UnitLastCreated(), "ShadeTimeout", UnitLastCreated(), 1);
+
     return true;
 }
 
@@ -70,12 +77,26 @@ bool ab_onAbilityShadeUse(bool testConds, bool runActions) {
     fixed fakeFacing;
     int lv_n;
 
+    lv_n = UnitGetOwner(EventUnit());
+
     // ab_shadeRemove(gv_slideShades[UnitGetOwner(EventUnit())]);
     fakeFacing = UnitGetFacing(gv_slideShades[UnitGetOwner(EventUnit())]);
-    lv_n = UnitGetOwner(EventUnit());
+    
+    UnitIssueOrder(gv_slideShades[lv_n], Order(AbilityCommand("stop", 0)), c_orderQueueReplace);
 
     UnitIssueOrder(gv_slideHeroes[lv_n], Order(AbilityCommand("stop", 0)), c_orderQueueReplace);
     UnitIssueOrder(gv_slideFacings[lv_n], Order(AbilityCommand("stop", 0)), c_orderQueueReplace);
+
+    libNtve_gf_MakeUnitUncommandable(gv_slideHeroes[lv_n], true);
+    libNtve_gf_ShowHideUnit(gv_slideHeroes[lv_n], false);
+    libNtve_gf_MakeUnitInvulnerable(gv_slideHeroes[lv_n], true);
+    ActorSend(
+        ActorFromScope(ActorScopeFromUnit(gv_slideShades[lv_n]), "::Main"),
+        // gf_ReturnSetTintColourMessageForPlayerColour(lv_n) + " " + FixedToString(5 * 0.0625, 4)
+        "SetOpacity 1.0 " + FixedToString(5 * 0.0625, 4)
+    );
+    Wait(6 * 0.0625, c_timeGame);
+    UnitBehaviorRemove(gv_slideHeroes[lv_n], "ShadeTimeout", 1);
     
     if (DistanceBetweenPoints(UnitGetPosition(gv_slideHeroes[lv_n]), gv_shadeSnapshot[lv_n].lv_pos) >= 5.0) {
         UnitSetPosition(gv_slideHeroes[lv_n], gv_shadeSnapshot[lv_n].lv_pos, false);
@@ -107,6 +128,10 @@ bool ab_onAbilityShadeUse(bool testConds, bool runActions) {
     // }
 
     UnitSetFacing(EventUnit(), fakeFacing, 0.0);
+
+    libNtve_gf_MakeUnitUncommandable(gv_slideHeroes[lv_n], false);
+    libNtve_gf_ShowHideUnit(gv_slideHeroes[lv_n], true);
+    libNtve_gf_MakeUnitInvulnerable(gv_slideHeroes[lv_n], false);
 
     SoundPlayAtPoint(SoundLink("PortalWarpOneWayArrive", -1), PlayerGroupAll(), UnitGetPosition(EventUnit()), 0.3, 170.0, 0.0);
     libNtve_gf_CreateActorAtPoint("ShadeImpact", UnitGetPosition(EventUnit()));
