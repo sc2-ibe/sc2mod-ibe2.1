@@ -1,14 +1,3 @@
-*.sublime-project
-*.sublime-workspace
 TODO
-# added by GitSavvy
 /TextureMap.png
-
-# added by GitSavvy
 /generate-texture-map.py
-
-# added by GitSavvy
-/map.SC2Map/CellAttribute_Pgr
-
-# added by GitSavvy
-/map.SC2Map/CellAttribute_Pnp
