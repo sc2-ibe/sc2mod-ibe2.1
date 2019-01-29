@@ -1,0 +1,126 @@
+const int IBE_STAT_ABIL_MAX = 8;
+
+const int IBE_STAT_PROFILE_ABIL_BOOST = 0;
+const int IBE_STAT_PROFILE_ABIL_CREEP = 1;
+const int IBE_STAT_PROFILE_ABIL_THROW_ESSENCE = 2;
+const int IBE_STAT_PROFILE_ABIL_ART = 3;
+const int IBE_STAT_PROFILE_ABIL_SHADE_CREATE = 4;
+const int IBE_STAT_PROFILE_ABIL_SHADE_USE = 5;
+const int IBE_STAT_PROFILE_ABIL_THROW_ESSENCE_REVIVE = 6;
+const int IBE_STAT_PROFILE_ABIL_ART_REVIVE = 7;
+
+const int IBE_STAT_CHALLENGE_COMPLETED_MAX = gv__MAX_PLAYERS;
+const int IBE_STAT_CHALLENGE_POWERUP_MAX = 8;
+const int IBE_STAT_CHALLENGE_BUTTON_MAX = 8;
+
+struct ibe_stat_gresult_player_t {
+    bool exists;
+    bool left;
+    int level;
+    int deaths;
+    int revives;
+    int[IBE_STAT_ABIL_MAX] abilities_used;
+};
+
+struct ibe_stat_gresult_chal_t {
+    int[IBE_STAT_CHALLENGE_COMPLETED_MAX] completed_by;
+    fixed time;
+    int[IBE_STAT_CHALLENGE_BUTTON_MAX] buttons_by;
+    int[IBE_STAT_CHALLENGE_POWERUP_MAX] powerups_by;
+};
+
+struct ibe_stat_gresult_t {
+    int game_version;
+    int gm_code;
+    fixed escape_time;
+    ibe_stat_gresult_player_t[gv__MAX_PLAYERS + 1] players;
+    ibe_stat_gresult_chal_t[MAX_LEVELS + 1] challenges;
+};
+
+// 
+
+ibe_stat_gresult_t ibe_stat_gresult_current;
+
+// 
+// 
+// 
+
+// static bool has_completed_challenge(structref<ibe_stat_gresult_chal_t> gr_chal)
+// {
+//     int i;
+    
+//     for (i = 0; i <= 10; i += 1) {
+//         if (gr_chal.completed_by)
+//     }
+
+//     return false;
+// }
+
+
+static void repexport_gresult(structref<ibe_stat_gresult_t> gresult)
+{
+    int i;
+    int l;
+    bool escaped;
+
+    repx_push_int16(2);
+    // TODO:
+    repx_push_int16(gresult.game_version);
+    // TODO:
+    repx_push_int16(gresult.gm_code);
+    // TODO:
+    repx_push_fixed32(gresult.escape_time);
+    repx_push_int8(lv_getTotalCount()); // should be completed challenges
+    repx_push_int8(lv_getTotalCount());
+
+    for (i = 1; i <= gv__MAX_PLAYERS; i += 1) {
+        repx_push_bool(gresult.players[i].exists);
+        if (!gresult.players[i].exists) { continue; }
+        
+        // TODO:
+        repx_push_bool(gresult.players[i].left);
+        // TODO:
+        repx_push_int8(gresult.players[i].level);
+        // TODO:
+        repx_push_int16(gresult.players[i].deaths);
+        // TODO:
+        repx_push_int16(gresult.players[i].revives);
+        
+        // TODO:
+        for (l = 0; l < IBE_STAT_ABIL_MAX; l += 1) {
+            repx_push_int16(gresult.players[i].abilities_used[l]);
+        }
+    }
+    
+    for (i = 1; i <= MAX_LEVELS; i += 1) {
+        if (!lv_info[i].exists) { continue; }
+        for (l = 0; l < IBE_STAT_CHALLENGE_COMPLETED_MAX; l += 1) {
+            repx_push_int8(gresult.challenges[i].completed_by[l]);
+        }
+        if (!gresult.challenges[i].completed_by[0]) { continue; }
+        
+        // TODO:
+        repx_push_fixed32(gresult.challenges[i].time);
+        // TODO:
+        repx_push_int8(lv_completion_order[i]);
+
+        // TODO:
+        for (l = 0; l < IBE_STAT_CHALLENGE_BUTTON_MAX; l += 1) {
+            repx_push_int8(gresult.challenges[i].buttons_by[l]);
+        }
+
+        // TODO:
+        for (l = 0; l < IBE_STAT_CHALLENGE_POWERUP_MAX; l += 1) {
+            repx_push_int8(gresult.challenges[i].powerups_by[l]);
+        }
+    }
+
+    repx_flush();
+
+    if (gresult.escape_time > 0.0) {
+        for (i = 1; i <= gv__MAX_PLAYERS; i += 1) {
+            if (PlayerStatus(i) != c_playerStatusActive) { continue; }
+            PlayerScoreValueSetFromInt(1, "FoodCappedTime", TruncI(gresult.escape_time));
+        }
+    }
+}

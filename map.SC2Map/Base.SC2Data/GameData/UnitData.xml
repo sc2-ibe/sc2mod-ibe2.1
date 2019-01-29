@@ -11,6 +11,9 @@
     <CUnit id="CarrionBug">
         <FlagArray index="Unselectable" value="1"/>
         <FlagArray index="Untargetable" value="1"/>
+        <Collide index="Ground" value="0"/>
+        <Collide index="ForceField" value="0"/>
+        <Collide index="Locust" value="0"/>
         <Speed value="2.8007"/>
     </CUnit>
     <CUnit id="DarkTemplarNoAttack">
@@ -1089,6 +1092,7 @@
         <FlagArray index="Untargetable" value="1"/>
         <Collide index="Ground" value="0"/>
         <Collide index="ForceField" value="0"/>
+        <Collide index="Locust" value="0"/>
         <Speed value="3.5"/>
         <Radius value="0.6875"/>
         <SeparationRadius value="0.3125"/>
@@ -1102,6 +1106,7 @@
         <FlagArray index="Untargetable" value="1"/>
         <Collide index="Ground" value="0"/>
         <Collide index="ForceField" value="0"/>
+        <Collide index="Locust" value="0"/>
         <Radius value="0.75"/>
         <MinimapRadius value="0.75"/>
     </CUnit>
@@ -1112,6 +1117,7 @@
         <FlagArray index="Untargetable" value="1"/>
         <Collide index="Ground" value="0"/>
         <Collide index="ForceField" value="0"/>
+        <Collide index="Locust" value="0"/>
         <Speed value="2"/>
         <Radius value="0.3125"/>
         <SeparationRadius value="0.3125"/>
@@ -1181,6 +1187,8 @@
         </CardLayouts>
         <Radius value="0.625"/>
         <MinimapRadius value="0.625"/>
+        <Collide index="Ground" value="0"/>
+        <Collide index="ForceField" value="0"/>
     </CUnit>
     <CUnit id="YetiMomma">
         <FlagArray index="Unselectable" value="1"/>
@@ -1191,6 +1199,8 @@
         <AbilArray index="3" removed="1"/>
         <Radius value="0.875"/>
         <MinimapRadius value="0.875"/>
+        <Collide index="Ground" value="0"/>
+        <Collide index="ForceField" value="0"/>
     </CUnit>
     <CUnit id="catapult1" parent="Shape">
         <ReviveType value="ShapeTorus"/>
@@ -1630,6 +1640,7 @@
         <Speed value="2.8007"/>
         <Collide index="Ground" value="0"/>
         <Collide index="ForceField" value="0"/>
+        <Collide index="Locust" value="0"/>
     </CUnit>
     <CUnit id="KarakFemale2" parent="Critter">
         <Description value="Button/Tooltip/CritterKarakFemale2"/>
@@ -1639,6 +1650,7 @@
         <FlagArray index="Untargetable" value="1"/>
         <Collide index="Ground" value="0"/>
         <Collide index="ForceField" value="0"/>
+        <Collide index="Locust" value="0"/>
         <Speed value="2.8007"/>
         <Radius value="0.125"/>
     </CUnit>
@@ -1646,6 +1658,8 @@
         <FlagArray index="Unclickable" value="1"/>
         <FlagArray index="Unselectable" value="1"/>
         <FlagArray index="Untargetable" value="1"/>
+        <Collide index="ForceField" value="0"/>
+        <Collide index="Locust" value="0"/>
         <Speed value="3.8007"/>
         <Radius value="0.5625"/>
     </CUnit>
@@ -1655,6 +1669,7 @@
         <FlagArray index="Untargetable" value="1"/>
         <Collide index="Ground" value="0"/>
         <Collide index="ForceField" value="0"/>
+        <Collide index="Locust" value="0"/>
         <MinimapRadius value="0.375"/>
     </CUnit>
     <CUnit id="MetalGateStraightHorizontal">
@@ -1734,6 +1749,7 @@
         <FlagArray index="TurnBeforeMove" value="1"/>
         <Collide index="TinyCritter" value="0"/>
         <Collide index="ForceField" value="0"/>
+        <Collide index="Locust" value="0"/>
         <Speed value="3.5"/>
         <AbilArray index="1" Link="RedstoneLavaCritterBurrow"/>
         <AbilArray index="2" Link="move"/>
@@ -1748,6 +1764,7 @@
         <Radius value="0.625"/>
         <Collide index="Ground" value="0"/>
         <Collide index="ForceField" value="0"/>
+        <Collide index="Locust" value="0"/>
         <Fidget>
             <ChanceArray index="Anim" value="0"/>
             <ChanceArray index="Idle" value="0"/>
@@ -1817,6 +1834,7 @@
         <FlagArray index="Untargetable" value="1"/>
         <Collide index="Ground" value="0"/>
         <Collide index="ForceField" value="0"/>
+        <Collide index="Locust" value="0"/>
     </CUnit>
     <CUnit id="UrsadakCalfSmall" parent="Critter">
         <Description value="Button/Tooltip/CritterUrsadakCalfSmall"/>
@@ -1826,6 +1844,7 @@
         <FlagArray index="Untargetable" value="1"/>
         <Collide index="Ground" value="0"/>
         <Collide index="ForceField" value="0"/>
+        <Collide index="Locust" value="0"/>
         <Speed value="2.5"/>
         <Radius value="0.4375"/>
         <SeparationRadius value="0.4375"/>
@@ -1841,6 +1860,7 @@
         <FlagArray index="Untargetable" value="1"/>
         <Collide index="Ground" value="0"/>
         <Collide index="ForceField" value="0"/>
+        <Collide index="Locust" value="0"/>
         <Speed value="2.5"/>
         <Radius value="0.4375"/>
         <SeparationRadius value="0.4375"/>
@@ -1857,6 +1877,7 @@
         <Radius value="0.8125"/>
         <Collide index="Ground" value="0"/>
         <Collide index="ForceField" value="0"/>
+        <Collide index="Locust" value="0"/>
         <MinimapRadius value="0.8125"/>
     </CUnit>
     <CUnit id="UrsadakMaleExotic">
@@ -1867,6 +1888,7 @@
         <Speed value="2.75"/>
         <Collide index="Ground" value="0"/>
         <Collide index="ForceField" value="0"/>
+        <Collide index="Locust" value="0"/>
         <MinimapRadius value="0.8125"/>
     </CUnit>
     <CUnit id="XelNagaTower">
@@ -1912,6 +1934,7 @@
         <FlagArray index="Untargetable" value="1"/>
         <Collide index="Ground" value="0"/>
         <Collide index="ForceField" value="0"/>
+        <Collide index="Locust" value="0"/>
         <Mover value="Fly"/>
         <Speed value="2.5"/>
         <Radius value="0.5"/>

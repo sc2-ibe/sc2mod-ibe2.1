@@ -121,6 +121,15 @@ DocInfo/PatchNote033= - Shade color will now match color of the player.
 DocInfo/PatchNote034= - Sligtly increased turn ratio on super fast ice.
 DocInfo/PatchNote035= - Super fast ice texture has been changed cause of technical reasons.
 DocInfo/PatchNote036= - Another wave of adjustments to the existing maps.
+DocInfo/PatchNote037=- Expert mode enabled.. but most of the maps haven't been really polished in that regards - it was rushed to get it done :)
+DocInfo/PatchNote038=- Enabled more levels from IBE2 with couple tweaks.
+DocInfo/PatchNote039=- Some tweaks to spikes - cutting them should be now more consistent.
+DocInfo/PatchNote040=- Improved shade responsivness.
+DocInfo/PatchNote041=- Fixed creatures bugging out and walking off from their path.
+DocInfo/PatchNote042=
+DocInfo/PatchNote043=Note that this is probably last patch to this little mod. (Excluding eventual bugfixes), but...
+DocInfo/PatchNote044==== Stay tuned - there's totally new Ice Baneling Escape map coming soon! (We should have it released in couple of weeks) ===
+DocInfo/Website=https://discord.gg/cWdtANP
 Effect/Name/Shade=Shade Create Dummy
 LoadingScreen/Help0001=Hint: You can use Ctrl+Shift+F to follow your baneling if you prefer not to have to move your camera. This is especially useful on reverse ice.
 LoadingScreen/Help01=You can use Ctrl+Shift+F to follow your baneling if you prefer not to have to move your camera. This can be especially useful on reverse ice.
