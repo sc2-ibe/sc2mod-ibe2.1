@@ -79,6 +79,10 @@ bool ab_onAbilityShadeUse(bool testConds, bool runActions) {
 
     lv_n = UnitGetOwner(EventUnit());
 
+    if (!UnitIsValid(gv_slideShades[UnitGetOwner(EventUnit())])) {
+        return false;
+    }
+
     // ab_shadeRemove(gv_slideShades[UnitGetOwner(EventUnit())]);
     fakeFacing = UnitGetFacing(gv_slideShades[UnitGetOwner(EventUnit())]);
     
