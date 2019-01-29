@@ -1,6 +1,31 @@
 <?xml version="1.0" encoding="us-ascii"?>
 <Preload>
 <Actor id="SYSTEM_ActorConfig"/>
+<Actor id="BonesYeti" Variations="0,2"/>
+<Actor id="CliffGlacier" Variations="0,1"/>
+<Actor id="CliffGlacierMedium" Variations="0,1,2,3"/>
+<Actor id="CliffGlacierTall" Variations="0,1,2,3"/>
+<Actor id="ElectricConduitPathSmall" Variations="0"/>
+<Actor id="IceBlock"/>
+<Actor id="IceBridge" Variations="0"/>
+<Actor id="IceBridgeBroken" Variations="1,2"/>
+<Actor id="IceCave" Variations="0,1"/>
+<Actor id="IceMiscChunks" Variations="3,4"/>
+<Actor id="IceProtossBaseArch" Variations="1"/>
+<Actor id="IceRockGiant" Variations="0,3,4,5,6,7,8,9,11,12,13,14,15,16,17"/>
+<Actor id="IceRockTower" Variations="0,1,2"/>
+<Actor id="IceShearedRocks" Variations="0,2,5,6,7"/>
+<Actor id="IceShearedRocksLargeRefractive" Variations="0,1,2,3"/>
+<Actor id="IceShearedRocksUpright" Variations="0,1,3,7"/>
+<Actor id="IceSpikedWaves"/>
+<Actor id="IceSpikes" Variations="0,1,2"/>
+<Actor id="IceTower" Variations="0,2"/>
+<Actor id="IceWorldAmbientCrystals" Variations="2"/>
+<Actor id="IceWorldCrackingIce" Variations="1"/>
+<Actor id="IceWorldCurtain" Variations="0"/>
+<Actor id="IceWorldRock" Variations="0,1,2,3,4,5,6,7,8,9"/>
+<Actor id="IceWorldRockLarge" Variations="0,1,2,3,4,5,6,7"/>
+<Actor id="ZerusWaterPlant" Variations="1,7,8"/>
 <Actor id="AgriaCrops" Variations="0"/>
 <Actor id="AgriaDebrisLarge" Variations="0"/>
 <Actor id="AgriaTree" Variations="0,1,2,3,4,5,6,7"/>
@@ -82,31 +107,6 @@
 <Actor id="HavenCurtain" Variations="0,1,2,3"/>
 <Actor id="KorhalBuildingDebris" Variations="0,3"/>
 <Actor id="MarSaraFoliage" Variations="1"/>
-<Actor id="IceWorldCurtain" Variations="0"/>
-<Actor id="ElectricConduitPathSmall" Variations="0"/>
-<Actor id="ZerusWaterPlant" Variations="1,7,8"/>
-<Actor id="IceWorldCrackingIce" Variations="1"/>
-<Actor id="IceRockGiant" Variations="0,3,4,5,6,7,8,9,11,12,13,14,15,16,17"/>
-<Actor id="IceRockTower" Variations="0,1,2"/>
-<Actor id="IceCave" Variations="0,1"/>
-<Actor id="BonesYeti" Variations="0,2"/>
-<Actor id="IceBlock"/>
-<Actor id="IceMiscChunks" Variations="3,4"/>
-<Actor id="IceSpikedWaves"/>
-<Actor id="IceSpikes" Variations="0,1,2"/>
-<Actor id="IceWorldAmbientCrystals" Variations="2"/>
-<Actor id="CliffGlacier" Variations="0,1"/>
-<Actor id="CliffGlacierMedium" Variations="0,1,2,3"/>
-<Actor id="CliffGlacierTall" Variations="0,1,2,3"/>
-<Actor id="IceTower" Variations="0,2"/>
-<Actor id="IceProtossBaseArch" Variations="1"/>
-<Actor id="IceWorldRock" Variations="0,1,2,3,4,5,6,7,8,9"/>
-<Actor id="IceWorldRockLarge" Variations="0,1,2,3,4,5,6,7"/>
-<Actor id="IceShearedRocks" Variations="0,2,5,6,7"/>
-<Actor id="IceShearedRocksLargeRefractive" Variations="0,1,2,3"/>
-<Actor id="IceShearedRocksUpright" Variations="0,1,3,7"/>
-<Actor id="IceBridge" Variations="0"/>
-<Actor id="IceBridgeBroken" Variations="1,2"/>
 <Actor id="InstallationRoof" Variations="7"/>
 <Actor id="ProtossSummoning"/>
 <Actor id="TerrainObjectCharDestructibleFissure"/>

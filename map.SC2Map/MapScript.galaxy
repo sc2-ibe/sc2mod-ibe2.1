@@ -3,7 +3,7 @@ include "Lib197EC33E"
 include "TriggerLibs/SwarmCampaignLib"
 include "TriggerLibs/SwarmCampaignDataHelperLib"
 
-const int TEST_LEVEL = 25;
+const int TEST_LEVEL = 3;
 
 const int SURFACE_NORMAL_ICE = 0;
 const int SURFACE_STRAIGHT_ICE = 1;
@@ -20,7 +20,7 @@ const int SURFACE_LAND = 3; // ,6
 
 include "TextureMap"
 static int mapTextXY(int x, int y) {
-    return StringToInt(StringSub(tMap[y], x + 1, x + 1));
+    return StringToInt(StringSub(tm[y], x + 1, x + 1));
 }
 
 void DbgAtUnit(unit cUnit, string txt) {
@@ -8590,7 +8590,7 @@ bool gt_initGame_Func(bool testConds, bool runActions) {
     TriggerEnable(gt_showPlayerNameWhenReviveCircleClicked, true);
     TriggerEnable(gt_gameLoop, true);
     if (GameIsTestMap(false)) {
-        gv_debugLevel = TEST_LEVEL;
+        //gv_debugLevel = TEST_LEVEL;
     }
     if (gv_debugLevel >= 0) {
         gv_currentLevel = gv_debugLevel;
@@ -15496,6 +15496,9 @@ bool gt_initLevel07_Func(bool testConds, bool runActions) {
         UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(2239)), c_orderQueueReplace);
         gf_CreateGreenZealotAtPoint(PointFromId(2340));
         UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(2339)), c_orderQueueReplace);
+        //adu changes
+        gf_CreateGreenZealotAtPoint(PointFromId(1211112986));
+        UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(449432886)), c_orderQueueReplace);
     }
     else {
         gf_CreateBlueZealotAtPoint(PointFromId(2345));
@@ -15800,7 +15803,7 @@ bool gt_lvl07UfoPatrol01_Func(bool testConds, bool runActions) {
         lv_random = RandomInt(0, 1);
         UnitSetHeight(gv_triggeredLevelUnits[lv_random], 1.0, 0.2);
         if (gf_difficultyIsExtreme()) {
-            Wait(0.8, c_timeGame);
+            Wait(1.5, c_timeGame);
         }
         else {
             Wait(1.8, c_timeGame);
@@ -17739,6 +17742,8 @@ bool gt_initLevel11_Func(bool testConds, bool runActions) {
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(3939)), c_orderQueueReplace);
     libNtve_gf_CreateUnitsWithDefaultFacing(1, "PickupChronoRiftCharge", 0, 0, PointFromId(4203));
     gf_setTriggersOnOrOffLevel11(true);
+    
+    UnitIssueOrder(UnitFromId(4242), Order(AbilityCommand("SecurityGateStraightHorizontalBF2", 0)), c_orderQueueReplace);
     gv_currentLevelExtraPeriodicTrigger = gt_lvl11ExtraPeriodic;
     return true;
 }
@@ -17806,7 +17811,7 @@ bool gt_lvl11SlabDown01_Func(bool testConds, bool runActions) {
         return true;
     }
     lv_gate = UnitFromId(4242);
-    gf_Open_close_gate_with_time_lock(lv_gate, Order(AbilityCommand("SecurityGateStraightHorizontalBFLowered2", 0)), 99999.0);
+    gf_Open_close_gate_with_time_lock(lv_gate, Order(AbilityCommand("SecurityGateStraightHorizontalBFLowered2", 0)), 4.0);
     return true;
 }
 
@@ -17821,10 +17826,9 @@ bool gt_lvl11SlabUp01_Func(bool testConds, bool runActions) {
         return true;
     }
     lv_gate = UnitFromId(4242);
-    // gf_Open_close_gate_with_time_lock(lv_gate, Order(AbilityCommand("SecurityGateStraightHorizontalBF2", 0)), 3.0);
+    gf_Open_close_gate_with_time_lock(lv_gate, Order(AbilityCommand("SecurityGateStraightHorizontalBF2", 0)), 1.0);
     return true;
 }
-
 void gt_lvl11SlabUp01_Init() {
     gt_lvl11SlabUp01 = TriggerCreate("gt_lvl11SlabUp01_Func");
     TriggerEnable(gt_lvl11SlabUp01, false);
@@ -17906,7 +17910,7 @@ bool gt_lvl11HexButtons_Func(bool testConds, bool runActions) {
         return true;
     }
     if (gf_difficultyIsExtreme()) {
-        lv_offset = 1.5;
+        lv_offset = 1.8125;
     }
     else {
         lv_offset = 2.78;
@@ -17939,8 +17943,8 @@ bool gt_lvl11HexButtons_Func(bool testConds, bool runActions) {
             }
             UnitGroupLoopEnd();
             Wait(2.0, c_timeGame);
-            gf_HexTempButton_Active_Deactivate(false, DoodadFromId(3904));
-            gv_statusIntsForLevel[0] = 0;
+            //gf_HexTempButton_Active_Deactivate(false, DoodadFromId(3904));
+            //gv_statusIntsForLevel[0] = 0;
         }
         else {
         }
@@ -17972,8 +17976,8 @@ bool gt_lvl11HexButtons_Func(bool testConds, bool runActions) {
             }
             UnitGroupLoopEnd();
             Wait(2.0, c_timeGame);
-            gf_HexTempButton_Active_Deactivate(false, DoodadFromId(3905));
-            gv_statusIntsForLevel[1] = 0;
+            //gf_HexTempButton_Active_Deactivate(false, DoodadFromId(3905));
+            //gv_statusIntsForLevel[1] = 0;
         }
         else {
         }
