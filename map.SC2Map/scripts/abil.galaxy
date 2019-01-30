@@ -6,6 +6,7 @@ void ab_init() {
 }
 
 void ab_shadeRemove(unit shadeUnit) {
+    UnitBehaviorRemove(gv_slideHeroes[UnitGetOwner(shadeUnit)], "ShadeTimeout", 1);
     UnitAbilityShow(gv_slideHeroes[UnitGetOwner(shadeUnit)], "ShadeUse", false);
     UnitAbilityShow(gv_slideHeroes[UnitGetOwner(shadeUnit)], "Shade", true);
     UnitRemove(shadeUnit);
@@ -106,8 +107,8 @@ bool ab_onAbilityShadeUse(bool testConds, bool runActions) {
         // gf_ReturnSetTintColourMessageForPlayerColour(lv_n) + " " + FixedToString(5 * 0.0625, 4)
         "SetOpacity 1.0 " + FixedToString(3 * 0.0625, 4)
     );
-    Wait(3 * 0.0625, c_timeGame);
     UnitBehaviorRemove(gv_slideHeroes[lv_n], "ShadeTimeout", 1);
+    Wait(3 * 0.0625, c_timeGame);
     
     if (DistanceBetweenPoints(UnitGetPosition(gv_slideHeroes[lv_n]), gv_shadeSnapshot[lv_n].lv_pos) >= 5.0) {
         UnitSetPosition(gv_slideHeroes[lv_n], gv_shadeSnapshot[lv_n].lv_pos, false);

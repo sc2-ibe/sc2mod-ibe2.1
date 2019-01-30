@@ -96,7 +96,7 @@ const bool gv_DEBUG_ON = false;
 const int gv_MAJOR_VERSION = 1;
 const int gv_MINOR_VERSION = 8;
 const int gv_totalNumOfLevels = 27;
-const int gv_bankVersionCurrent = 2005;
+const int gv_bankVersionCurrent = 2006;
 const bool gv_useSignature = true;
 const int gv_MAX_GRID_ROWS_COLUMNS = 15;
 const int gv_statsDialogNumOfColumns = 8;
@@ -2089,7 +2089,7 @@ void gf_getStatsFromBanks(string lp_bankName) {
         else {
         }
         lv_bankVer = BankValueGetAsInt(lv_readBank, "1", "ver");
-        if ((BankVerify(lv_readBank) == true) && (lv_bankVer >= 2005)) {
+        if ((BankVerify(lv_readBank) == true) && (lv_bankVer >= 2006)) {
             gv_playerStatsPersistent[lv_n].lv_revives = BankValueGetAsInt(lv_readBank, "1", "rs");
             gv_playerStatsPersistent[lv_n].lv_deaths = BankValueGetAsInt(lv_readBank, "1", "ds");
             gv_playerStatsPersistent[lv_n].lv_bonus_levelups = BankValueGetAsInt(lv_readBank, "1", "lu");
@@ -5239,7 +5239,7 @@ void gf_backInTime(int lp_player) {
     gv_forceInFlightStatusOfBackInTimeFrameToFalse[lv_n] = false;
 }
 
-bool[gv__MAX_PLAYERS] spike_ticks;
+bool[gv__MAX_PLAYERS+1] spike_ticks;
 
 void gf_hostileKill() {
     playergroup autoC18ABC06_g;

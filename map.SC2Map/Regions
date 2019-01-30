@@ -7407,10 +7407,6 @@
             <center value="145.479,16.6601"/>
             <radius value="0.3337"/>
         </shape>
-        <shape type="circle">
-            <center value="127.5,31"/>
-            <radius value="0.865"/>
-        </shape>
     </region>
     <region id="528">
         <name value="lvl24PLand04"/>
