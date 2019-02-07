@@ -17,11 +17,13 @@
         <EditorCategories value="AbilityorEffectType:Units"/>
         <CastIntroTime value="6"/>
         <ShowProgressArray index="Cast" value="1"/>
-        <UninterruptibleArray index="Cast" value="1"/>
     </CAbilEffectInstant>
     <CAbilEffectInstant id="ShadeUse">
         <EditorCategories value="AbilityorEffectType:Units"/>
         <AbilSetId value="ShadeUse"/>
+        <Cost>
+            <Cooldown TimeUse="10"/>
+        </Cost>
     </CAbilEffectInstant>
     <CAbilEffectInstant id="ART">
         <AbilSetId value="ART"/>

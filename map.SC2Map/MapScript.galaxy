@@ -420,6 +420,7 @@ bool[gv__MAX_PLAYERS + 1] gv_travelingBackwards;
 point[gv__MAX_PLAYERS + 1] gv_targetPoint;
 bool[gv__MAX_PLAYERS + 1] gv_reverseSavingOn;
 bool[gv__MAX_PLAYERS + 1] gv_inFlight;
+bool[gv__MAX_PLAYERS + 1] gv_supressOrders;
 bool[gv__MAX_PLAYERS + 1] gv_isBeingRevived;
 bool[gv__MAX_PLAYERS + 1] gv_followFlight;
 fixed[gv__MAX_PLAYERS + 1] gv_facingChangeInJump;
@@ -7699,6 +7700,7 @@ bool auto_gf_F7DC66BD_TriggerFunc(bool testConds, bool runActions) {
         gv_baneWasArtedThisLoop[lv_m] = true;
         gv_inFlight[lv_m] = false;
     }
+    gv_supressOrders[lv_m] = false;
     gf_CancelTimeShift(lv_m);
     gv_isBeingRevived[lv_m] = false;
     UnitRemove(lv_revCircleToRemove);
@@ -23961,7 +23963,7 @@ bool gt_OrderIssued_Func(bool testConds, bool runActions) {
                 }
                 else {
                     gf_evaluatePositionN(lv_n);
-                    if (gv_lastTerrainTypeOn[lv_n] != SURFACE_STRAIGHT_ICE) {
+                    if (gv_lastTerrainTypeOn[lv_n] != SURFACE_STRAIGHT_ICE && !gv_supressOrders[lv_n]) {
                         gv_targetPoint[lv_n] = OrderGetTargetPosition(EventUnitOrder());
                         gv_makingfacing[lv_n] = false;
                         

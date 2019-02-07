@@ -32,7 +32,7 @@ bool ab_onAbilityShade(bool testConds, bool runActions) {
     if (gv_currentLevel_ignoreTerrainHeight == true) {
         UnitSetState(UnitLastCreated(), c_unitStateIgnoreTerrainZ, true);
     }
-    UnitSetHeight(UnitLastCreated(), UnitGetHeight(gv_slideHeroes[lv_n]), 0.0625);
+    UnitSetHeight(UnitLastCreated(), UnitGetHeight(gv_slideHeroes[lv_n]), 0.0);
     UnitIssueOrder(UnitLastCreated(), Order(AbilityCommand("ShadeSelfKill", 0)), c_orderQueueReplace);
     ActorSend(
         ActorFromScope(ActorScopeFromUnit(UnitLastCreated()), "::Main"),
@@ -93,57 +93,40 @@ bool ab_onAbilityShadeUse(bool testConds, bool runActions) {
     );
 
     libNtve_gf_CreateModelAtPoint("HybridDAttackImpact", libNtve_gf_PointWithZOffset(UnitGetPosition(EventUnit()), 0.3));
+    libNtve_gf_KillModel(libNtve_gf_ActorLastCreated());
     
     UnitIssueOrder(gv_slideShades[lv_n], Order(AbilityCommand("stop", 0)), c_orderQueueReplace);
-
     UnitIssueOrder(gv_slideHeroes[lv_n], Order(AbilityCommand("stop", 0)), c_orderQueueReplace);
     UnitIssueOrder(gv_slideFacings[lv_n], Order(AbilityCommand("stop", 0)), c_orderQueueReplace);
+    UnitBehaviorRemove(gv_slideHeroes[lv_n], "ShadeTimeout", 1);
 
-    libNtve_gf_MakeUnitUncommandable(gv_slideHeroes[lv_n], true);
-    libNtve_gf_ShowHideUnit(gv_slideHeroes[lv_n], false);
+    gv_supressOrders[lv_n] = true;
     libNtve_gf_MakeUnitInvulnerable(gv_slideHeroes[lv_n], true);
     ActorSend(
         ActorFromScope(ActorScopeFromUnit(gv_slideShades[lv_n]), "::Main"),
-        // gf_ReturnSetTintColourMessageForPlayerColour(lv_n) + " " + FixedToString(5 * 0.0625, 4)
         "SetOpacity 1.0 " + FixedToString(3 * 0.0625, 4)
     );
-    UnitBehaviorRemove(gv_slideHeroes[lv_n], "ShadeTimeout", 1);
     Wait(3 * 0.0625, c_timeGame);
     
-    if (DistanceBetweenPoints(UnitGetPosition(gv_slideHeroes[lv_n]), gv_shadeSnapshot[lv_n].lv_pos) >= 5.0) {
-        UnitSetPosition(gv_slideHeroes[lv_n], gv_shadeSnapshot[lv_n].lv_pos, false);
-    }
-    else {
-        UnitSetPosition(gv_slideHeroes[lv_n], gv_shadeSnapshot[lv_n].lv_pos, true);
-    }
-    UnitSetHeight(gv_slideHeroes[lv_n], gv_shadeSnapshot[lv_n].lv_height, 0.0625);
-    UnitSetFacing(gv_slideHeroes[lv_n], gv_shadeSnapshot[lv_n].lv_facing, 0.0625);
-    // if (gv_iceBanelingTimeShadow[lv_n] != null) {
-    //     UnitRemove(gv_iceBanelingTimeShadow[lv_n]);
-    // }
-    ab_shadeRemove(gv_slideShades[lv_n]);
+    UnitSetPosition(gv_slideHeroes[lv_n], gv_shadeSnapshot[lv_n].lv_pos, false);
+    UnitSetHeight(gv_slideHeroes[lv_n], gv_shadeSnapshot[lv_n].lv_height, 0.0);
+    
+    UnitSetFacing(gv_slideHeroes[lv_n], gv_shadeSnapshot[lv_n].lv_facing, 0.0);
+    UnitSetFacing(gv_slideFacings[lv_n], gv_shadeSnapshot[lv_n].lv_slideFacing, 0.0);
 
-    // if ((gv_shadeSnapshot[lv_n].lv_inFlight) == false) {
     gv_lastTerrainTypeOn[lv_n] = 1;
     gv_skidSpeed[lv_n] = gv_shadeSnapshot[lv_n].lv_skidSpeed;
     gv_superFactor[lv_n] = gv_shadeSnapshot[lv_n].lv_superFactor;
     gv_inFlight[lv_n] = false;
-    // gv_inFlight[lv_n] = gv_shadeSnapshot[lv_n].lv_inFlight;
-    UnitSetFacing(gv_slideFacings[lv_n], gv_shadeSnapshot[lv_n].lv_slideFacing, 0.0);
-    libNtve_gf_MakeUnitUncommandable(gv_slideHeroes[lv_n], false);
-    libNtve_gf_MakeUnitInvulnerable(gv_slideHeroes[lv_n], false);
-    // }
-    // else {
-    //     gv_inFlight[lv_n] = true;
-    //     gv_followFlight[lv_n] = true;
-    //     // gv_resumeCatapultFromBackInTime[lv_n] = true;
-    // }
-
+    
     UnitSetFacing(EventUnit(), fakeFacing, 0.0);
-
-    libNtve_gf_MakeUnitUncommandable(gv_slideHeroes[lv_n], false);
-    libNtve_gf_ShowHideUnit(gv_slideHeroes[lv_n], true);
+    
+    gv_supressOrders[lv_n] = false;
     libNtve_gf_MakeUnitInvulnerable(gv_slideHeroes[lv_n], false);
+
+    ab_shadeRemove(gv_slideShades[lv_n]);
+    UnitIssueOrder(gv_slideHeroes[lv_n], Order(AbilityCommand("stop", 0)), c_orderQueueReplace);
+    UnitIssueOrder(gv_slideFacings[lv_n], Order(AbilityCommand("stop", 0)), c_orderQueueReplace);
 
     ActorSend(
         ActorFromScope(ActorScopeFromUnit(gv_slideHeroes[lv_n]), "::Main"),
