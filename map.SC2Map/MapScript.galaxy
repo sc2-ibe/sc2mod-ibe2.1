@@ -4359,6 +4359,9 @@ void gf_setTriggersOnOrOffLevel24(bool lp_onOrOff) {
 }
 
 void gf_setTriggersOnOrOffLevel25(bool lp_onOrOff) {
+    playergroup autoA358FC6D_g;
+    int autoA358FC6D_p;
+    int lv_n;
     bool lv_onORoff;
     lv_onORoff = lp_onOrOff;
     if (lv_onORoff == false) {
@@ -4372,6 +4375,12 @@ void gf_setTriggersOnOrOffLevel25(bool lp_onOrOff) {
         UnitGroupLoopEnd();
     }
     else {
+        autoA358FC6D_g = gv_currentGamePlayerGroup; 
+        autoA358FC6D_p = 1;
+        for ( ; autoA358FC6D_p <= PlayerGroupCount(autoA358FC6D_g) ; autoA358FC6D_p += BoolToInt(lv_n == PlayerGroupPlayer(autoA358FC6D_g, autoA358FC6D_p)) ) {
+            lv_n = PlayerGroupPlayer(autoA358FC6D_g, autoA358FC6D_p);
+            UISetCommandAllowed(PlayerGroupSingle(lv_n), c_uiCommandAllowMinimap, true);
+        }
     }
 }
 
@@ -8367,7 +8376,6 @@ bool gt_initOnlyOnce_Func(bool testConds, bool runActions) {
     HelpPanelAddTip(PlayerGroupAll(), libNtve_gf_FormatTipTitle(StringExternal("Param/Value/A692CBF6"), 0), StringExternal("Param/Value/04E1A951"), StringExternal("Param/Value/DEC7509B"), "Assets\\Textures\\ui-editoricon-niflheim_snow_cracked.dds");
     HelpPanelAddTip(PlayerGroupAll(), libNtve_gf_FormatTipTitle(StringExternal("Param/Value/E5BF37AD"), 4), StringExternal("Param/Value/74DB2A04"), StringExternal("Param/Value/76F41F65"), "Assets\\Textures\\ui-editoricon-niflheim_snow_cracked.dds");
     TipAlertPanelClear(PlayerGroupAll());
-    UISetCommandAllowed(PlayerGroupAll(), c_uiCommandAllowMinimap, true);
     lib197EC33E_gf_ActivateDeactivateSFX(2, 0, 1, 0, RegionEntireMap());
     lib197EC33E_gf_Weather(2, 0, RegionEntireMap(), 0, 20, 120, 8, 20);
     lib197EC33E_gf_ActivateDeactivateSFX(2, 0, 1, 0, RegionEntireMap());
@@ -9936,6 +9944,8 @@ void gt_gameOverCheck_Init() {
 bool gt_initLevel_Func(bool testConds, bool runActions) {
     playergroup auto8618DD26_g;
     int auto8618DD26_p;
+    playergroup auto7132E2FB_g;
+    int auto7132E2FB_p;
     playergroup auto902E508C_g;
     int auto902E508C_p;
     int auto2FB20AE7_ae;
@@ -9968,6 +9978,19 @@ bool gt_initLevel_Func(bool testConds, bool runActions) {
     }
     else {
     }
+
+    auto7132E2FB_g = gv_currentGamePlayerGroup; 
+    auto7132E2FB_p = 1;
+    for ( ; auto7132E2FB_p <= PlayerGroupCount(auto7132E2FB_g) ; auto7132E2FB_p += BoolToInt(lv_n == PlayerGroupPlayer(auto7132E2FB_g, auto7132E2FB_p)) ) {
+        lv_n = PlayerGroupPlayer(auto7132E2FB_g, auto7132E2FB_p);
+        if ((gv_playerSettingIsEnabled[lv_n].lv_minimapCommandsEnabled == false)) {
+            UISetCommandAllowed(PlayerGroupSingle(lv_n), c_uiCommandAllowMinimap, false);
+        }
+        else {
+            UISetCommandAllowed(PlayerGroupSingle(lv_n), c_uiCommandAllowMinimap, true);
+        }
+    }
+    
     gf_RemoveAllTempUnitsInEntireMap();
     libNtve_gf_RemoveDeathModelsinRegionImmediately(RegionEntireMap());
     GameDestroyEffects(RegionGetCenter(RegionEntireMap()), 1000.0, 0, null);
