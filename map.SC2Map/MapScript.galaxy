@@ -13648,10 +13648,10 @@ bool gt_initLevel04_Func(bool testConds, bool runActions) {
 
     // btn
     gf_NewTerrainDetectionRegionForLevel(3, RegionFromId(111));
-    if (!gf_difficultyIsExtreme()) {
+    // if (!gf_difficultyIsExtreme()) {
+    // }
         // catapult
         gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(80));
-    }
     
     gf_NewSlabSwitch(UnitFromId(1666), RegionFromId(101), true, gt_lvl04SlabDown01, gt_lvl04SlabUp01, true);
     gf_NewSlabSwitch(UnitFromId(1219), RegionFromId(111), true, gt_lvl04SlabDown02, gt_lvl04SlabUp02, false);
