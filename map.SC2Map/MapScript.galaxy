@@ -4,13 +4,13 @@ include "TriggerLibs/SwarmCampaignLib"
 include "TriggerLibs/SwarmCampaignDataHelperLib"
 include "lib/repexport"
 
-const int TEST_LEVEL = -1;
+const int TEST_LEVEL = 26;
 bool gv_dbg_autorevive = false;
-bool gv_dbg_fastuitransitions = false;
+bool gv_dbg_fastuitransitions = true;
 bool gv_dbg_skipvote = true;
-int gv_dbg_force_difficulty = 2;
+int gv_dbg_force_difficulty = 1;
 int gv_dbg_force_speed = 2;
-int gv_dbg_extra_banelings = 0;
+int gv_dbg_extra_banelings = 2;
 
 const int SURFACE_NORMAL_ICE = 0;
 const int SURFACE_STRAIGHT_ICE = 1;
@@ -13650,8 +13650,8 @@ bool gt_initLevel04_Func(bool testConds, bool runActions) {
     gf_NewTerrainDetectionRegionForLevel(3, RegionFromId(111));
     // if (!gf_difficultyIsExtreme()) {
     // }
-        // catapult
-        gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(80));
+    // catapult
+    gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(80));
     
     gf_NewSlabSwitch(UnitFromId(1666), RegionFromId(101), true, gt_lvl04SlabDown01, gt_lvl04SlabUp01, true);
     gf_NewSlabSwitch(UnitFromId(1219), RegionFromId(111), true, gt_lvl04SlabDown02, gt_lvl04SlabUp02, false);
@@ -23455,17 +23455,17 @@ bool gt_initLevel26_Func(bool testConds, bool runActions) {
     gf_addFinishRegion(RegionFromId(569));
     gv_currentLevelFinishTrigger = gt_finishTriggerLVL26;
     gv_randomIntsForLevel[0] = RandomInt(0, 1);
-    gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(560));
-    gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(563));
-    gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(559));
-    gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(567));
-    gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(576));
-    gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(575));
-    gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(565));
-    gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(564));
-    gf_NewTerrainDetectionRegionForLevel(1, RegionFromId(566));
-    gf_NewTerrainDetectionRegionForLevel(1, RegionFromId(574));
-    gf_NewTerrainDetectionRegionForLevel(8, RegionFromId(568));
+    // gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(560));
+    // gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(563));
+    // gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(559));
+    // gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(567));
+    // gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(576));
+    // gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(575));
+    // gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(565));
+    // gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(564));
+    // gf_NewTerrainDetectionRegionForLevel(1, RegionFromId(566));
+    // gf_NewTerrainDetectionRegionForLevel(1, RegionFromId(574));
+    // gf_NewTerrainDetectionRegionForLevel(8, RegionFromId(568));
     UnitCreate(1, "Lyote", 0, 15, PointFromId(5903), 270.0);
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5973)), c_orderQueueReplace);
     UnitCreate(1, "Lyote", 0, 15, PointFromId(5977), 270.0);
@@ -24952,7 +24952,18 @@ void InitMap() {
 }
 
 bool onMb3Click(bool testConds, bool runActions) {
-    gf_TeleportIceBaneling(EventPlayer(), Point(EventMouseClickedPosXWorld(), EventMouseClickedPosYWorld()), 0.0);
+    unit selected_unit;
+    int player;
+
+    selected_unit = UnitGroupUnit(UnitGroupSelected(EventPlayer()), 1);
+    if (!UnitIsValid(selected_unit)) {
+        player = 1;
+    }
+    else {
+        player = UnitGetOwner(selected_unit);
+    }
+
+    gf_TeleportIceBaneling(player, Point(EventMouseClickedPosXWorld(), EventMouseClickedPosYWorld()), 0.0);
 
     return true;
 }
