@@ -8,7 +8,7 @@ struct LEVEL_INFO {
 const int MAX_LEVELS = gv_totalNumOfLevels;
 LEVEL_INFO[MAX_LEVELS + 1] lv_info;
 
-// 
+//
 
 struct SHADE_SNAPSHOT {
     fixed lv_facing;
@@ -22,3 +22,50 @@ struct SHADE_SNAPSHOT {
 };
 
 SHADE_SNAPSHOT[gv__MAX_PLAYERS + 1] gv_shadeSnapshot;
+
+
+//
+// GAME RESULT
+//
+
+const int IBE_STAT_ABIL_MAX = 8;
+
+const int IBE_STAT_PROFILE_ABIL_BOOST = 0;
+const int IBE_STAT_PROFILE_ABIL_CREEP = 1;
+const int IBE_STAT_PROFILE_ABIL_THROW_ESSENCE = 2;
+const int IBE_STAT_PROFILE_ABIL_ART = 3;
+const int IBE_STAT_PROFILE_ABIL_SHADE_CREATE = 4;
+const int IBE_STAT_PROFILE_ABIL_SHADE_USE = 5;
+const int IBE_STAT_PROFILE_ABIL_THROW_ESSENCE_REVIVE = 6;
+const int IBE_STAT_PROFILE_ABIL_ART_REVIVE = 7;
+
+const int IBE_STAT_CHALLENGE_MAX = 30;
+const int IBE_STAT_CHALLENGE_COMPLETED_MAX = 10;
+const int IBE_STAT_CHALLENGE_POWERUP_MAX = 16;
+const int IBE_STAT_CHALLENGE_BUTTON_MAX = 16;
+
+struct ibe_stat_gresult_player_t {
+    bool exists;
+    bool left;
+    int level;
+    int deaths;
+    int revives;
+    int[IBE_STAT_ABIL_MAX] abilities_used;
+};
+
+struct ibe_stat_gresult_chal_t {
+    fixed time_completion;
+    fixed time_offset_start;
+    int norder;
+    int[IBE_STAT_CHALLENGE_COMPLETED_MAX] completed_by;
+    int[IBE_STAT_CHALLENGE_BUTTON_MAX] buttons_by;
+    int[IBE_STAT_CHALLENGE_POWERUP_MAX] powerups_by;
+};
+
+struct ibe_stat_gresult_t {
+    int game_version;
+    int gm_code;
+    fixed escape_time;
+    ibe_stat_gresult_player_t[gv__MAX_PLAYERS + 1] players;
+    ibe_stat_gresult_chal_t[IBE_STAT_CHALLENGE_MAX] challenges;
+};

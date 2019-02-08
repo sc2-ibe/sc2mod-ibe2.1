@@ -94,7 +94,7 @@ bool ab_onAbilityShadeUse(bool testConds, bool runActions) {
 
     libNtve_gf_CreateModelAtPoint("HybridDAttackImpact", libNtve_gf_PointWithZOffset(UnitGetPosition(EventUnit()), 0.3));
     libNtve_gf_KillModel(libNtve_gf_ActorLastCreated());
-    
+
     UnitIssueOrder(gv_slideShades[lv_n], Order(AbilityCommand("stop", 0)), c_orderQueueReplace);
     UnitIssueOrder(gv_slideHeroes[lv_n], Order(AbilityCommand("stop", 0)), c_orderQueueReplace);
     UnitIssueOrder(gv_slideFacings[lv_n], Order(AbilityCommand("stop", 0)), c_orderQueueReplace);
@@ -107,10 +107,10 @@ bool ab_onAbilityShadeUse(bool testConds, bool runActions) {
         "SetOpacity 1.0 " + FixedToString(3 * 0.0625, 4)
     );
     Wait(3 * 0.0625, c_timeGame);
-    
+
     UnitSetPosition(gv_slideHeroes[lv_n], gv_shadeSnapshot[lv_n].lv_pos, false);
     UnitSetHeight(gv_slideHeroes[lv_n], gv_shadeSnapshot[lv_n].lv_height, 0.0);
-    
+
     UnitSetFacing(gv_slideHeroes[lv_n], gv_shadeSnapshot[lv_n].lv_facing, 0.0);
     UnitSetFacing(gv_slideFacings[lv_n], gv_shadeSnapshot[lv_n].lv_slideFacing, 0.0);
 
@@ -118,9 +118,9 @@ bool ab_onAbilityShadeUse(bool testConds, bool runActions) {
     gv_skidSpeed[lv_n] = gv_shadeSnapshot[lv_n].lv_skidSpeed;
     gv_superFactor[lv_n] = gv_shadeSnapshot[lv_n].lv_superFactor;
     gv_inFlight[lv_n] = false;
-    
+
     UnitSetFacing(EventUnit(), fakeFacing, 0.0);
-    
+
     gv_supressOrders[lv_n] = false;
     libNtve_gf_MakeUnitInvulnerable(gv_slideHeroes[lv_n], false);
 

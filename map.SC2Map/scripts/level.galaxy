@@ -27,7 +27,7 @@ int lv_getNextLvl() {
         if (levelsGroupCount > 0) {
             return levelsGroup[RandomInt(0, levelsGroupCount - 1)];
         }
-        
+
         lv_currentLevelPriority += 1;
     }
 

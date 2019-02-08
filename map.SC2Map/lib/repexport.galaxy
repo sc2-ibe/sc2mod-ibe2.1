@@ -25,7 +25,7 @@ void repx_flush()
     int i = 0;
     int l;
     int[4] tmp_p;
-    
+
     UnitCreate(1, UT_BEGIN, c_unitCreateIgnorePlacement, 15, Point((rp_blen >> 8) & 0xFF, rp_blen & 0xFF), 270.0);
     rp_marker_unit = UnitLastCreated();
 
@@ -44,7 +44,7 @@ void repx_flush()
 
     UnitRemove(rp_marker_unit);
     rp_marker_unit = null;
-    
+
     rp_blen = 0;
 }
 
@@ -89,7 +89,7 @@ void repx_push_fixed32(fixed data)
     // -- 1 sign | 19 integer part | 12 fractional part --
     // ---------------------------------------------------
     int tmp = 0;
-    
+
     if (data < 0.0) {
         tmp |= 1 << 31;
     }

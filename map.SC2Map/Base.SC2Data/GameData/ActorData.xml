@@ -2566,4 +2566,10 @@
         <Baselines index="Walk" AnimProps=""/>
         <WalkAnimMoveSpeed value="0"/>
     </CActorUnit>
+    <CActorUnit id="_" parent="GenericUnitMinimal" unitName="_">
+        <Model value="Invisible"/>
+    </CActorUnit>
+    <CActorUnit id="__" parent="GenericUnitMinimal" unitName="__">
+        <Model value="Invisible"/>
+    </CActorUnit>
 </Catalog>
