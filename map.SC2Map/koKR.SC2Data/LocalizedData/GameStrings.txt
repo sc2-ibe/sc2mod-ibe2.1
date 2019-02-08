@@ -1,11 +1,4 @@
-Abil/Name/Shade=Shade
-Abil/Name/ShadeSelfKill=Shade - Self Kill
-Abil/Name/ShadeUse=Shade - Use
-Button/Name/Shade=Shade
-Button/Name/ShadeUse=Shade Use
-Button/Tooltip/Shade=The ice baneling is able to create a temporary shade of itself at the current position. It can then transfer essence out of its body into the shade.<n/>Shade automatically disappears within 6 seconds if no essence transfer will happen.<n/><n/><c val="33CBE6">Level 1:</c> 30 seconds cooldown<n/><c val="33CBE6">Level 2:</c> 15 seconds cooldown
-Button/Tooltip/ShadeUse=The ice baneling transfers its essnce into the shade leaveing current body.
-Abil/Name/ART=견인=견인
+﻿Abil/Name/ART=견인=견인
 Abil/Name/PowerBoost=Power Boost=촉진
 Abil/Name/Propel=Propel=급가속
 Abil/Name/SecurityGateDiagonalULBR2=Security Gate Diagonal ULBR 200pc
@@ -16,6 +9,9 @@ Abil/Name/SecurityGateStraightHorizontalBFLowered2=Security Gate Straight Horizo
 Abil/Name/SecurityGateStraightHorizontalBFLowered22=Security Gate Straight Horizontal BF Lowered 250pc
 Abil/Name/SecurityGateStraightVerticalLF2=SecurityGateStraightVerticalLF (Unnamed) 150pc
 Abil/Name/SecurityGateStraightVerticalLFLowered2=SecurityGateStraightVerticalLFLowered (Unnamed) 150pc
+Abil/Name/Shade=Shade
+Abil/Name/ShadeSelfKill=Shade - Self Kill
+Abil/Name/ShadeUse=Shade - Use
 Abil/Name/Switch=Switch=진로교체
 Abil/Name/ThrowEssence=Throw Essence=정수투척
 Abil/Name/TimeShift=되감기
@@ -39,6 +35,8 @@ Button/Name/ARTswitch=진로교체
 Button/Name/Heal=레벨 업
 Button/Name/PowerBoost=촉진
 Button/Name/Propel=급가속
+Button/Name/Shade=Shade
+Button/Name/ShadeUse=Shade Use
 Button/Name/ThrowEssence=정수투척
 Button/Name/TimeShift=되감기
 Button/Tooltip/ART=고급 구조 기법<n/>영혼을 끌어당기는 힘으로써 시작지점이 아닌 유닛의 현재 위치에 맹독충을 부활시킵니다.
@@ -64,6 +62,8 @@ Button/Tooltip/MovePatrol2=Orders selected units to patrol between their current
 Button/Tooltip/PhoenixLow=Air-superiority fighter.<n/><n/><c val="ffff8a">Can attack air units.</c>
 Button/Tooltip/PowerBoost=맹독충이 체력을 댓가로 신진대사 구조를 일시적으로 재구성해 육상에서의 속력을 높입니다.<n/><c val="33CBE6">1레벨:</c> 20% 가속, 체력 50 소모<n/><c val="33CBE6">2레벨:</c> 40% 가속, 체력 40 소모<n/><c val="33CBE6">3레벨:</c> 80% 가속, 체력 30 소모
 Button/Tooltip/Propel=맹독충이 발 아래 점막을 생성하여 빙상에서 더 빠르게 이동할 수 있게 합니다.<n/>
+Button/Tooltip/Shade=The baneling forms shade at the current position and gains capability to transfer its life essence back into the shade at chosen time.<n/>Abandoned shade disappears after 6 seconds.<n/><n/><c val="33CBE6">Level 1:</c> 30 seconds cooldown<n/><c val="33CBE6">Level 2:</c> 15 seconds cooldown
+Button/Tooltip/ShadeUse=The baneling transfers its life essence into the shade.
 Button/Tooltip/Stop2=Orders selected units to cancel all orders and stop moving.
 Button/Tooltip/ThrowEssence=맹독충이 자신의 정수를 일부 떼어내어 죽은 맹독충을 부활시킬 다차원 링에 담습니다. 정수는 빙판 위에서만 발사됩니다. <n/><c val="33CBE6">1레벨:</c> 재사용 대기시간 30초, 사거리 5 <n/><c val="33CBE6">2레벨:</c> 재사용 대기시간 20초, 사거리 8<n/><c val="33CBE6">3레벨:</c> 재사용 대기시간 10초, 사거리 12<n/><c val="33CBE6">4레벨:</c> 재사용 대기시간 1초, 사거리 14<n/><n/>
 Button/Tooltip/TimeShift=맹독충이 직전의 자신의 위치로 거슬러 올라갑니다. <n/><c val="33CBE6">1레벨:</c> 재사용 대기시간 30초, 에너지 40 소모. <n/><c val="33CBE6">2레벨:</c> 재사용 대기시간 10초, 에너지 10 소모.
@@ -83,7 +83,7 @@ DocInfo/HowToPlayBasic00=일반적으로는 한 스테이지를 깨려면 팀원
 DocInfo/HowToPlayBasic01=팀워크가 필수입니다. 부활 표식에 닿으면 팀원을 구할 수 있습니다.
 DocInfo/HowToPlayBasic02=항상 최소 1명은 살아 있어야 하며 탈출까지 무작위로 나오는 모든 스테이지를 깨는 것이 목적입니다.
 DocInfo/HowToPlayWinning00=스킬과 팀워크를 살려 무작위로 나타나는 모든 스테이지를 전부 완료해야 합니다. 결코 쉬운 일이 아닙니다.
-DocInfo/Name=맹독충의 빙판탈출 2
+DocInfo/Name=맹독충의 빙판탈출 2.1 - 얼음 깨기
 DocInfo/PatchNote001= - Fixed an issue where clicks weren't properly translated into world position in some areas (below certain terrain height).
 DocInfo/PatchNote002= - Fixed lobby attributes.
 DocInfo/PatchNote003= - It's now possible to add up to 2 Computer players into the game. Computer players shares the control with all the Human players,
@@ -113,6 +113,7 @@ DocInfo/PatchNote026= - Further improvements to the existing maps.
 DocInfo/PatchNote027= - EXPERIMENTAL: speedy mode (*1.4) replaced with fast (*1.2)
 DocInfo/PatchNote028= - Shade live time is now 6 seconds as tooltip says, not 3.5s as it was before.
 DocInfo/PatchNote029= - Fixed bug where using shade while baneling was in middle of turning would affect facing angle of the shade.
+DocInfo/Website=https://discord.gg/cWdtANP
 LoadingScreen/Help0001=(힌트) Ctrl+Shift+F를 누르면 화면이 특정 유닛에 고정됩니다. 리버스 빙판에서 특히 유용합니다.
 LoadingScreen/Help01=(힌트) Ctrl+Shift+F를 누르면 화면이 특정 유닛에 고정됩니다. 리버스 빙판에서 특히 유용합니다.
 LoadingScreen/Help02=빙판 위에서 정수투척을 사용하면 정수가 미끄러져 날아가서 멀리 있는 죽은 맹독충을 살릴 수 있습니다. 정수투척으로 자기 자신을 부활시킬 수도 있습니다.
