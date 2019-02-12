@@ -8,7 +8,7 @@ const int TEST_LEVEL = 26;
 bool gv_dbg_autorevive = false;
 bool gv_dbg_fastuitransitions = true;
 bool gv_dbg_skipvote = true;
-int gv_dbg_force_difficulty = 1;
+int gv_dbg_force_difficulty = 2;
 int gv_dbg_force_speed = 2;
 int gv_dbg_extra_banelings = 2;
 
@@ -99,7 +99,7 @@ void oPkcWyy() {
     libSCDH_InitLib();
     zs67xd1();
 }
-const bool gv_DEBUG_ON = false;
+const bool gv_DEBUG_ON = true;
 const int gv_MAJOR_VERSION = 21;
 const int gv_MINOR_VERSION = 8;
 const int gv_ibe21ver = 2;
@@ -8505,7 +8505,7 @@ bool gt_initOnlyOnce_Func(bool testConds, bool runActions) {
     }
 
     if (GameIsTestMap(false)) {
-        gv_debugLevel = TEST_LEVEL;
+        //gv_debugLevel = TEST_LEVEL;
 
         for (lv_n = 1; lv_n <= gv_dbg_extra_banelings; lv_n += 1) {
             PlayerGroupAdd(gv_currentGamePlayerGroup, lv_n + 1);
@@ -15898,7 +15898,7 @@ bool gt_lvl07UfoPatrol01_Func(bool testConds, bool runActions) {
         lv_random = RandomInt(0, 1);
         UnitSetHeight(gv_triggeredLevelUnits[lv_random], 1.0, 0.2);
         if (gf_difficultyIsExtreme()) {
-            Wait(1.5, c_timeGame);
+            Wait(1.8, c_timeGame);
         }
         else {
             Wait(1.8, c_timeGame);
