@@ -7102,7 +7102,7 @@
     <ObjectDoodad Id="264" Variation="3" Position="35.5,251.5,7.986" Rotation="4.708" Scale="0.9824,0.9824,0.9824" Type="AgriaTree">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="355" Position="126.24,65.2797,8.1696" Rotation="5.323" Scale="1,1,1" Type="Searchlight">
+    <ObjectDoodad Id="355" Position="126.24,65.2797,7.9973" Rotation="5.323" Scale="1,1,1" Type="Searchlight">
         <Flag Index="HeightOffset" Value="1"/>
         <Flag Index="HeightAbsolute" Value="1"/>
         <Flag Index="ForcePlacement" Value="1"/>

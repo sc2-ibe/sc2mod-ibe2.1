@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="us-ascii"?>
 <Catalog>
+    <CActorDoodad id="ProtossSummoning">
+        <On index="0" Terms="ActorCreation" Send="$Stand PlayForever,RandomStartOffset"/>
+        <On index="1" removed="1"/>
+    </CActorDoodad>
     <CActorModel id="ShadeImpact" parent="ModelAnimationStyleOneShotNoOrphan">
         <EditorCategories value=""/>
         <Model value="MindBoltImpact"/>
@@ -121,6 +125,10 @@
         <On index="99" removed="1"/>
         <On index="100" removed="1"/>
         <On index="101" removed="1"/>
+        <On index="102" removed="1"/>
+        <On index="103" removed="1"/>
+        <On index="104" removed="1"/>
+        <On index="105" removed="1"/>
         <Scale value="1.200000"/>
         <EventDataFootprint index="0" Model="IceBanelingFootprint"/>
         <DeathArray index="Normal" VoiceLink="IceBanelingDeathVoice"/>
@@ -937,6 +945,10 @@
         <On index="75" removed="1"/>
         <On index="76" removed="1"/>
         <On index="77" removed="1"/>
+        <On index="78" removed="1"/>
+        <On index="79" removed="1"/>
+        <On index="80" removed="1"/>
+        <On index="81" removed="1"/>
         <Model value="Invisible"/>
         <ModelFlags index="IgnoreWalkables" value="1"/>
         <ModelFlags index="NeedsVolumeMonitoring" value="0"/>
@@ -1161,8 +1173,8 @@
         <On index="64" Terms="ModelEvent; ModelEventName SquibStart" Send="Create MarineCheerSquib"/>
         <On index="65" Terms="ModelEvent; ModelEventName SquibStop" Target="MarineCheerSquib" Send="Destroy"/>
         <On index="66" Terms="ModelEvent; ModelEventName SquibStop" Target="MarineCheerSquibSound" Send="Destroy"/>
-        <On index="67" Terms="AnimDone; AnimName Cheer"/>
-        <On index="68" Terms="AnimDone; AnimName Cheer"/>
+        <On index="67" Terms="AnimDone; AnimName Cheer" Target="_DeathModel" Send="AnimPlay Cover Cover PlayForever 0.000000"/>
+        <On index="68" Terms="AnimDone; AnimName Cheer" Send="AnimGroupApply Ready"/>
         <On index="69" Terms="UnitHeightUpdate.*.Land" Send="Create Marine_Land"/>
         <On index="70" Terms="Upgrade.CombatShield.Add" Send="AnimClear Cover"/>
         <On index="71" Terms="Upgrade.CombatShield.Remove" Send="AnimPlay Cover Cover PlayForever"/>
@@ -1172,6 +1184,10 @@
         <On index="75" removed="1"/>
         <On index="76" removed="1"/>
         <On index="77" removed="1"/>
+        <On index="78" removed="1"/>
+        <On index="79" removed="1"/>
+        <On index="80" removed="1"/>
+        <On index="81" removed="1"/>
         <Model value="Marine2"/>
         <BuildModel value="Marine2"/>
         <PlacementModel value="Marine2"/>
@@ -1318,6 +1334,10 @@
         <On index="75" removed="1"/>
         <On index="76" removed="1"/>
         <On index="77" removed="1"/>
+        <On index="78" removed="1"/>
+        <On index="79" removed="1"/>
+        <On index="80" removed="1"/>
+        <On index="81" removed="1"/>
         <HostSiteOps Ops="SOp45 SOp270"/>
         <Model value="Invisible"/>
         <BuildModel value="Invisible"/>
@@ -1477,6 +1497,10 @@
         <On index="75" removed="1"/>
         <On index="76" removed="1"/>
         <On index="77" removed="1"/>
+        <On index="78" removed="1"/>
+        <On index="79" removed="1"/>
+        <On index="80" removed="1"/>
+        <On index="81" removed="1"/>
         <Model value="IceTerrainFlat"/>
         <BuildModel value="IceTerrainFlat"/>
         <DeathArray index="Normal">
@@ -2051,6 +2075,10 @@
         <On index="62" removed="1"/>
         <On index="63" removed="1"/>
         <On index="64" removed="1"/>
+        <On index="65" removed="1"/>
+        <On index="66" removed="1"/>
+        <On index="67" removed="1"/>
+        <On index="68" removed="1"/>
         <HostSiteOps Ops="SOpIncreasePortalHeight2"/>
         <Model value="Invisible"/>
         <Scale value="0.400000"/>

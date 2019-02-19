@@ -4,13 +4,13 @@ include "TriggerLibs/SwarmCampaignLib"
 include "TriggerLibs/SwarmCampaignDataHelperLib"
 include "lib/repexport"
 
-const int TEST_LEVEL = 26;
+const int TEST_LEVEL = -1;
 bool gv_dbg_autorevive = false;
 bool gv_dbg_fastuitransitions = true;
 bool gv_dbg_skipvote = true;
 int gv_dbg_force_difficulty = 2;
 int gv_dbg_force_speed = 2;
-int gv_dbg_extra_banelings = 2;
+int gv_dbg_extra_banelings = 0;
 
 const int SURFACE_NORMAL_ICE = 0;
 const int SURFACE_STRAIGHT_ICE = 1;
@@ -102,7 +102,7 @@ void oPkcWyy() {
 const bool gv_DEBUG_ON = true;
 const int gv_MAJOR_VERSION = 21;
 const int gv_MINOR_VERSION = 8;
-const int gv_ibe21ver = 2;
+const int gv_ibe21ver = 6;
 const int gv_totalNumOfLevels = 27;
 const int gv_bankVersionCurrent = 2006;
 const bool gv_useSignature = true;
@@ -1505,7 +1505,7 @@ void gf_RefreshPlayerUiMode(int lp_player) {
         DialogControlSetVisible(gv_gameUI.lv_menuBarBackground, PlayerGroupSingle(lv_p), false);
         DialogControlSetPosition(gv_gameUI.lv_menuButton, PlayerGroupSingle(lv_p), c_anchorTopRight, 0, 0);
         lv_gap = 1;
-        DialogControlSetSize(gv_customUI.lv_cameraFollowButton, PlayerGroupSingle(lv_p), 40, 39);
+        DialogControlSetSize(gv_customUI.lv_cameraFollowButton, PlayerGroupSingle(lv_p), 38, 38);
         DialogControlSetPosition(gv_customUI.lv_cameraFollowButton, PlayerGroupSingle(lv_p), c_anchorTopRight, 228, 0);
         libNtve_gf_SetDialogItemToggled(gv_customUI.lv_cameraFollowButton, gv_following[lv_p], PlayerGroupSingle(lv_p));
         DialogSetVisible(DialogControlGetDialog(gv_customUI.lv_cameraFollowButton), PlayerGroupSingle(lv_p), true);
@@ -1541,7 +1541,7 @@ void gf_RefreshPlayerUiMode(int lp_player) {
         DialogControlSetVisible(gv_gameUI.lv_commandTargetName, PlayerGroupSingle(lv_p), false);
         DialogControlSetVisible(gv_gameUI.lv_commandTargetImage, PlayerGroupSingle(lv_p), false);
         DialogControlSetSize(gv_customUI.lv_cameraFollowButton, PlayerGroupSingle(lv_p), 40, 39);
-        DialogControlSetPosition(gv_customUI.lv_cameraFollowButton, PlayerGroupSingle(lv_p), c_anchorTopRight, 192, 0);
+        DialogControlSetPosition(gv_customUI.lv_cameraFollowButton, PlayerGroupSingle(lv_p), c_anchorTopRight, 225, 0);
         libNtve_gf_SetDialogItemToggled(gv_customUI.lv_cameraFollowButton, gv_following[lv_p], PlayerGroupSingle(lv_p));
         DialogSetVisible(DialogControlGetDialog(gv_customUI.lv_cameraFollowButton), PlayerGroupSingle(lv_p), true);
         UISetFrameVisible(PlayerGroupSingle(lv_p), c_syncFrameTypeMissionTimePanel, false);
@@ -1710,7 +1710,7 @@ void gf_MoveTimerForPlayer(int lp_player) {
             DialogControlSetPosition(gv_customUI.lv_gameTimer, PlayerGroupAll(), c_anchorTopRight, -65, -8);
         }
         else {
-            DialogControlSetPosition(gv_customUI.lv_gameTimer, PlayerGroupAll(), c_anchorTopRight, 114, -14);
+            DialogControlSetPosition(gv_customUI.lv_gameTimer, PlayerGroupAll(), c_anchorTopRight, 134, -14);
         }
     }
     else {
@@ -8658,6 +8658,7 @@ bool gt_initGame_Func(bool testConds, bool runActions) {
 
     gs_start();
     
+    TimerStart(gv_currentGameTimer, 524287.0, false, c_timeReal);
     if (gv_debugLevel >= 0) {
         gv_currentLevel = gv_debugLevel;
         TriggerExecute(gt_initLevel, true, true);
@@ -8667,7 +8668,6 @@ bool gt_initGame_Func(bool testConds, bool runActions) {
     }
     gv_initGameIsFinished = true;
     gv_firstInitGame = false;
-    TimerStart(gv_currentGameTimer, 524287.0, false, c_timeReal);
     TriggerExecute(gt_updateTimerLoop, true, false);
     return true;
 }
@@ -19774,7 +19774,7 @@ bool gt_initLevel17_Func(bool testConds, bool runActions) {
     }
     gv_currentLevelRegion = RegionFromId(350);
     gv_currentSpawnRegion = RegionFromId(347);
-    if (gv_numOfPlayers == 1) {
+    if (gv_numOfPlayers == 1 || true) {
         ActorSend(ActorFromDoodad(DoodadFromId(4847)), "SetPosition 211.520004,190.419998,8.000000");
         ActorSend(ActorFromDoodad(DoodadFromId(4847)), "SetScale 0.500000,0.500000,1.000000");
         ActorSend(ActorFromDoodad(DoodadFromId(4849)), "Destroy Immediate");
@@ -23242,7 +23242,7 @@ bool gt_initLevel25_Func(bool testConds, bool runActions) {
     auto72DD95BB_ai = 1;
     lv_i = 0;
     for (; ((auto72DD95BB_ai >= 0) && (lv_i <= auto72DD95BB_ae)) || ((auto72DD95BB_ai <= 0) && (lv_i >= auto72DD95BB_ae)); lv_i += auto72DD95BB_ai) {
-        UnitCreate(1, "IceTerrainFlatMoving", 0, 0, PointFromId(3139), 270.0);
+        UnitCreate(1, "IceTerrainFlatMoving", c_unitCreateIgnorePlacement, 0, PointFromId(3142), 270.0);
         gv_triggeredLevelUnits[lv_i] = UnitLastCreated();
         if (gf_difficultyIsExtreme()) {
             UnitSetPropertyFixed(gv_triggeredLevelUnits[lv_i], c_unitPropMovementSpeed, 4.2);
@@ -23266,6 +23266,7 @@ bool gt_initLevel25_Func(bool testConds, bool runActions) {
             }
             IntLoopEnd();
         }
+        UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(3139)), c_orderQueueAddToEnd);
     }
     libNtve_gf_CreateUnitsWithDefaultFacing(1, "PickupChronoRiftCharge", 0, 0, PointFromId(5978));
     libNtve_gf_CreateUnitsWithDefaultFacing(1, "PickupChronoRiftCharge", 0, 0, PointFromId(6508));

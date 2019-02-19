@@ -22,10 +22,10 @@
         </Frame>
     </Frame>
 
-    <Frame type="MenuBar" name="GameUI/UIContainer/FullscreenUpperContainer/MenuBar" file="GameUI">
+    <!-- <Frame type="MenuBar" name="GameUI/UIContainer/FullscreenUpperContainer/MenuBar" file="GameUI">
         <Anchor side="Top" relative="$parent" pos="Min" offset="-4000"/>
         <Anchor side="Bottom" relative="$parent" pos="Max" offset="-4000"/>
-    </Frame>
+    </Frame> -->
 
     <Frame type="ControlGroupPanel" name="GameUI/UIContainer/ConsoleUIContainer/ControlGroupPanel" file="GameUI">
         <Anchor side="Top" relative="$parent" pos="Min" offset="-4000"/>
@@ -181,5 +181,5 @@
         <Anchor side="Right" relative="$parent/$parent" pos="Max" offset="-885"/>
         <Anchor side="Bottom" relative="$parent/$parent" pos="Max" offset="-20"/>
         <Height val="199"/>
-    </Frame> 
+    </Frame>
 </Desc>

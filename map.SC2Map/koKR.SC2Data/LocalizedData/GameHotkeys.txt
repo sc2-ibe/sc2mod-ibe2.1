@@ -14,3 +14,6 @@ Button/Hotkey/ThrowEssence=E
 Button/Hotkey/TimeShift=Q
 Button/Hotkey/Shade=Q
 Button/Hotkey/ShadeUse=Q
+UI/Hotkey/AlertRecall=
+UI/Hotkey/AlertRecall_USD=
+UI/Hotkey/AlertRecall_USDL=

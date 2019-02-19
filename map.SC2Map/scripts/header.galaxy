@@ -65,6 +65,7 @@ struct ibe_stat_gresult_chal_t {
 struct ibe_stat_gresult_t {
     int game_version;
     int gm_code;
+    fixed started_at;
     fixed escape_time;
     ibe_stat_gresult_player_t[gv__MAX_PLAYERS + 1] players;
     ibe_stat_gresult_chal_t[IBE_STAT_CHALLENGE_MAX] challenges;

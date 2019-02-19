@@ -43,6 +43,8 @@ void gs_start()
         gs_rescur.gm_code |= 1 << 1;
     }
 
+    gs_rescur.started_at = TimerGetElapsed(gv_entireGameTimer);
+
     // for (i = 1; i <= 10; i += 1) {
     //     if (PlayerType(i) != c_playerTypeNone) {
     //         gs_rescur.players[i].exists = true;
@@ -60,7 +62,7 @@ void gs_chal_start(int chal_id)
     int chal_order = gv_numOfLevelsFinished;
     int i;
 
-    Dbg("[gs/chal_start] chal_id = " + IntToString(chal_id) + "; chal_order = " + IntToString(chal_order));
+    Dbg("[gs/chal_start] chal_id = " + IntToString(chal_id) + "; chal_order = " + IntToString(chal_order) + " ; time_offset = " + FixedToString(TimerGetElapsed(gv_currentGameTimer), 2));
 
     TimerStart(chal_timer, c_timerDurationInfinite, false, c_timeReal);
     for (i = 0; i < IBE_STAT_CHALLENGE_BUTTON_MAX; i += 1) {
@@ -85,18 +87,8 @@ void gs_chal_finish(int chal_id, playergroup pg)
     gs_rescur.challenges[chal_id].time_completion = TimerGetElapsed(chal_timer);
 }
 
-void gs_fail()
-{
-    Dbg("[gs/fail]");
-}
-
-void gs_victory()
-{
+void gs_export_prepare() {
     int i;
-
-    Dbg("[gs/victory]");
-
-    gs_rescur.escape_time = TimerGetElapsed(gv_currentGameTimer);
 
     for (i = 1; i <= 10; i += 1) {
         if (PlayerStatus(i) == c_playerStatusActive) {
@@ -114,7 +106,22 @@ void gs_victory()
             ));
         }
     }
+}
 
+void gs_fail()
+{
+    Dbg("[gs/fail]");
+    gs_export_prepare();
+    gr_repexport(gs_rescur);
+}
+
+void gs_victory()
+{
+    Dbg("[gs/victory]");
+
+    gs_rescur.escape_time = TimerGetElapsed(gv_currentGameTimer);
+
+    gs_export_prepare();
     gr_repexport(gs_rescur);
 }
 
