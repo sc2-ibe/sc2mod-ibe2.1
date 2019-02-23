@@ -309,8 +309,10 @@ struct gs_TriangleStrip {
     int lv_terrainType;
     region lv_requiredRegion;
 };
+
 int gv_debugLevel;
 timer gv_entireGameTimer;
+timer gv_timer_gt;
 bool gv_firstInitGame;
 gs_playerSettingEnabled[11] gv_playerSettingIsEnabled;
 int gv_scoreBoard;
@@ -507,6 +509,7 @@ void TITYwiN() {
     int init_j1;
     gv_debugLevel = -1;
     gv_entireGameTimer = TimerCreate();
+    gv_timer_gt = TimerCreate();
     gv_firstInitGame = true;
     for (init_i = 0; init_i <= 10; init_i += 1) {
         gv_playerSettingIsEnabled[init_i].lv_leaderboard = true;
@@ -1268,6 +1271,7 @@ trigger gt_OrderIssuedOntoLavaPlatform;
 
 include "scripts/header"
 include "scripts/level"
+include "scripts/hero"
 include "scripts/abil"
 include "scripts/game_result"
 include "scripts/game_state"
@@ -8525,6 +8529,7 @@ bool gt_initOnlyOnce_Func(bool testConds, bool runActions) {
     gf_show_Hide_lvl06_Units(true);
     gf_setTriggersOnOrOffLevel15(false);
     TimerStart(gv_entireGameTimer, 524287.0, false, c_timeReal);
+    TimerStart(gv_timer_gt, c_timerDurationInfinite, false, c_timeGame);
     gs_init();
     TriggerExecute(gt_initGame, true, false);
     return true;
@@ -24039,6 +24044,18 @@ bool gt_OrderIssued_Func(bool testConds, bool runActions) {
         TriggerExecute(gt_onlySelect1Bane, true, true);
     }
     else {
+        if (
+            OrderGetFlag(EventUnitOrder(), c_cmdUser) &&
+            (TimerGetElapsed(gv_timer_gt) - hero_ctrl[lv_n].curr_timestamp) >= 1.0
+        ) {
+            hero_ctrl[lv_n].curr_timestamp = TimerGetElapsed(gv_timer_gt);
+            hero_ctrl[lv_n].ord_players[hero_ctrl[lv_n].curr_index] = OrderGetPlayer(EventUnitOrder());
+            hero_ctrl[lv_n].curr_index += 1;
+            if (hero_ctrl[lv_n].curr_index >= HERO_CTRL_ORD_SIZE) {
+                hero_ctrl[lv_n].curr_index = 0;
+            }
+        }
+
         if (gv_inFlight[lv_n] == true) {
             UnitSetFacing(gv_slideHeroes[lv_n], gv_facingChangeInJump[lv_n], 0.3);
         }

@@ -1,0 +1,30 @@
+const int HERO_CTRL_ORD_SIZE = 5;
+
+struct hero_control_t {
+    int[HERO_CTRL_ORD_SIZE] ord_players;
+    fixed curr_timestamp;
+    int curr_index;
+};
+
+hero_control_t[gv__MAX_PLAYERS + 1] hero_ctrl;
+
+int get_player_inctrl(int owner_player)
+{
+    int i;
+    int[gv__MAX_PLAYERS + 1] pl_scores;
+    int curr_score = 0;
+    int player = owner_player;
+
+    for (i = 0; i < HERO_CTRL_ORD_SIZE; i += 1) {
+        pl_scores[hero_ctrl[owner_player].ord_players[i]] += 1;
+    }
+
+    for (i = 1; i <= gv__MAX_PLAYERS; i += 1) {
+        if (pl_scores[i] > curr_score) {
+            player = i;
+            curr_score = pl_scores[i];
+        }
+    }
+
+    return player;
+}

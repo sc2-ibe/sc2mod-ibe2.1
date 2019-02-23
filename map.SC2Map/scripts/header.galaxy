@@ -58,14 +58,18 @@ struct ibe_stat_gresult_chal_t {
     fixed time_offset_start;
     int norder;
     int[IBE_STAT_CHALLENGE_COMPLETED_MAX] completed_by;
+    int[IBE_STAT_CHALLENGE_COMPLETED_MAX] completed_by_cl;
     int[IBE_STAT_CHALLENGE_BUTTON_MAX] buttons_by;
+    int[IBE_STAT_CHALLENGE_BUTTON_MAX] buttons_by_cl;
     int[IBE_STAT_CHALLENGE_POWERUP_MAX] powerups_by;
+    int[IBE_STAT_CHALLENGE_POWERUP_MAX] powerups_by_cl;
 };
 
 struct ibe_stat_gresult_t {
     int game_version;
     int gm_code;
-    fixed started_at;
+    fixed started_at_rt;
+    fixed started_at_gt;
     fixed escape_time;
     ibe_stat_gresult_player_t[gv__MAX_PLAYERS + 1] players;
     ibe_stat_gresult_chal_t[IBE_STAT_CHALLENGE_MAX] challenges;

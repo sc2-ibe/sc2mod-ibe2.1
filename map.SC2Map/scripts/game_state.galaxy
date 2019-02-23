@@ -43,7 +43,8 @@ void gs_start()
         gs_rescur.gm_code |= 1 << 1;
     }
 
-    gs_rescur.started_at = TimerGetElapsed(gv_entireGameTimer);
+    gs_rescur.started_at_rt = TimerGetElapsed(gv_entireGameTimer);
+    gs_rescur.started_at_gt = TimerGetElapsed(gv_timer_gt);
 
     // for (i = 1; i <= 10; i += 1) {
     //     if (PlayerType(i) != c_playerTypeNone) {
@@ -76,14 +77,17 @@ void gs_chal_start(int chal_id)
 void gs_chal_finish(int chal_id, playergroup pg)
 {
     int player = 15;
+    int player_cl = 15;
 
     if (pg != null) {
         player = PlayerGroupPlayer(pg, 1);
+        player_cl = get_player_inctrl(player);
     }
 
     Dbg("[gs/chal_finish] chal_id = " + IntToString(chal_id) + " ; player = " + IntToString(player));
 
     gs_rescur.challenges[chal_id].completed_by[0] = player;
+    gs_rescur.challenges[chal_id].completed_by_cl[0] = player_cl;
     gs_rescur.challenges[chal_id].time_completion = TimerGetElapsed(chal_timer);
 }
 
@@ -159,6 +163,7 @@ void gs_player_powerup(int player)
     for (i = 0; i < IBE_STAT_CHALLENGE_POWERUP_MAX; i += 1) {
         if (gs_rescur.challenges[gv_currentLevel].powerups_by[i] != 0) { continue; }
         gs_rescur.challenges[gv_currentLevel].powerups_by[i] = player;
+        gs_rescur.challenges[gv_currentLevel].powerups_by_cl[i] = get_player_inctrl(player);
         break;
     }
 }
@@ -179,9 +184,10 @@ void gs_player_button(int player, region button_region)
 
     Dbg("[gs/player_button] player = " + IntToString(player) + " ; i = " + IntToString(i));
 
-    for (i = 0; i < IBE_STAT_CHALLENGE_POWERUP_MAX; i += 1) {
+    for (i = 0; i < IBE_STAT_CHALLENGE_BUTTON_MAX; i += 1) {
         if (gs_rescur.challenges[gv_currentLevel].buttons_by[i] != 0) { continue; }
         gs_rescur.challenges[gv_currentLevel].buttons_by[i] = player;
+        gs_rescur.challenges[gv_currentLevel].buttons_by_cl[i] = get_player_inctrl(player);
         break;
     }
 }
