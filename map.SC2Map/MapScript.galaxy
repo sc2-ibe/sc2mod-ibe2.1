@@ -1519,7 +1519,7 @@ void gf_RefreshPlayerUiMode(int lp_player) {
         DialogControlSetSize(gv_gameUI.lv_chatButton, PlayerGroupSingle(lv_p), 38, 38);
         DialogControlSetPosition(gv_gameUI.lv_socialButton, PlayerGroupSingle(lv_p), c_anchorTopRight, (72 + (lv_gap * 2)), 0);
         DialogControlSetSize(gv_gameUI.lv_socialButton, PlayerGroupSingle(lv_p), 38, 38);
-        DialogControlSetPosition(gv_gameUI.lv_socialButtonCountLabel, PlayerGroupSingle(lv_p), c_anchorBottomLeft, 1, 1);
+        // DialogControlSetPosition(gv_gameUI.lv_socialButtonCountLabel, PlayerGroupSingle(lv_p), c_anchorBottomLeft, 1, 1);
         libNtve_gf_SetDialogItemImage(gv_gameUI.lv_socialButton, "Textures\\ui_gamemenu_battlebuddy_normalpressed_protoss_New.dds", PlayerGroupSingle(lv_p));
         libNtve_gf_SetDialogItemImage2(gv_gameUI.lv_socialButton, "Textures\\ui_gamemenu_battlebuddy_normaloverpressedover_protoss_New.dds", PlayerGroupSingle(lv_p));
         DialogControlSetSize(gv_gameUI.lv_allianceButton, PlayerGroupSingle(lv_p), 46, 46);
@@ -1587,7 +1587,7 @@ void gf_RefreshPlayerUiMode(int lp_player) {
         DialogControlSetPosition(gv_gameUI.lv_helpButton, PlayerGroupSingle(lv_p), c_anchorTopLeft, 7, 16);
         DialogControlSetPosition(gv_gameUI.lv_socialButton, PlayerGroupSingle(lv_p), c_anchorTopLeft, 58, 3);
         DialogControlSetSize(gv_gameUI.lv_socialButton, PlayerGroupSingle(lv_p), 50, 51);
-        DialogControlSetPosition(gv_gameUI.lv_socialButtonCountLabel, PlayerGroupSingle(lv_p), c_anchorTopRight, 2, 4);
+        // DialogControlSetPosition(gv_gameUI.lv_socialButtonCountLabel, PlayerGroupSingle(lv_p), c_anchorTopRight, 2, 4);
         libNtve_gf_SetDialogItemImage(gv_gameUI.lv_socialButton, "Assets\\Textures\\ui_gamemenu_battlebuddy_normalpressed_protoss.dds", PlayerGroupSingle(lv_p));
         libNtve_gf_SetDialogItemImage2(gv_gameUI.lv_socialButton, "Assets\\Textures\\ui_gamemenu_battlebuddy_normaloverpressedover_protoss.dds", PlayerGroupSingle(lv_p));
         DialogControlSetSize(gv_gameUI.lv_allianceButton, PlayerGroupSingle(lv_p), 36, 36);
@@ -1711,10 +1711,10 @@ void gf_MoveTimerForPlayer(int lp_player) {
     if ((gv_playerSettingIsEnabled[lv_p].lv_currentGameTimer) == true) {
         DialogSetVisible(DialogControlGetDialog(gv_customUI.lv_gameTimer), PlayerGroupSingle(lv_p), true);
         if ((gv_playerSettingIsEnabled[lv_p].lv_ui) == true) {
-            DialogControlSetPosition(gv_customUI.lv_gameTimer, PlayerGroupAll(), c_anchorTopRight, -65, -8);
+            DialogControlSetPosition(gv_customUI.lv_gameTimer, PlayerGroupSingle(lv_p), c_anchorTopRight, -65, -8);
         }
         else {
-            DialogControlSetPosition(gv_customUI.lv_gameTimer, PlayerGroupAll(), c_anchorTopRight, 134, -14);
+            DialogControlSetPosition(gv_customUI.lv_gameTimer, PlayerGroupSingle(lv_p), c_anchorTopRight, 134, -14);
         }
     }
     else {
