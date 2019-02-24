@@ -4,13 +4,13 @@ include "TriggerLibs/SwarmCampaignLib"
 include "TriggerLibs/SwarmCampaignDataHelperLib"
 include "lib/repexport"
 
-const int TEST_LEVEL = -1;
+const int TEST_LEVEL = 19;
 bool gv_dbg_autorevive = false;
 bool gv_dbg_fastuitransitions = true;
 bool gv_dbg_skipvote = true;
 int gv_dbg_force_difficulty = 2;
 int gv_dbg_force_speed = 2;
-int gv_dbg_extra_banelings = 0;
+int gv_dbg_extra_banelings = 5;
 
 const int SURFACE_NORMAL_ICE = 0;
 const int SURFACE_STRAIGHT_ICE = 1;
@@ -8509,7 +8509,7 @@ bool gt_initOnlyOnce_Func(bool testConds, bool runActions) {
     }
 
     if (GameIsTestMap(false)) {
-        //gv_debugLevel = TEST_LEVEL;
+        gv_debugLevel = TEST_LEVEL;
 
         for (lv_n = 1; lv_n <= gv_dbg_extra_banelings; lv_n += 1) {
             PlayerGroupAdd(gv_currentGamePlayerGroup, lv_n + 1);

@@ -3,218 +3,44 @@
     <CBehaviorBuff id="250mmStrikeCannons">
         <Duration value="2"/>
     </CBehaviorBuff>
+    <CBehaviorClickResponse id="CritterExplode">
+        <Chance value="0"/>
+        <Count value="2147483648"/>
+        <CountDelay value="0"/>
+        <CountEffect value=""/>
+    </CBehaviorClickResponse>
     <CBehaviorVeterancy id="IceBaneLeveling">
         <EditorCategories value="AbilityorEffectType:Units"/>
-        <VeterancyLevelArray>
-            <Modification>
-                <DeathResponse>
-                    <Type index="Remove" value="1"/>
-                </DeathResponse>
-            </Modification>
-        </VeterancyLevelArray>
-        <VeterancyLevelArray MinVeterancyXP="1">
-            <Modification>
-                <DeathResponse>
-                    <Type index="Remove" value="1"/>
-                </DeathResponse>
-            </Modification>
-        </VeterancyLevelArray>
-        <VeterancyLevelArray MinVeterancyXP="2">
-            <Modification>
-                <DeathResponse>
-                    <Type index="Remove" value="1"/>
-                </DeathResponse>
-            </Modification>
-        </VeterancyLevelArray>
-        <VeterancyLevelArray MinVeterancyXP="3">
-            <Modification>
-                <DeathResponse>
-                    <Type index="Remove" value="1"/>
-                </DeathResponse>
-            </Modification>
-        </VeterancyLevelArray>
-        <VeterancyLevelArray MinVeterancyXP="4">
-            <Modification>
-                <DeathResponse>
-                    <Type index="Remove" value="1"/>
-                </DeathResponse>
-            </Modification>
-        </VeterancyLevelArray>
-        <VeterancyLevelArray MinVeterancyXP="5">
-            <Modification>
-                <DeathResponse>
-                    <Type index="Remove" value="1"/>
-                </DeathResponse>
-            </Modification>
-        </VeterancyLevelArray>
-        <VeterancyLevelArray MinVeterancyXP="6">
-            <Modification>
-                <DeathResponse>
-                    <Type index="Remove" value="1"/>
-                </DeathResponse>
-            </Modification>
-        </VeterancyLevelArray>
-        <VeterancyLevelArray MinVeterancyXP="7">
-            <Modification>
-                <DeathResponse>
-                    <Type index="Remove" value="1"/>
-                </DeathResponse>
-            </Modification>
-        </VeterancyLevelArray>
-        <VeterancyLevelArray MinVeterancyXP="8">
-            <Modification>
-                <DeathResponse>
-                    <Type index="Remove" value="1"/>
-                </DeathResponse>
-            </Modification>
-        </VeterancyLevelArray>
-        <VeterancyLevelArray MinVeterancyXP="9">
-            <Modification>
-                <DeathResponse>
-                    <Type index="Remove" value="1"/>
-                </DeathResponse>
-            </Modification>
-        </VeterancyLevelArray>
-        <VeterancyLevelArray MinVeterancyXP="10">
-            <Modification>
-                <DeathResponse>
-                    <Type index="Remove" value="1"/>
-                </DeathResponse>
-            </Modification>
-        </VeterancyLevelArray>
-        <VeterancyLevelArray MinVeterancyXP="11">
-            <Modification>
-                <DeathResponse>
-                    <Type index="Remove" value="1"/>
-                </DeathResponse>
-            </Modification>
-        </VeterancyLevelArray>
-        <VeterancyLevelArray MinVeterancyXP="12">
-            <Modification>
-                <DeathResponse>
-                    <Type index="Remove" value="1"/>
-                </DeathResponse>
-            </Modification>
-        </VeterancyLevelArray>
-        <VeterancyLevelArray MinVeterancyXP="13">
-            <Modification>
-                <DeathResponse>
-                    <Type index="Remove" value="1"/>
-                </DeathResponse>
-            </Modification>
-        </VeterancyLevelArray>
-        <VeterancyLevelArray MinVeterancyXP="14">
-            <Modification>
-                <DeathResponse>
-                    <Type index="Remove" value="1"/>
-                </DeathResponse>
-            </Modification>
-        </VeterancyLevelArray>
-        <VeterancyLevelArray MinVeterancyXP="15">
-            <Modification>
-                <DeathResponse>
-                    <Type index="Remove" value="1"/>
-                </DeathResponse>
-            </Modification>
-        </VeterancyLevelArray>
-        <VeterancyLevelArray MinVeterancyXP="16">
-            <Modification>
-                <DeathResponse>
-                    <Type index="Remove" value="1"/>
-                </DeathResponse>
-            </Modification>
-        </VeterancyLevelArray>
-        <VeterancyLevelArray MinVeterancyXP="17">
-            <Modification>
-                <DeathResponse>
-                    <Type index="Remove" value="1"/>
-                </DeathResponse>
-            </Modification>
-        </VeterancyLevelArray>
-        <VeterancyLevelArray MinVeterancyXP="18">
-            <Modification>
-                <DeathResponse>
-                    <Type index="Remove" value="1"/>
-                </DeathResponse>
-            </Modification>
-        </VeterancyLevelArray>
-        <VeterancyLevelArray MinVeterancyXP="19">
-            <Modification>
-                <DeathResponse>
-                    <Type index="Remove" value="1"/>
-                </DeathResponse>
-            </Modification>
-        </VeterancyLevelArray>
-        <VeterancyLevelArray MinVeterancyXP="20">
-            <Modification>
-                <DeathResponse>
-                    <Type index="Remove" value="1"/>
-                </DeathResponse>
-            </Modification>
-        </VeterancyLevelArray>
-        <VeterancyLevelArray MinVeterancyXP="21">
-            <Modification>
-                <DeathResponse>
-                    <Type index="Remove" value="1"/>
-                </DeathResponse>
-            </Modification>
-        </VeterancyLevelArray>
-        <VeterancyLevelArray MinVeterancyXP="22">
-            <Modification>
-                <DeathResponse>
-                    <Type index="Remove" value="1"/>
-                </DeathResponse>
-            </Modification>
-        </VeterancyLevelArray>
-        <VeterancyLevelArray MinVeterancyXP="23">
-            <Modification>
-                <DeathResponse>
-                    <Type index="Remove" value="1"/>
-                </DeathResponse>
-            </Modification>
-        </VeterancyLevelArray>
-        <VeterancyLevelArray MinVeterancyXP="24">
-            <Modification>
-                <DeathResponse>
-                    <Type index="Remove" value="1"/>
-                </DeathResponse>
-            </Modification>
-        </VeterancyLevelArray>
-        <VeterancyLevelArray MinVeterancyXP="25">
-            <Modification>
-                <DeathResponse>
-                    <Type index="Remove" value="1"/>
-                </DeathResponse>
-            </Modification>
-        </VeterancyLevelArray>
-        <VeterancyLevelArray MinVeterancyXP="26">
-            <Modification>
-                <DeathResponse>
-                    <Type index="Remove" value="1"/>
-                </DeathResponse>
-            </Modification>
-        </VeterancyLevelArray>
-        <VeterancyLevelArray MinVeterancyXP="27">
-            <Modification>
-                <DeathResponse>
-                    <Type index="Remove" value="1"/>
-                </DeathResponse>
-            </Modification>
-        </VeterancyLevelArray>
-        <VeterancyLevelArray MinVeterancyXP="28">
-            <Modification>
-                <DeathResponse>
-                    <Type index="Remove" value="1"/>
-                </DeathResponse>
-            </Modification>
-        </VeterancyLevelArray>
-        <VeterancyLevelArray MinVeterancyXP="29">
-            <Modification>
-                <DeathResponse>
-                    <Type index="Remove" value="1"/>
-                </DeathResponse>
-            </Modification>
-        </VeterancyLevelArray>
+        <VeterancyLevelArray/>
+        <VeterancyLevelArray MinVeterancyXP="1"/>
+        <VeterancyLevelArray MinVeterancyXP="2"/>
+        <VeterancyLevelArray MinVeterancyXP="3"/>
+        <VeterancyLevelArray MinVeterancyXP="4"/>
+        <VeterancyLevelArray MinVeterancyXP="5"/>
+        <VeterancyLevelArray MinVeterancyXP="6"/>
+        <VeterancyLevelArray MinVeterancyXP="7"/>
+        <VeterancyLevelArray MinVeterancyXP="8"/>
+        <VeterancyLevelArray MinVeterancyXP="9"/>
+        <VeterancyLevelArray MinVeterancyXP="10"/>
+        <VeterancyLevelArray MinVeterancyXP="11"/>
+        <VeterancyLevelArray MinVeterancyXP="12"/>
+        <VeterancyLevelArray MinVeterancyXP="13"/>
+        <VeterancyLevelArray MinVeterancyXP="14"/>
+        <VeterancyLevelArray MinVeterancyXP="15"/>
+        <VeterancyLevelArray MinVeterancyXP="16"/>
+        <VeterancyLevelArray MinVeterancyXP="17"/>
+        <VeterancyLevelArray MinVeterancyXP="18"/>
+        <VeterancyLevelArray MinVeterancyXP="19"/>
+        <VeterancyLevelArray MinVeterancyXP="20"/>
+        <VeterancyLevelArray MinVeterancyXP="21"/>
+        <VeterancyLevelArray MinVeterancyXP="22"/>
+        <VeterancyLevelArray MinVeterancyXP="23"/>
+        <VeterancyLevelArray MinVeterancyXP="24"/>
+        <VeterancyLevelArray MinVeterancyXP="25"/>
+        <VeterancyLevelArray MinVeterancyXP="26"/>
+        <VeterancyLevelArray MinVeterancyXP="27"/>
+        <VeterancyLevelArray MinVeterancyXP="28"/>
+        <VeterancyLevelArray MinVeterancyXP="29"/>
         <XPFraction index="Kills" value="0"/>
     </CBehaviorVeterancy>
     <CBehaviorBuff id="InFlight">

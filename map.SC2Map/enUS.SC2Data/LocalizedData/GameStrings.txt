@@ -152,6 +152,7 @@ DocInfo/PatchNote064=- L25: Fixed fragmentation (visual glitch) of moving ice at
 DocInfo/PatchNote065=- L17: Changed finish region to always require just one baneling
 DocInfo/PatchNote066=- UI: Fixed (probably) position of timer and *follow* button
 DocInfo/PatchNote067=- Space hotkey overridden to workaround issue with camera jumping to last alert (AlertRecall)
+DocInfo/PatchNote068=- Critter explode fix
 DocInfo/Website=https://discord.gg/cWdtANP
 Effect/Name/Shade=Shade Create Dummy
 LoadingScreen/Help0001=Hint: You can use Ctrl+Shift+F to follow your baneling if you prefer not to have to move your camera. This is especially useful on reverse ice.
