@@ -1,0 +1,424 @@
+const int TEST_LEVEL = 26;
+bool gv_dbg_autorevive = false;
+bool gv_dbg_fastuitransitions = true;
+bool gv_dbg_skipvote = true;
+int gv_dbg_force_difficulty = 1;
+int gv_dbg_force_speed = 2;
+int gv_dbg_extra_banelings = 5;
+
+const int SURFACE_NORMAL_ICE = 0;
+const int SURFACE_STRAIGHT_ICE = 1;
+const int SURFACE_REVERSE_ICE = 2;
+const int SURFACE_SUPER_FAST_ICE = 5;
+const int SURFACE_SUPER_REV_FAST_ICE = 4;
+const int SURFACE_LAND = 3; // ,6
+// snow = 8,7 (one is death region)
+// death tree 8
+// dts = 10
+
+// gf_evaluatePositionN
+// gf_slideN
+
+// ===
+// ===
+
+const bool gv_DEBUG_ON = true;
+const int gv_MAJOR_VERSION = 21;
+const int gv_MINOR_VERSION = 8;
+const int gv_ibe21ver = 8;
+const int gv_totalNumOfLevels = 27;
+const int gv_bankVersionCurrent = 2006;
+const bool gv_useSignature = true;
+const int gv_MAX_GRID_ROWS_COLUMNS = 15;
+const int gv_statsDialogNumOfColumns = 8;
+const int gv__MAX_PLAYERS = 10;
+const int gv_MAX_TERRAIN_DETECTION_PRIORITY_INDEX = 4;
+const int gv_MAX_REGION_INDEX_PER_TERRAIN_DETECTION_PRIORITY = 25;
+const int gv_MAX_TRIANGLE_STRIP_INDEX = 9;
+const int gv_MAX_SLAB_SWITCH_INDEX = 9;
+const int gv_MAX_PORTAL_INDEX = 20;
+const int gv_MAX_STONE_INLAY_SWITCH_INDEX = 9;
+const int gv_MAX_LIGHT_SWITCH_INDEX = 20;
+const fixed gv_iceBanelingSpeedOnIceEst = 4.6;
+const fixed gv_SUPER_ICE_FACTOR = 2.5;
+const fixed gv_ICE_DECELERATION_FROM_SUPER = 0.1;
+const fixed gv_reviveCircleRescueRadius = 1.075;
+const fixed gv_reviveCircleRescueWithTorusRadius = 1.2;
+const fixed gv_banelingCollisionWithHostilesRadius = 0.3;
+const fixed gv_slabSwitchHeightOffGround = 0.41;
+const fixed gv_pointDistance = 0.02;
+const fixed gv_PORTAL_RADIUS = 0.65;
+const fixed gv_PORTAL_Y_OFFSET = 0.2;
+const int gv_BACK_IN_TIME_FRAME_COUNT = 32;
+const int gv_MAX_ICE_WHEELS = 10;
+const int gv_MAX_LAVA_PLATFORM_INDEX = 10;
+
+struct gs_playerStatsPersistent {
+    int lv_revives;
+    int lv_deaths;
+    int lv_times_leveled_up;
+    int lv_bonus_levelups;
+    int lv_levels_completed__self;
+    int lv_levels_completed__team;
+    int lv_times_escaped;
+    int lv_fastest_escape_time;
+};
+
+struct gs_teamStatsPersistent {
+    bool lv_isATeam;
+    text lv_players;
+    int lv_levels_completed;
+    int lv_escape_time;
+    int lv_revives;
+    int lv_deaths;
+    int lv_times_leveled_up;
+    int lv_bonus_levelups;
+    int lv_difficulty;
+    int lv_speed;
+    string lv_ids;
+};
+
+struct gs_teamVictoryStats {
+    int lv_usedPowerBoostTimes;
+    int lv_usedPropelTimes;
+    int lv_usedThrowEssenceTimes;
+    int lv_usedARTTimes;
+    int lv_usedRevARTTimes;
+    int lv_usedTimeShiftTimes;
+    int lv_revives;
+    int lv_deaths;
+    int lv_times_leveled_up;
+    int lv_bonus_levelups;
+};
+
+struct gs_DialogItemGrid {
+    int[gv_MAX_GRID_ROWS_COLUMNS + 1] lv_columnWidths;
+    int[gv_MAX_GRID_ROWS_COLUMNS + 1][gv_MAX_GRID_ROWS_COLUMNS + 1] lv_items;
+    int lv_rows;
+    int lv_cols;
+    int lv_dialog;
+};
+
+struct gs_gameOverButtons {
+    int lv_Try_again;
+    int lv_Retire;
+};
+
+struct gs_playerSettingEnabled {
+    bool lv_helpScreen;
+    bool lv_statsScreen;
+    bool lv_leaderboard;
+    bool lv_leaderBoardIsMinimized;
+    bool lv_ui;
+    bool lv_currentGameTimer;
+    bool lv_minimap;
+    bool lv_minimapCommandsEnabled;
+    bool lv_commandCard;
+    bool lv_cameraSteepAngle;
+    bool lv_commandsHelpVisible;
+    bool lv_altHotkeys;
+};
+
+struct gs_gameUI {
+    int lv_commandPanel;
+    int[15] lv_commandButtons;
+    int lv_commandTooltipAnchor;
+    int lv_minimap;
+    int lv_pingButton;
+    int lv_allianceButton;
+    int lv_menuBar;
+    int lv_menuBarBackground;
+    int lv_menuButton;
+    int lv_helpButton;
+    int lv_chatButton;
+    int lv_socialButton;
+    int lv_socialButtonCountLabel;
+    int lv_socialButtonNormalImage;
+    int lv_socialButtonHoverImage;
+    int lv_infoPanel;
+    int lv_experienceLabel;
+    int lv_lifeLabel;
+    int lv_energyLabel;
+    int lv_experienceBar;
+    int lv_heroNameLabel;
+    int lv_unitWireframe;
+    int lv_infoPaneGroup;
+    int lv_uncontrollableUnitFrame;
+    int lv_uncontrollableUnitPromptLabel;
+    int lv_uncontrollableUnitTitleLabel;
+    int lv_infoPaneUnit;
+    int lv_infoPaneNameLabel;
+    int lv_infoPaneTypeLabel;
+    int lv_infoPaneSubtitle;
+    int lv_commandTargetName;
+    int lv_commandTargetPrompt;
+    int lv_commandTargetImage;
+};
+
+struct gs_customUI {
+    int lv_commandCardBackground;
+    int lv_gameTimer;
+    int lv_cameraFollowButton;
+};
+
+struct gs_backInTimeFrame {
+    fixed lv_facing;
+    fixed lv_slideFacing;
+    point lv_pos;
+    fixed lv_height;
+    bool lv_inFlight;
+    bool lv_followFlight;
+    fixed lv_skidSpeed;
+    fixed lv_superFactor;
+};
+
+struct gs_terrainDetectionRegion {
+    region lv_region;
+    int lv_terrainDetectionType;
+    bool lv_superIce;
+};
+
+struct gs_TempleStoneInlaySwitch {
+    trigger lv_triggerDown;
+    bool lv_oneUseOnlyPermaDown;
+    region lv_innerRegion;
+    region lv_outerRegion;
+    int lv_prevNumOfBanesOnSwitch;
+    int lv_timesPushed;
+    fixed lv_outerHeight;
+    doodad lv_doodad;
+};
+
+struct gs_SlabSwitch {
+    trigger lv_triggerDown;
+    trigger lv_triggerUp;
+    bool lv_oneUseOnlyPermaDown;
+    bool lv_isPermaDown;
+    unit lv_unit;
+    region lv_switchRegion;
+    int lv_prevNumOfBanesOnSwitch;
+    bool lv_runTriggersEveryLoop;
+};
+
+struct gs_LightSwitch {
+    bool lv_state;
+    trigger lv_triggerOn;
+    trigger lv_triggerOff;
+    region lv_switchInnerRegion;
+    int lv_prevNumOfBanesOnSwitch;
+    bool lv_runTriggersEveryLoop;
+    bool lv_oneUseOnlyPermaOn;
+    fixed lv_turnOffAfterTime;
+    color lv_tintColor;
+    fixed lv_hdr;
+    doodad lv_doodad1;
+    doodad lv_doodad2;
+    doodad lv_doodad3;
+    doodad lv_doodad4;
+};
+
+struct gs_LavaPlatform {
+    unit lv_unit;
+    fixed lv_xLength;
+    fixed lv_yLength;
+    trigger lv_enterTrigger;
+    unit lv_enteringUnit;
+};
+
+struct gs_TriangleStrip {
+    fixed[301] lv_pointsX;
+    fixed[301] lv_pointsY;
+    int lv_lastPointIndex;
+    int lv_terrainType;
+    region lv_requiredRegion;
+};
+
+int gv_debugLevel;
+timer gv_entireGameTimer;
+timer gv_timer_gt;
+bool gv_firstInitGame;
+gs_playerSettingEnabled[11] gv_playerSettingIsEnabled;
+int gv_scoreBoard;
+int gv_scoreBoardStatsPanel;
+int gv_scoreBoardMinimizeButton;
+int gv_scoreBoardTitle;
+int gv_scoreBoardWidth;
+int[gv__MAX_PLAYERS + 1] gv_leaderboard_dialogItemGridRowForPlayer;
+timer gv_currentGameTimer;
+bool gv_endGameSaveTeamRun;
+bank[gv__MAX_PLAYERS + 1] gv_IBE2stats;
+bank[gv__MAX_PLAYERS + 1] gv_IBE2statsBAK;
+string gv_IntBankSignatureKeyName;
+gs_DialogItemGrid[2] gv_dialogItemGrid;
+bank[gv__MAX_PLAYERS + 1] gv_IBEopsBanks;
+int[2][2] gv_verticalStatusBarsUI;
+int[4][3] gv_colouredPathsUI;
+int gv_rightSliderAddonDialog;
+int gv_uiBgPortraitCoverup;
+int gv_sliderDialog;
+bool gv_restartTimerStarted;
+int gv_countDownLabel;
+int gv_gameOverDialog;
+int gv_commandsDialog;
+int gv_commandsDialogCloseButton;
+int gv_selectDifficultyDialog;
+int[gv__MAX_PLAYERS + 1] gv_playerViewingTeamsOfPlayer;
+int[gv__MAX_PLAYERS + 1] gv_playerViewingDifficulty;
+int[gv__MAX_PLAYERS + 1] gv_playerViewingSpeed;
+int gv_deathReportDialog;
+int gv_iceBaneDeathReportDialogLabel;
+text[10] gv_allDeathReports;
+int gv_menuDialog;
+int gv_menuButton;
+int gv_helpButton;
+int gv_statsButton;
+int gv_indivButton;
+int gv_teamsButton;
+int gv_playerTeamSelectionLabel;
+int[gv__MAX_PLAYERS + 1] gv_playersTeamButton;
+int gv_statsDialog;
+int gv_statsDialogMenu;
+int gv_statsDialogTitle;
+int gv_statsDialogDifficultyTitle;
+text[gv_statsDialogNumOfColumns + 1] gv_statsDialogColumnsText;
+int[gv_statsDialogNumOfColumns + 1] gv_statsDialogColumnLabelsIndiv;
+int[gv_statsDialogNumOfColumns + 1] gv_statsDialogColumnTitlesIndiv;
+int[3][10] gv_statsDialogColumnLabelsTeams;
+int[3] gv_statsDialogColumnTitlesTeams;
+int gv_statsDialogCloseButton;
+int gv_statsFilterPanel;
+int gv_statsSpeed_Both;
+int gv_statsSpeed_Normal;
+int gv_statsSpeed_Speedy;
+int gv_statsDiff_Both;
+int gv_statsDiff_Normal;
+int gv_statsDiff_Extreme;
+gs_playerStatsPersistent[gv__MAX_PLAYERS + 1] gv_playerStatsPersistent;
+gs_teamStatsPersistent[gv__MAX_PLAYERS + 1][202] gv_teamStatsPersistent;
+gs_gameOverButtons gv_gameOverButtons;
+int gv_minimapBorder;
+gs_gameUI gv_gameUI;
+gs_customUI gv_customUI;
+int gv_selectedDifficulty;
+int gv_selectedSpeed;
+int gv_difficultyCountdownInit;
+int[gv__MAX_PLAYERS + 1] gv_difficultyVotedFor;
+int[gv__MAX_PLAYERS + 1] gv_speedVotedFor;
+int[4] gv_difficultyVoteButtons;
+int gv_selectedDifficultyLabel;
+int gv_selectedSpeedLabel;
+int[2][10] gv_difficultySelectionPlayerLabels;
+playergroup[4] gv_playerVotesLists;
+bool[gv__MAX_PLAYERS + 1] gv_playerClickedExtremeMostRecently;
+bool[gv__MAX_PLAYERS + 1] gv_playerClickedSpeedyMostRecently;
+bool[gv__MAX_PLAYERS + 1] gv_hasSelectedAGameOverOption;
+bool gv_leaderboardShownBeforeRestart;
+bool gv_escaped;
+unit[51] gv_triggeredLevelUnits;
+unit[41] gv_triggeredSpikes;
+bool gv_attackGroundSwitcher;
+int gv_attackGroundSequenceNumber;
+point[21] gv_attackGroundPointsArray;
+int[21] gv_randomIntsForLevel;
+int[11] gv_statusIntsForLevel;
+fixed gv_statusRealForLevel;
+revealer[21] gv_revealers;
+int gv_lvl06HalfLoops;
+bool[11] gv_selectTriggered;
+fixed gv_propelFactor;
+bool[15] gv_isPropeling;
+unit[15] gv_ARTvortexes;
+bool[15] gv_advancedRevivingOn;
+revealer[gv__MAX_PLAYERS + 1] gv_MAP_REVEALERS;
+trigger[gv_totalNumOfLevels + 1] gv_initLevelTriggerForLevel;
+trigger gv_currentLevelExtraPeriodicTrigger;
+trigger gv_currentLevelFinishTrigger;
+unit[2] gv_petKaraks;
+gs_teamVictoryStats gv_TeamVictoryStatsCurrent;
+unit[gv__MAX_PLAYERS + 1] gv_slideHeroes;
+unit[gv__MAX_PLAYERS + 1] gv_slideFacings;
+unit[gv__MAX_PLAYERS + 1] gv_slideShades;
+unit[gv__MAX_PLAYERS + 1] gv_iceBanelingTimeShadow;
+fixed[gv__MAX_PLAYERS + 1] gv_groundHeight;
+unit[gv__MAX_PLAYERS + 1] gv_reviveCircles;
+fixed[gv__MAX_PLAYERS + 1] gv_createRevCircleAtHeight;
+bool[gv__MAX_PLAYERS + 1] gv_makingfacing;
+int[gv__MAX_PLAYERS + 1] gv_lastTerrainTypeOn;
+point[gv__MAX_PLAYERS + 1] gv_lastPointOnSuperIceOn;
+string[gv__MAX_PLAYERS + 1] gv_killedByUnitType;
+bool[gv__MAX_PLAYERS + 1] gv_orderIssuedOnReverseIce;
+fixed[gv__MAX_PLAYERS + 1] gv_reverseAngle;
+fixed[gv__MAX_PLAYERS + 1] gv_nonReverseAngle;
+bool[gv__MAX_PLAYERS + 1] gv_travelingBackwards;
+point[gv__MAX_PLAYERS + 1] gv_targetPoint;
+bool[gv__MAX_PLAYERS + 1] gv_reverseSavingOn;
+bool[gv__MAX_PLAYERS + 1] gv_inFlight;
+bool[gv__MAX_PLAYERS + 1] gv_supressOrders;
+bool[gv__MAX_PLAYERS + 1] gv_isBeingRevived;
+bool[gv__MAX_PLAYERS + 1] gv_followFlight;
+fixed[gv__MAX_PLAYERS + 1] gv_facingChangeInJump;
+fixed[gv__MAX_PLAYERS + 1] gv_skidSpeed;
+fixed[gv__MAX_PLAYERS + 1] gv_skidDirection;
+fixed[gv__MAX_PLAYERS + 1] gv_superFactor;
+int[gv__MAX_PLAYERS + 1] gv_heightLayer;
+point[gv__MAX_PLAYERS + 1] gv_flightMoveToPosition;
+bool[gv__MAX_PLAYERS + 1] gv_isGoingBackInTime;
+bool[gv__MAX_PLAYERS + 1] gv_isTeleporting;
+bool[gv__MAX_PLAYERS + 1] gv_resumeCatapultFromBackInTime;
+int[gv__MAX_PLAYERS + 1] gv_backInTimeFrameIndex;
+int[gv__MAX_PLAYERS + 1] gv_oldestBackInTimeFrameIndex;
+bool[gv__MAX_PLAYERS + 1] gv_forceInFlightStatusOfBackInTimeFrameToFalse;
+bool[gv__MAX_PLAYERS + 1] gv_baneWasArtedThisLoop;
+gs_backInTimeFrame[gv__MAX_PLAYERS + 1][gv_BACK_IN_TIME_FRAME_COUNT + 1] gv_backInTimeFrames;
+int gv_currentLevel;
+int[gv_totalNumOfLevels + 1] gv_currentSelectableLevels;
+int gv_numOfCurrentSelectableLevels;
+int gv_numOfPlayers;
+unitgroup gv_allSlideHeroes;
+playergroup gv_currentGamePlayerGroup;
+playergroup gv_initGamePlayerGroup;
+playergroup gv_playersThatHaveLeft;
+bool gv_initGameIsFinished;
+int gv_numOfLevelsFinished;
+int gv_numOfLevelsFinished_TOTAL;
+int gv_numOfLevelsStarted_TOTAL;
+bool gv_transitionPhase;
+bool[gv_totalNumOfLevels + 1] gv_levelIsFinished;
+region[10] gv_finishRegions;
+int[10] gv_finishingPlayers;
+int gv_maxFinishRegionIndex;
+bool gv_currentLevel_ignoreTerrainHeight;
+region gv_currentLevelRegion;
+region gv_currentMinimapRegion;
+gs_terrainDetectionRegion[gv_MAX_TERRAIN_DETECTION_PRIORITY_INDEX + 1][gv_MAX_REGION_INDEX_PER_TERRAIN_DETECTION_PRIORITY + 1] gv_terrainDetectionRegions;
+int[gv_MAX_TERRAIN_DETECTION_PRIORITY_INDEX + 1] gv_maxTerrainDetecRegionIndexForPriority;
+gs_TriangleStrip[gv_MAX_TRIANGLE_STRIP_INDEX + 1] gv_currentTriangleStrips;
+int gv_currentMaxTriangleStripIndex;
+region gv_currentSpawnRegion;
+bool[gv__MAX_PLAYERS + 1] gv_rightMouseDown;
+fixed[gv__MAX_PLAYERS + 1] gv_rightMouseDownX;
+fixed[gv__MAX_PLAYERS + 1] gv_rightMouseDownY;
+bool[gv__MAX_PLAYERS + 1] gv_dontMoveOnRevSpawn;
+bool[gv__MAX_PLAYERS + 1] gv_following;
+bool[gv__MAX_PLAYERS + 1] gv_permanentSwitchOn;
+bool[gv__MAX_PLAYERS + 1] gv_autoSelectOn;
+int[gv__MAX_PLAYERS + 1] gv_kickVotes;
+bool[gv__MAX_PLAYERS + 1][gv__MAX_PLAYERS + 1] gv_kickVotesWho;
+int[16] gv_playerNumForColourNum;
+int[gv__MAX_PLAYERS + 1][2] gv_playerStats;
+fixed[gv_MAX_ICE_WHEELS + 1] gv_iceWheelAngles;
+fixed[gv_MAX_ICE_WHEELS + 1] gv_iceWheelAngleIncrement;
+unitgroup[gv_MAX_ICE_WHEELS + 1] gv_iceWheelOuterComponents;
+unit[gv_MAX_ICE_WHEELS + 1] gv_iceWheelCentreComponent;
+gs_TempleStoneInlaySwitch[gv_MAX_STONE_INLAY_SWITCH_INDEX + 1] gv_stoneInlaySwitches;
+int gv_numOfStoneInlaySwitches;
+int gv_numOfSlabSwitches;
+gs_SlabSwitch[gv_MAX_SLAB_SWITCH_INDEX + 1] gv_slabSwitches;
+gs_LightSwitch[gv_MAX_LIGHT_SWITCH_INDEX + 1] gv_lightSwitches;
+int gv_numOfLightSwitches;
+fixed gv_PORTAL_TRANSIT_TIME;
+int gv_numOfLavaPlatforms;
+bool[gv__MAX_PLAYERS + 1] gv_playerStartingFallingIntoLava;
+int[gv__MAX_PLAYERS + 1] gv_playerCurrentLavaPlatformIndex;
+gs_LavaPlatform[gv_MAX_LAVA_PLATFORM_INDEX + 1] gv_lavaPlatforms;
+int[gv__MAX_PLAYERS + 1][201] gv_teamSortedIndexes;
