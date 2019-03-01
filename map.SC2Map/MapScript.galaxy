@@ -23025,17 +23025,6 @@ bool gt_initLevel26_Func(bool testConds, bool runActions) {
     gf_addFinishRegion(RegionFromId(569));
     gv_currentLevelFinishTrigger = gt_finishTriggerLVL26;
     gv_randomIntsForLevel[0] = RandomInt(0, 1);
-    // gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(560));
-    // gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(563));
-    // gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(559));
-    // gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(567));
-    // gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(576));
-    // gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(575));
-    // gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(565));
-    // gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(564));
-    // gf_NewTerrainDetectionRegionForLevel(1, RegionFromId(566));
-    // gf_NewTerrainDetectionRegionForLevel(1, RegionFromId(574));
-    // gf_NewTerrainDetectionRegionForLevel(8, RegionFromId(568));
     UnitCreate(1, "Lyote", 0, 15, PointFromId(5903), 270.0);
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5973)), c_orderQueueReplace);
     UnitCreate(1, "Lyote", 0, 15, PointFromId(5977), 270.0);
@@ -23053,7 +23042,7 @@ bool gt_initLevel26_Func(bool testConds, bool runActions) {
         UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5888)), c_orderQueueReplace);
         UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4939)), c_orderQueueAddToEnd);
     }
-    libNtve_gf_CreateUnitsWithDefaultFacing(1, "PickupChronoRiftCharge", c_unitCreateIgnorePlacement, 0, PointFromId(1539));
+    // libNtve_gf_CreateUnitsWithDefaultFacing(1, "PickupChronoRiftCharge", c_unitCreateIgnorePlacement, 0, PointFromId(1539));
     gf_setTriggersOnOrOffLevel26(true);
     TriggerExecute(gt_lvl26PatrolLoop1, true, false);
     return true;
@@ -23078,14 +23067,14 @@ bool gt_lvl26PatrolLoop1_Func(bool testConds, bool runActions) {
     }
     lv_hostileType = "Lyote";
     if (gf_difficultyIsExtreme()) {
-        lv_wait = 3.5;
-        lv_a = 0.15;
-        lv_b = 0.75;
+        lv_wait = 2.25;
+        lv_a = 0.07;
+        lv_b = 1.0;
     }
     else {
-        lv_wait = 4.8;
-        lv_a = 0.2;
-        lv_b = 0.8;
+        lv_wait = 3.2;
+        lv_a = 0.10;
+        lv_b = 1.0;
     }
     auto7C5E54E5_ae = lv_b;
     auto7C5E54E5_ai = lv_a;
@@ -23093,38 +23082,39 @@ bool gt_lvl26PatrolLoop1_Func(bool testConds, bool runActions) {
     for (; ((auto7C5E54E5_ai >= 0) && (lv_r <= auto7C5E54E5_ae)) || ((auto7C5E54E5_ai <= 0) && (lv_r >= auto7C5E54E5_ae)); lv_r += auto7C5E54E5_ai) {
         lv_rand = RandomInt(1, 3);
         if (lv_rand != 1) {
-            gf_CreateUnitOnPointNameRange(lv_hostileType, 15, false, "lvl26p3_", 1, 8, lv_r, false, AbilityCommand("move", 0));
+            gf_CreateUnitOnPointNameRange(lv_hostileType, 15, false, "lvl26p3_", 1, 9, lv_r, false, AbilityCommand("move", 0));
         }
         else {
         }
-        if (lv_rand != 2) {
-            gf_CreateUnitOnPointNameRange(lv_hostileType, 15, false, "lvl26p2_", 1, 11, lv_r + 0.075, false, AbilityCommand("move", 0));
+        if (lv_rand != 1 && lv_rand != 2) {
+            gf_CreateUnitOnPointNameRange(lv_hostileType, 15, false, "lvl26p2_", 12, 2, lv_r + 0.075, false, AbilityCommand("move", 0));
         }
         else {
         }
         if (lv_rand != 3) {
-            gf_CreateUnitOnPointNameRange(lv_hostileType, 15, false, "lvl26p1_", 1, 10, lv_r + 0.15, false, AbilityCommand("move", 0));
+            gf_CreateUnitOnPointNameRange(lv_hostileType, 15, false, "lvl26p1_", 1, 11, lv_r + 0.15, false, AbilityCommand("move", 0));
         }
         else {
         }
     }
     while (gv_currentLevel == 26) {
-        lv_rand = RandomInt(1, 3);
+        lv_rand = RandomInt(1, 4);
         if (lv_rand != 1) {
             UnitCreate(1, lv_hostileType, 0, 15, PointFromId(5945), 270.0);
-            gf_AddPointNameRangeToUnitOrders(UnitLastCreated(), false, "lvl26p3_", 2, 8, AbilityCommand("move", 0));
+            gf_AddPointNameRangeToUnitOrders(UnitLastCreated(), false, "lvl26p3_", 2, 9, AbilityCommand("move", 0));
         }
         else {
         }
-        if (lv_rand != 2) {
-            UnitCreate(1, lv_hostileType, 0, 15, PointFromId(5284), 270.0);
-            gf_AddPointNameRangeToUnitOrders(UnitLastCreated(), false, "lvl26p2_", 2, 11, AbilityCommand("move", 0));
+        if (lv_rand != 2 || lv_rand != 4) {
+            // UnitCreate(1, lv_hostileType, 0, 15, PointFromId(5284), 270.0);
+            UnitCreate(1, lv_hostileType, 0, 15, PointFromName("lvl26p2_st"), 270.0);
+            gf_AddPointNameRangeToUnitOrders(UnitLastCreated(), false, "lvl26p2_", 12, 2, AbilityCommand("move", 0));
         }
         else {
         }
         if (lv_rand != 3) {
             UnitCreate(1, lv_hostileType, 0, 15, PointFromId(5946), 270.0);
-            gf_AddPointNameRangeToUnitOrders(UnitLastCreated(), false, "lvl26p1_", 2, 10, AbilityCommand("move", 0));
+            gf_AddPointNameRangeToUnitOrders(UnitLastCreated(), false, "lvl26p1_", 2, 11, AbilityCommand("move", 0));
         }
         else {
         }
@@ -23169,15 +23159,15 @@ bool gt_lvl26Catapult01_Func(bool testConds, bool runActions) {
     if (!runActions) {
         return true;
     }
-    gf_CatapultAnimIfAlive(UnitFromId(5290), 0, 3.4, EventUnit());
-    gf_CatapultAliveUnit(EventUnit(), 5.0, 0.75, 44.97, 0.15, true, 0.4, -1.0);
+    // gf_CatapultAnimIfAlive(UnitFromId(5290), 0, 3.4, EventUnit());
+    // gf_CatapultAliveUnit(EventUnit(), 5.0, 0.75, 44.97, 0.15, true, 0.4, -1.0);
     return true;
 }
 
 void gt_E34D64A8_Init() {
     gt_lvl26Catapult01 = TriggerCreate("gt_lvl26Catapult01_Func");
     TriggerEnable(gt_lvl26Catapult01, false);
-    TriggerAddEventUnitRegion(gt_lvl26Catapult01, null, RegionFromId(575), true);
+    // TriggerAddEventUnitRegion(gt_lvl26Catapult01, null, RegionFromId(575), true);
 }
 
 bool gt_finishTriggerLVL26_Func(bool testConds, bool runActions) {
