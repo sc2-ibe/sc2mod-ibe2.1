@@ -6890,7 +6890,6 @@ bool auto_gf_3C647A74_TriggerFunc(bool testConds, bool runActions) {
         PlayerGroupLoopEnd();
         UnitIssueOrder(gv_slideHeroes[lp_player], Order(AbilityCommand("stop", 0)), c_orderQueueReplace);
         UnitIssueOrder(gv_slideFacings[lp_player], Order(AbilityCommand("stop", 0)), c_orderQueueReplace);
-        libNtve_gf_MakeUnitUncommandable(gv_slideHeroes[lp_player], true);
         libNtve_gf_ShowHideUnit(gv_slideHeroes[lp_player], false);
         UnitSetFacing(gv_slideHeroes[lp_player], UnitGetFacing(gv_slideHeroes[lp_player]), 0.0);
         UnitSetFacing(gv_slideFacings[lp_player], UnitGetFacing(gv_slideFacings[lp_player]), 0.0);
@@ -6911,7 +6910,6 @@ bool auto_gf_3C647A74_TriggerFunc(bool testConds, bool runActions) {
         }
         else {
         }
-        libNtve_gf_MakeUnitUncommandable(gv_slideHeroes[lp_player], false);
         libNtve_gf_ShowHideUnit(gv_slideHeroes[lp_player], true);
         gv_isTeleporting[lp_player] = false;
         gf_slideN(lp_player, 0.275, 0.25);
@@ -24073,9 +24071,12 @@ bool gt_OrderIssued_Func(bool testConds, bool runActions) {
                     else {
                     }
                 }
+                else if (gv_isTeleporting[lv_n] || gv_supressOrders[lv_n]) {
+                    UnitIssueOrder(EventUnit(), Order(AbilityCommand("stop", 0)), c_orderQueueReplace);
+                }
                 else {
                     gf_evaluatePositionN(lv_n);
-                    if (gv_lastTerrainTypeOn[lv_n] != SURFACE_STRAIGHT_ICE && !gv_supressOrders[lv_n]) {
+                    if (gv_lastTerrainTypeOn[lv_n] != SURFACE_STRAIGHT_ICE) {
                         gv_targetPoint[lv_n] = OrderGetTargetPosition(EventUnitOrder());
                         gv_makingfacing[lv_n] = false;
                         
