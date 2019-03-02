@@ -3188,8 +3188,19 @@ void gf_cancelAllKickVotesOfPlayer(int lp_player) {
 
 bool gf_thereIsEnoughKickVotesForPlayer(int lp_player) {
     int lv_n;
+    int humans_number = 0;
+    int i;
+    int tmp_player;
+
+    for (i = 1; i <= PlayerGroupCount(PlayerGroupActive()); i += 1) {
+        tmp_player = PlayerGroupPlayer(PlayerGroupActive(), i);
+        if (PlayerType(tmp_player) == c_playerTypeUser) {
+            humans_number += 1;
+        }
+    }
+    
     lv_n = lp_player;
-    if (IntToFixed(gv_kickVotes[lv_n]) > ((IntToFixed(PlayerGroupCount(PlayerGroupActive())) - 0.0) * 0.65)) {
+    if (IntToFixed(gv_kickVotes[lv_n]) > ((IntToFixed(humans_number) - 0.0) * 0.65)) {
         return true;
     }
     else {
@@ -8845,7 +8856,7 @@ bool gt_difficultyVoting_Func(bool testConds, bool runActions) {
     autoFA8274DE_p = 1;
     for (; autoFA8274DE_p <= PlayerGroupCount(autoFA8274DE_g); autoFA8274DE_p += BoolToInt(lv_n == PlayerGroupPlayer(autoFA8274DE_g, autoFA8274DE_p))) {
         lv_n = PlayerGroupPlayer(autoFA8274DE_g, autoFA8274DE_p);
-        if ((PlayerType(lv_n) != c_playerTypeComputer) && ((gv_difficultyVotedFor[lv_n] == 0) || (gv_speedVotedFor[lv_n] == 0))) {
+        if ((PlayerType(lv_n) == c_playerTypeUser) && ((gv_difficultyVotedFor[lv_n] == 0) || (gv_speedVotedFor[lv_n] == 0))) {
             lv_all = false;
             break;
         }
