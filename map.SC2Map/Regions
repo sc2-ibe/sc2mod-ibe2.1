@@ -4447,6 +4447,7 @@
     <region id="384">
         <name value="lvl19LowPDeath"/>
         <color value="255,255,255,0"/>
+        <invisible/>
         <shape type="rect">
             <quad value="106.754,79.5144,123.3886,101.0266"/>
         </shape>
@@ -4498,6 +4499,7 @@
     <region id="387">
         <name value="lvl19Region"/>
         <color value="255,255,255,255"/>
+        <invisible/>
         <shape type="rect">
             <quad value="107.6806,81.658,168.377,101.5573"/>
         </shape>
