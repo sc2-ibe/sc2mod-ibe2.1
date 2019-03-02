@@ -2117,6 +2117,7 @@
     </region>
     <region id="258">
         <name value="lvl12HideUnitsRegion"/>
+        <invisible/>
         <shape type="rect">
             <quad value="0.0683,168.3732,39.52,191.6406"/>
         </shape>
@@ -2541,12 +2542,14 @@
     <region id="265">
         <name value="lvl12LowPDeath"/>
         <color value="255,255,255,0"/>
+        <invisible/>
         <shape type="rect">
             <quad value="4.9355,168.215,41.5905,192.8471"/>
         </shape>
     </region>
     <region id="266">
         <name value="lvl12Region"/>
+        <invisible/>
         <shape type="rect">
             <quad value="13.946,171.5573,37.8808,190.5573"/>
         </shape>
