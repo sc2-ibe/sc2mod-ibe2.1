@@ -23671,7 +23671,8 @@ bool gt_OrderIssued_Func(bool testConds, bool runActions) {
                     }
                     else {
                         UIDisplayMessage(PlayerGroupSingle(EventPlayer()), c_messageAreaError, StringExternal("Param/Value/E9215E52"));
-                        UnitIssueOrder(EventUnit(), Order(AbilityCommand("stop", 0)), c_orderQueueReplace);
+                        UnitIssueOrder(gv_slideHeroes[lv_n], Order(AbilityCommand("stop", 0)), c_orderQueueReplace);
+                        UnitIssueOrder(gv_slideFacings[lv_n], Order(AbilityCommand("stop", 0)), c_orderQueueReplace);
                     }
                 }
             }
