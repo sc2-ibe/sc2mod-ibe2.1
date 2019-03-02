@@ -26,10 +26,10 @@ bool gt_initLevel16_Func(bool testConds, bool runActions) {
 
     // bears
     if (gf_difficultyIsExtreme()) {
-        lv_bearMaxIndex = 35;
+        lv_bearMaxIndex = 29;
     }
     else {
-        lv_bearMaxIndex = 22;
+        lv_bearMaxIndex = 21;
     }
     IntLoopBegin(0, lv_bearMaxIndex);
     for (; !(IntLoopDone()); IntLoopStep()) {
@@ -266,7 +266,7 @@ bool gt_lvl16Catapult1_Func(bool testConds, bool runActions) {
     if (!runActions) {
         return true;
     }
-    gf_CatapultIceBaneling(UnitGetOwner(EventUnit()), 10.0, 4.0, 135.0, 0.0, true, 0.4, 0.0, false);
+    gf_CatapultIceBaneling(UnitGetOwner(EventUnit()), 11.0, 4.0, 180.0, 0.0, true, 0.4, 0.0, false);
     gf_CatapultAnimIfAlive(UnitFromId(4928), 2, 3.5, EventUnit());
     return true;
 }

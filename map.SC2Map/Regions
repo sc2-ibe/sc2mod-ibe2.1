@@ -12036,6 +12036,7 @@
     <region id="364">
         <name value="lvl18LowPDeath"/>
         <color value="255,255,255,0"/>
+        <invisible/>
         <shape type="rect">
             <quad value="217.9411,101.4626,254.0468,146.2912"/>
         </shape>
@@ -12229,13 +12230,13 @@
     <region id="4">
         <name value="lvl16btn"/>
         <shape type="rect">
-            <quad value="223.0324,135.295,225.0234,136.9831"/>
+            <quad value="223.0107,135.6562,225.0017,137.3444"/>
         </shape>
     </region>
     <region id="5">
         <name value="lvl16catab"/>
         <shape type="rect">
-            <quad value="222.3593,128.3581,223.8151,129.6362"/>
+            <quad value="222.8664,118.8486,224.3222,120.1267"/>
         </shape>
     </region>
     <region id="487">
