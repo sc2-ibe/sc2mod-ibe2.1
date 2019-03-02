@@ -12252,6 +12252,9 @@
         <shape type="rect">
             <quad value="30.871,217.3088,33.7502,220.6762"/>
         </shape>
+        <shape type="rect">
+            <quad value="13.8417,230.3352,16.1584,232.6647"/>
+        </shape>
     </region>
     <region id="7">
         <name value="lvl01_ex_bush"/>
