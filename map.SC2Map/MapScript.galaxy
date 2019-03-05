@@ -7325,6 +7325,7 @@ bool auto_gf_F7DC66BD_TriggerFunc(bool testConds, bool runActions) {
     gv_isBeingRevived[lv_m] = false;
     UnitRemove(lv_revCircleToRemove);
     UnitSetPropertyFixed(gv_slideHeroes[lv_m], c_unitPropLife, 50.0);
+    UnitSetPropertyFixed(gv_slideHeroes[lv_m], c_unitPropEnergy, 50.0);
     PlayerModifyPropertyInt(lv_m, c_playerPropMinerals, c_playerPropOperSetTo, 1000);
     if (lp_autoSelect == true) {
         UnitClearSelection(lv_m);
