@@ -12,6 +12,9 @@
         <AttributeHidden Namespace="999" Id="3000"/>
         <AttributeHidden Namespace="999" Id="3010"/>
         <AttributeHidden Namespace="999" Id="3015"/>
+        <AttributeHidden Namespace="999" Id="3004"/>
+        <AttributeHidden Namespace="999" Id="3003"/>
+        <AttributeHidden Namespace="999" Id="3001"/>
         <Attribute Namespace="999" Id="1001">
             <Default>
                 <Slot Id="Global"/>
