@@ -22,6 +22,7 @@ const int SURFACE_LAND = 3; // ,6
 // ===
 // ===
 
+const int COMPUTER_PLAYERS_CAP = 4;
 const bool gv_DEBUG_ON = true;
 const int gv_MAJOR_VERSION = 21;
 const int gv_MINOR_VERSION = 8;

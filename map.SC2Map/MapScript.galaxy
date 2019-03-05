@@ -7860,9 +7860,24 @@ bool gt_initOnlyOnce_Func(bool testConds, bool runActions) {
     playergroup autoAF60B8E7_g;
     int autoAF60B8E7_p;
     int lv_n;
+    int player;
+    int tmp;
     if (!runActions) {
         return true;
     }
+
+    Wait(0.0625, c_timeGame);
+    tmp = 0;
+    for (lv_n = 1; lv_n <= PlayerGroupCount(PlayerGroupActive()); lv_n += 1) {
+        player = PlayerGroupPlayer(PlayerGroupActive(), lv_n);
+        if (PlayerType(player) == c_playerTypeComputer) {
+            tmp += 1;
+            if (tmp > COMPUTER_PLAYERS_CAP) {
+                GameOver(player, c_gameOverTie, false, false);
+            }
+        }
+    }
+    
     VisEnable(c_visTypeMask, true);
     VisEnable(c_visTypeFog, true);
     UnitSetTeamColorIndex(UnitFromId(5), 1);
@@ -7885,46 +7900,7 @@ bool gt_initOnlyOnce_Func(bool testConds, bool runActions) {
     TriggerEnable(libSCDH_gt_KerriganPsiStrike, false);
     SoundtrackPlay(PlayerGroupActive(), c_soundtrackCategoryAmbience, "winterWind", c_soundtrackCueAny, c_soundtrackIndexAny, true);
     SoundChannelSetVolume(PlayerGroupAll(), c_soundCategoryAmbient, 50.0, 0.0);
-    if (PlayerGroupHasPlayer(PlayerGroupActive(), 1) == true) {
-    }
-    else {
-    }
-    if (PlayerGroupHasPlayer(PlayerGroupActive(), 2) == true) {
-    }
-    else {
-    }
-    if (PlayerGroupHasPlayer(PlayerGroupActive(), 3) == true) {
-    }
-    else {
-    }
-    if (PlayerGroupHasPlayer(PlayerGroupActive(), 4) == true) {
-    }
-    else {
-    }
-    if (PlayerGroupHasPlayer(PlayerGroupActive(), 5) == true) {
-    }
-    else {
-    }
-    if (PlayerGroupHasPlayer(PlayerGroupActive(), 6) == true) {
-    }
-    else {
-    }
-    if (PlayerGroupHasPlayer(PlayerGroupActive(), 7) == true) {
-    }
-    else {
-    }
-    if (PlayerGroupHasPlayer(PlayerGroupActive(), 8) == true) {
-    }
-    else {
-    }
-    if (PlayerGroupHasPlayer(PlayerGroupActive(), 9) == true) {
-    }
-    else {
-    }
-    if (PlayerGroupHasPlayer(PlayerGroupActive(), 10) == true) {
-    }
-    else {
-    }
+
     libNtve_gf_PreloadUnit("IceBaneling", false);
     libNtve_gf_PreloadModelObject("Baneling", false);
     libNtve_gf_PreloadModelObject("BanelingDeath", false);
