@@ -9866,11 +9866,11 @@ bool gt_startCurrentLevel_Func(bool testConds, bool runActions) {
         UnitClearSelection(lv_n);
         UnitSelect(gv_slideHeroes[lv_n], lv_n, true);
     }
-    gv_transitionPhase = false;
     gv_numOfLevelsStarted_TOTAL += 1;
+    Wait(0.5, c_timeGame);
+    gv_transitionPhase = false;
     gs_chal_start(gv_currentLevel);
-    // TODO: is this wait needed?
-    Wait(1.0, c_timeGame);
+    Wait(0.5, c_timeGame);
     if (((gv_numOfLevelsFinished == 10) || (gv_numOfLevelsFinished == 20)) || (((gv_numOfLevelsFinished == 5) || (gv_numOfLevelsFinished == 15)) && (gv_numOfPlayers >= 8))) {
         auto5F1EB700_g = gv_currentGamePlayerGroup;
         auto5F1EB700_p = 1;
@@ -9971,7 +9971,6 @@ bool gt_finishLevel_Func(bool testConds, bool runActions) {
     }
     CinematicFade(false, 1.5, c_fadeStyleNormal, Color(0.0, 0.0, 0.0), 0.0, true);
     UISetMiniMapCameraFoVVisible(false);
-    gv_transitionPhase = true;
     UIDisplayMessage(PlayerGroupAll(), c_messageAreaCinematic, StringExternal("Param/Value/F4B67017") + (IntToText(gv_numOfLevelsFinished) + StringExternal("Param/Value/D529CAA4")));
     lv_rand = RandomInt(0, 100);
     if (lv_rand < 31) {
@@ -9991,6 +9990,7 @@ bool gt_finishLevel_Func(bool testConds, bool runActions) {
         }
     }
     Wait(3.0, c_timeReal);
+    gv_transitionPhase = true;
     TriggerExecute(gt_nextLevel, true, false);
     Wait(4.0, c_timeGame);
     if (gv_numOfLevelsFinished != gv_totalNumOfLevels) {
