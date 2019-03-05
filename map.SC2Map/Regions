@@ -12165,4 +12165,11 @@
             <height value="0.813"/>
         </shape>
     </region>
+    <region id="10">
+        <name value="lvl02_ex_doodads"/>
+        <shape type="circle">
+            <center value="70.783,223.9804"/>
+            <radius value="0.863"/>
+        </shape>
+    </region>
 </Regions>
