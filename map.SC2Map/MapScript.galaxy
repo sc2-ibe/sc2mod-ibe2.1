@@ -4229,6 +4229,7 @@ void gf_checkForFinish() {
     }
 }
 
+static int[gv__MAX_PLAYERS + 1] last_pos_synced;
 void gf_slideN(int lp_player, fixed lp_moveFactor, fixed lp_turnTime) {
     point lv_location;
     int lv_n;
@@ -4237,7 +4238,7 @@ void gf_slideN(int lp_player, fixed lp_moveFactor, fixed lp_turnTime) {
     lv_moveOffset = 1.1;
     lv_n = lp_player;
     lv_moveOffset = lp_moveFactor;
-    lv_prevTerrainType = gv_lastTerrainTypeOn[lv_n];
+    lv_prevTerrainType = last_pos_synced[lv_n];
     lv_location = UnitGetPosition(gv_slideHeroes[lv_n]);
     if (
         (UnitIsAlive(gv_slideHeroes[lv_n]) == true) && 
@@ -4253,6 +4254,7 @@ void gf_slideN(int lp_player, fixed lp_moveFactor, fixed lp_turnTime) {
             }
         }
         gf_evaluatePositionN(lv_n);
+        last_pos_synced[lv_n] = gv_lastTerrainTypeOn[lv_n];
 
         // transition: super fast ice -> *
         if (
@@ -4316,7 +4318,7 @@ void gf_slideN(int lp_player, fixed lp_moveFactor, fixed lp_turnTime) {
             gf_setPlayerOnStraightIce(lv_n, lv_moveOffset, lp_turnTime, lv_location);
         }
         else {
-            if (lv_prevTerrainType == 1) {
+            if (lv_prevTerrainType == SURFACE_STRAIGHT_ICE) {
                 UnitIssueOrder(gv_slideHeroes[lv_n], Order(AbilityCommand("stop", 0)), c_orderQueueReplace);
             }
             else {
@@ -22359,7 +22361,7 @@ bool gt_gameLoop_Func(bool testConds, bool runActions) {
     auto2672CE47_p = 1;
     for (; auto2672CE47_p <= PlayerGroupCount(auto2672CE47_g); auto2672CE47_p += BoolToInt(lv_n == PlayerGroupPlayer(auto2672CE47_g, auto2672CE47_p))) {
         lv_n = PlayerGroupPlayer(auto2672CE47_g, auto2672CE47_p);
-        gf_backInTime(lv_n);
+        // gf_backInTime(lv_n);
         gf_playerRingRevOtherPlayers(lv_n);
         if (
             ((gv_inFlight[lv_n] == false) && 
@@ -22635,7 +22637,6 @@ bool gt_OrderIssued_Func(bool testConds, bool runActions) {
                     else {
                         UIDisplayMessage(PlayerGroupSingle(EventPlayer()), c_messageAreaError, StringExternal("Param/Value/E9215E52"));
                         UnitIssueOrder(gv_slideHeroes[lv_n], Order(AbilityCommand("stop", 0)), c_orderQueueReplace);
-                        UnitIssueOrder(gv_slideFacings[lv_n], Order(AbilityCommand("stop", 0)), c_orderQueueReplace);
                     }
                 }
             }
