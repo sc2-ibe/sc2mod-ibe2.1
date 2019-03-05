@@ -292,13 +292,16 @@ bool gt_lvl06UfoPatrol01_Func(bool testConds, bool runActions) {
     if (!runActions) {
         return true;
     }
+
+    Wait(2.5, c_timeGame);
     while (gv_currentLevel == 6) {
         if (gf_difficultyIsExtreme()) {
-            Wait(RandomFixed(2.0, 7.0), c_timeGame);
+            Wait(RandomFixed(1.0, 3.5), c_timeGame);
         }
         else {
-            Wait(RandomFixed(2.0, 3.0), c_timeGame);
+            Wait(1.0, c_timeGame);
         }
+
         lv_random = RandomInt(0, 3);
         UnitSetHeight(gv_triggeredLevelUnits[lv_random], 1.5, 0.2);
         if (gf_difficultyIsExtreme()) {
@@ -308,6 +311,13 @@ bool gt_lvl06UfoPatrol01_Func(bool testConds, bool runActions) {
             Wait(3.0, c_timeGame);
         }
         UnitSetHeight(gv_triggeredLevelUnits[lv_random], 0.0, 0.2);
+
+        if (gf_difficultyIsExtreme()) {
+            Wait(RandomFixed(1.0, 3.5), c_timeGame);
+        }
+        else {
+            Wait(RandomFixed(1.0, 2.0), c_timeGame);
+        }
     }
     return true;
 }

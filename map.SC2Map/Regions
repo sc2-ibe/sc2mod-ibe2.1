@@ -787,7 +787,7 @@
     <region id="133">
         <name value="lvl06SpawnRegion"/>
         <shape type="rect">
-            <quad value="129.4934,137.164,134.582,142.72"/>
+            <quad value="129.2292,136.6108,134.773,140.3896"/>
         </shape>
     </region>
     <region id="134">
