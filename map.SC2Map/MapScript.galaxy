@@ -8392,7 +8392,7 @@ bool gt_updateTimerLoop_Func(bool testConds, bool runActions) {
     }
     while (true) {
         libNtve_gf_SetDialogItemText(gv_customUI.lv_gameTimer, TextTimeFormat(StringToText("<hour2/>:<min2/>:<sec2/>"), FixedToInt(TimerGetElapsed(gv_currentGameTimer))), PlayerGroupAll());
-        Wait(1.0, c_timeGame);
+        Wait(1.0, c_timeReal);
     }
     return true;
 }
