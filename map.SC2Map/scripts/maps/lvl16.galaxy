@@ -124,12 +124,6 @@ bool gt_initLevel16_Func(bool testConds, bool runActions) {
     UnitGroupAddUnitGroup(gv_iceWheelOuterComponents[2], UnitLastCreatedGroup());
     gv_iceWheelAngles[2] = 24.5;
 
-    // swing crystal
-    for (i = 0; i < 4 * 4; i += 1) {
-        UnitCreate(1, "iceRingComponent", 0, 15, PointFromName("lvl16_cswing" + IntToString(i / 4 + 1) + "_1"), libNtve_gf_RandomAngle());
-        gv_triggeredLevelUnits[4 + i] = UnitLastCreated();
-    }
-
     //
     libNtve_gf_CreateUnitsWithDefaultFacing(1, "iceRingComponent", 0, 15, PointFromId(4726));
     gv_iceWheelCentreComponent[3] = UnitLastCreated();
@@ -215,13 +209,6 @@ bool gt_lvl16ExtraPeriodic_Func(bool testConds, bool runActions) {
     else {
         gf_rotateIceWheelDoubleEntry(2, -2.6, 3.7, 36.0, PointFromId(3883));
         gf_rotateIceWheelStick(3, 5.0, 2.8, true);
-    }
-
-    for (lv_n = 0; lv_n < 4; lv_n += 1) {
-        gf_SwingIceLineComponentBySineTime(gv_triggeredLevelUnits[4 + lv_n * 4], 2.125, PointFromName("lvl16_cswing" + IntToString(lv_n + 1) + "_1"), PointFromName("lvl16_cswing" + IntToString(lv_n + 1) + "_2"));
-        UnitSetPosition(gv_triggeredLevelUnits[4 + (lv_n * 4) + 1], PointWithOffsetPolar(UnitGetPosition(gv_triggeredLevelUnits[4 + lv_n * 4]), 0.5, 270.0), true);
-        UnitSetPosition(gv_triggeredLevelUnits[4 + (lv_n * 4) + 2], PointWithOffsetPolar(UnitGetPosition(gv_triggeredLevelUnits[4 + lv_n * 4]), 1.0, 270.0), true);
-        UnitSetPosition(gv_triggeredLevelUnits[4 + (lv_n * 4) + 3], PointWithOffsetPolar(UnitGetPosition(gv_triggeredLevelUnits[4 + lv_n * 4]), 1.5, 270.0), true);
     }
 
     UnitGroupLoopBegin(UnitGroup("Marine2", c_playerAny, gv_currentLevelRegion, UnitFilter(0, 0, 1 << c_targetFilterMissile, (1 << (c_targetFilterDead - 32)) | (1 << (c_targetFilterHidden - 32))), 0));
