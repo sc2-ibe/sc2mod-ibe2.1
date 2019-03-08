@@ -1,0 +1,441 @@
+bool gt_initLevel24_Func(bool testConds, bool runActions) {
+    bool lv_onORoff;
+    int lv_numHostiles;
+    int lv_zColor;
+    int lv_i;
+    lv_onORoff = true;
+    if (!runActions) {
+        return true;
+    }
+    gv_currentLevelRegion = RegionFromId(515);
+    gv_currentSpawnRegion = RegionFromId(514);
+    gv_currentMinimapRegion = RegionFromId(516);
+    gv_currentLevel_ignoreTerrainHeight = true;
+    gf_addFinishRegion(RegionFromId(506));
+    gv_currentLevelFinishTrigger = gt_finishTriggerLVL24;
+    gv_randomIntsForLevel[0] = RandomInt(0, 1);
+
+    gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(513));
+    gf_NewTerrainDetectionRegionForLevel(9, RegionFromId(527));
+
+    gf_NewSlabSwitch(UnitFromId(5683), RegionFromId(503), true, gt_lvl24SlabSwitchDown, gt_lvl24SlabSwitchUp, true);
+    UnitIssueOrder(UnitFromId(5778), Order(AbilityCommand("SecurityGateStraightHorizontal", 0)), c_orderQueueReplace);
+
+    UnitCreate(1, "RedstoneLavaCritter", 0, 15, PointFromId(1431), 180.0);
+    ActorSend(libNtve_gf_MainActorofUnit(UnitLastCreated()), libNtve_gf_SetTintColor(Color(0.0, 65.1, 100.0), 2.0, 0.0));
+    UnitSetPropertyFixed(UnitLastCreated(), c_unitPropMovementSpeed, 4.0);
+    gf_AddPointNameRangeToUnitOrders(UnitLastCreated(), false, "Point ", 473, 475, AbilityCommand("move", 1));
+    if (gf_difficultyIsExtreme()) {
+        UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(1635)), c_orderQueueAddToEnd);
+    }
+    else {
+        UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(1634)), c_orderQueueAddToEnd);
+    }
+    UnitCreate(1, "UrsadakCalfSmall", 0, 15, PointFromId(1447), libNtve_gf_RandomAngle());
+    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(1448)), c_orderQueueReplace);
+    UnitCreate(1, "UrsadakCalfSmall", 0, 15, PointFromId(1451), libNtve_gf_RandomAngle());
+    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(1492)), c_orderQueueReplace);
+    UnitCreate(1, "UrsadakFemale", 0, 15, PointFromId(5922), libNtve_gf_RandomAngle());
+    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5921)), c_orderQueueReplace);
+    if (gf_difficultyIsExtreme()) {
+        UnitCreate(1, "UrsadakCalfSmallMinimapVis", 0, 0, libNtve_gf_RandomPointBetweenPoints(PointFromId(5804), PointFromId(5805)), libNtve_gf_RandomAngle());
+        UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5804)), c_orderQueueReplace);
+        UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5805)), c_orderQueueAddToEnd);
+        UnitSetCustomValue(UnitLastCreated(), 0, 1.0);
+        gf_CreateColoredZealotAtPoint(1, PointFromId(1445));
+        UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(1446)), c_orderQueueAddToEnd);
+        UnitCreate(1, "UrsadakCalfSmall", 0, 15, PointFromId(1450), libNtve_gf_RandomAngle());
+        UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(1449)), c_orderQueueReplace);
+    }
+    else {
+    }
+    UnitCreate(1, "UrsadakCalfSmallMinimapVis", 0, 0, PointFromId(5785), libNtve_gf_RandomAngle());
+    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5784)), c_orderQueueReplace);
+    // UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5785)), c_orderQueueAddToEnd);
+    UnitSetCustomValue(UnitLastCreated(), 0, 1.0);
+    UnitCreate(1, "UrsadakCalfSmallMinimapVis", 0, 0, PointFromId(5782), libNtve_gf_RandomAngle());
+    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5783)), c_orderQueueReplace);
+    // UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5782)), c_orderQueueAddToEnd);
+    UnitSetCustomValue(UnitLastCreated(), 0, 1.0);
+    UnitCreate(1, "UrsadakCalfSmallMinimapVis", 0, 0, PointFromId(5776), libNtve_gf_RandomAngle());
+    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5686)), c_orderQueueReplace);
+    UnitSetState(UnitLastCreated(), c_unitStateIgnoreTerrainZ, true);
+    UnitSetHeight(UnitLastCreated(), 8.0, 0.0);
+    UnitSetTeamColorIndex(UnitLastCreated(), 1);
+    UnitSetCustomValue(UnitLastCreated(), 0, 0.0);
+    gv_triggeredLevelUnits[0] = UnitLastCreated();
+    gf_CreateColoredZealotAtPoint(6, PointFromId(1630));
+    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(1631)), c_orderQueueAddToEnd);
+    gf_CreateColoredZealotAtPoint(3, PointFromId(5636));
+    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5637)), c_orderQueueAddToEnd);
+    gf_CreateColoredZealotAtPoint(2, PointFromId(1435));
+    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(1437)), c_orderQueueAddToEnd);
+    gf_CreateColoredZealotAtPoint(2, PointFromId(1436));
+    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(1438)), c_orderQueueAddToEnd);
+    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(1439)), c_orderQueueAddToEnd);
+    if (gf_difficultyIsExtreme()) {
+        lv_zColor = 6;
+    }
+    else {
+        lv_zColor = 3;
+    }
+    gf_CreateColoredZealotAtPoint(lv_zColor, PointFromId(5904));
+    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(5920)), c_orderQueueAddToEnd);
+    lv_zColor = 2;
+    gf_CreateColoredZealotAtPoint(lv_zColor, PointFromId(5678));
+    gf_AddPointNameRangeToUnitOrders(UnitLastCreated(), false, "Point ", 2190, 2193, AbilityCommand("move", 1));
+    gf_CreateColoredZealotAtPoint(lv_zColor, PointFromId(5679));
+    gf_AddPointNameRangeToUnitOrders(UnitLastCreated(), false, "Point ", 2192, 2193, AbilityCommand("move", 1));
+    gf_AddPointNameRangeToUnitOrders(UnitLastCreated(), false, "Point ", 2195, 2194, AbilityCommand("move", 1));
+    gf_CreateColoredZealotAtPoint(lv_zColor, PointFromId(5682));
+    gf_AddPointNameRangeToUnitOrders(UnitLastCreated(), false, "Point ", 2195, 2194, AbilityCommand("move", 1));
+    gf_AddPointNameRangeToUnitOrders(UnitLastCreated(), false, "Point ", 2196, 2197, AbilityCommand("move", 1));
+    UnitCreate(1, "UrsadakCalfSmall", 0, 0, PointFromId(1429), libNtve_gf_RandomAngle());
+    gf_AddPointNameRangeToUnitOrders(UnitLastCreated(), false, "lvl24P21_", 2, 7, AbilityCommand("move", 1));
+    libNtve_gf_CreateUnitsWithDefaultFacing(1, "iceRingComponent", 0, 15, PointFromId(5777));
+    gv_iceWheelCentreComponent[0] = UnitLastCreated();
+    libNtve_gf_CreateUnitsWithDefaultFacing(5, "iceRingComponent", 0, 15, PointFromId(5777));
+    UnitGroupAddUnitGroup(gv_iceWheelOuterComponents[0], UnitLastCreatedGroup());
+    libNtve_gf_CreateUnitsWithDefaultFacing(1, "iceRingComponent", 0, 15, PointFromId(5779));
+    gv_iceWheelCentreComponent[1] = UnitLastCreated();
+    libNtve_gf_CreateUnitsWithDefaultFacing(5, "iceRingComponent", 0, 15, PointFromId(5779));
+    UnitGroupAddUnitGroup(gv_iceWheelOuterComponents[1], UnitLastCreatedGroup());
+    libNtve_gf_CreateUnitsWithDefaultFacing(1, "PickupChronoRiftCharge", 0, 0, PointFromId(5684));
+    libNtve_gf_CreateUnitsWithDefaultFacing(1, "PickupChronoRiftCharge", 0, 0, PointFromId(5780));
+    gf_setTriggersOnOrOffLevel24(true);
+    gv_currentLevelExtraPeriodicTrigger = gt_lvl24ExtraPeriodic;
+    return true;
+}
+
+void gt_F8079054_Init() {
+    gt_initLevel24 = TriggerCreate("gt_initLevel24_Func");
+    TriggerEnable(gt_initLevel24, false);
+}
+
+bool gt_lvl24Patrol1_Func(bool testConds, bool runActions) {
+    if (testConds) {
+        if (!(UnitGetOwner(EventUnit()) == 15)) {
+            return false;
+        }
+        if (!(UnitGetType(EventUnit()) == "PrisonZealot")) {
+            return false;
+        }
+    }
+    if (!runActions) {
+        return true;
+    }
+    gf_AddPointNameRangeToUnitOrders(EventUnit(), true, "lvl24Patrol1_", 1, 17, AbilityCommand("move", 0));
+    return true;
+}
+
+void gt_lvl24Patrol1_Init() {
+    gt_lvl24Patrol1 = TriggerCreate("gt_lvl24Patrol1_Func");
+    TriggerEnable(gt_lvl24Patrol1, false);
+    TriggerAddEventUnitRangePoint(gt_lvl24Patrol1, null, PointFromId(5920), gv_pointDistance, true);
+}
+
+bool gt_lvl24Patrol2_Func(bool testConds, bool runActions) {
+    if (testConds) {
+        if (!(UnitGetOwner(EventUnit()) == 15)) {
+            return false;
+        }
+        if (!(UnitGetType(EventUnit()) == "PrisonZealot")) {
+            return false;
+        }
+    }
+    if (!runActions) {
+        return true;
+    }
+    gf_AddPointNameRangeToUnitOrders(EventUnit(), true, "Point ", 481, 487, AbilityCommand("move", 0));
+    return true;
+}
+
+void gt_9E416B69_Init() {
+    gt_lvl24Patrol2 = TriggerCreate("gt_lvl24Patrol2_Func");
+    TriggerEnable(gt_lvl24Patrol2, false);
+    TriggerAddEventUnitRangePoint(gt_lvl24Patrol2, null, PointFromId(1446), gv_pointDistance, true);
+}
+
+bool gt_lvl24ExtraPeriodic_Func(bool testConds, bool runActions) {
+    playergroup auto29C674BD_g;
+    int auto29C674BD_p;
+    int lv_p;
+    if (!runActions) {
+        return true;
+    }
+    if (gf_difficultyIsExtreme()) {
+        gf_rotateIceWheelStick(0, -7.0, 2.6, true);
+        gf_rotateIceWheelStick(1, 10.0, 2.7, true);
+    }
+    else {
+        gf_rotateIceWheelStick(0, -5.0, 2.6, true);
+        gf_rotateIceWheelStick(1, 8.0, 2.7, true);
+    }
+    auto29C674BD_g = gv_currentGamePlayerGroup;
+    auto29C674BD_p = 1;
+    for (; auto29C674BD_p <= PlayerGroupCount(auto29C674BD_g); auto29C674BD_p += BoolToInt(lv_p == PlayerGroupPlayer(auto29C674BD_g, auto29C674BD_p))) {
+        lv_p = PlayerGroupPlayer(auto29C674BD_g, auto29C674BD_p);
+        if ((((gv_inFlight[lv_p] == false) && (UnitIsAlive(gv_slideHeroes[lv_p]) == true)) && (gv_resumeCatapultFromBackInTime[lv_p] == false)) && (gv_isGoingBackInTime[lv_p] == false)) {
+            UnitGroupLoopBegin(UnitGroup(null, 0, gv_currentLevelRegion, UnitFilter(0, 0, 0, 0), 0));
+            for (; !(UnitGroupLoopDone()); UnitGroupLoopStep()) {
+                if (((UnitGetType(UnitGroupLoopCurrent()) == "UrsadakCalfSmallMinimapVis") || (UnitGetType(UnitGroupLoopCurrent()) == "UrsadakCalfSmall")) && (DistanceBetweenPoints(UnitGetPosition(UnitGroupLoopCurrent()), UnitGetPosition(gv_slideHeroes[lv_p])) < (UnitGetPropertyFixed(UnitGroupLoopCurrent(), c_unitPropRadius, c_unitPropCurrent) + gv_banelingCollisionWithHostilesRadius))) {
+                    if ((libNtve_gf_UnitIsInvulnerable(gv_slideHeroes[lv_p]) == false) && (gv_heightLayer[lv_p] == FixedToInt(UnitGetCustomValue(UnitGroupLoopCurrent(), 0)))) {
+                        gv_killedByUnitType[lv_p] = UnitGetType(UnitGroupLoopCurrent());
+                        UnitKill(gv_slideHeroes[lv_p]);
+                    }
+                    else {
+                    }
+                }
+                else {
+                }
+            }
+            UnitGroupLoopEnd();
+            if ((gv_heightLayer[lv_p] == 0) && (libNtve_gf_UnitInRegion(gv_slideHeroes[lv_p], RegionFromId(525)) == true)) {
+                gv_groundHeight[lv_p] = 8.0;
+                gv_createRevCircleAtHeight[lv_p] = 8.0;
+                if ((libNtve_gf_UnitInRegion(gv_slideHeroes[lv_p], RegionFromId(524)) == true) && (libNtve_gf_UnitIsInvulnerable(gv_slideHeroes[lv_p]) == false)) {
+                    UnitKill(gv_slideHeroes[lv_p]);
+                }
+                else {
+                }
+            }
+            else {
+                gv_createRevCircleAtHeight[lv_p] = 0.0;
+                if (gv_heightLayer[lv_p] == 1) {
+                    if ((WorldHeight(c_heightMapGround, UnitGetPosition(gv_slideHeroes[lv_p])) >= 12.0) && (libNtve_gf_UnitInRegion(gv_slideHeroes[lv_p], RegionFromId(513)) == false)) {
+                        gv_groundHeight[lv_p] = WorldHeight(c_heightMapGround, UnitGetPosition(gv_slideHeroes[lv_p]));
+                    }
+                    else {
+                        gv_groundHeight[lv_p] = WorldHeight(c_heightMapGround, gf_PointOnLineClosestToPoint(UnitGetPosition(gv_slideHeroes[lv_p]), PointFromId(5806), PointFromId(5807)));
+                    }
+                }
+                else {
+                    gv_groundHeight[lv_p] = WorldHeight(c_heightMapGround, UnitGetPosition(gv_slideHeroes[lv_p]));
+                }
+            }
+            if (libNtve_gf_UnitInRegion(gv_slideHeroes[lv_p], RegionFromId(624)) == true) {
+                if ((gf_PositiveModulo__Real(UnitGetFacing(gv_slideFacings[lv_p]), 360.0) < 315.0) && (gf_PositiveModulo__Real(UnitGetFacing(gv_slideFacings[lv_p]), 360.0) > 225.0)) {
+                    gv_groundHeight[lv_p] = libNtve_gf_ArithmeticRealClamp(WorldHeight(c_heightMapGround, UnitGetPosition(gv_slideHeroes[lv_p])) + (gv_superFactor[lv_p] * 0.1), 8.0, 10.0);
+                }
+                else {
+                }
+            }
+            else {
+                if ((gv_lastTerrainTypeOn[lv_p] == 5) && (libNtve_gf_UnitInRegion(gv_slideHeroes[lv_p], RegionFromId(505)) == false)) {
+                    UnitSetHeight(gv_slideHeroes[lv_p], WorldHeight(c_heightMapGround, UnitGetPosition(gv_slideHeroes[lv_p])), 0.02);
+                }
+                else {
+                }
+            }
+        }
+        else {
+            gv_createRevCircleAtHeight[lv_p] = 0.0;
+            gv_groundHeight[lv_p] = WorldHeight(c_heightMapGround, UnitGetPosition(gv_slideHeroes[lv_p]));
+        }
+    }
+    UnitGroupLoopBegin(UnitGroup("ShapeTorus", c_playerAny, RegionEntireMap(), UnitFilter(0, 0, 0, (1 << (c_targetFilterDead - 32)) | (1 << (c_targetFilterHidden - 32))), 0));
+    for (; !(UnitGroupLoopDone()); UnitGroupLoopStep()) {
+        if ((libNtve_gf_UnitInRegion(UnitGroupLoopCurrent(), RegionFromId(513)) == true) && (UnitGetCustomValue(UnitGroupLoopCurrent(), 0) > 8.5)) {
+            UnitSetHeight(UnitGroupLoopCurrent(), WorldHeight(c_heightMapGlide, gf_PointOnLineClosestToPoint(UnitGetPosition(UnitGroupLoopCurrent()), PointFromId(5806), PointFromId(5807))), 0.0625);
+            UnitSetCustomValue(UnitGroupLoopCurrent(), 0, 12.0);
+        }
+        else {
+            if ((libNtve_gf_UnitInRegion(UnitGroupLoopCurrent(), RegionFromId(525)) == true) && (UnitGetCustomValue(UnitGroupLoopCurrent(), 0) < 8.5)) {
+                UnitSetHeight(UnitGroupLoopCurrent(), 8.1, 0.0625);
+                UnitSetCustomValue(UnitGroupLoopCurrent(), 0, 8.1);
+            }
+            else {
+                UnitSetHeight(UnitGroupLoopCurrent(), WorldHeight(c_heightMapGlide, UnitGetPosition(UnitGroupLoopCurrent())), 0.0625);
+                UnitSetCustomValue(UnitGroupLoopCurrent(), 0, WorldHeight(c_heightMapGlide, UnitGetPosition(UnitGroupLoopCurrent())));
+            }
+        }
+    }
+    UnitGroupLoopEnd();
+    return true;
+}
+
+void gt_lvl24ExtraPeriodic_Init() {
+    gt_lvl24ExtraPeriodic = TriggerCreate("gt_lvl24ExtraPeriodic_Func");
+    TriggerEnable(gt_lvl24ExtraPeriodic, false);
+}
+
+bool gt_lvl24HeightLayer0_Func(bool testConds, bool runActions) {
+    int lv_n;
+    fixed lv_moveOffset;
+    lv_moveOffset = 0.275;
+    if (testConds) {
+        if (!(UnitGetOwner(EventUnit()) != 15)) {
+            return false;
+        }
+        if (!(UnitGetOwner(EventUnit()) != 0)) {
+            return false;
+        }
+        if (!(gv_slideHeroes[UnitGetOwner(EventUnit())] == EventUnit())) {
+            return false;
+        }
+    }
+    if (!runActions) {
+        return true;
+    }
+    lv_n = UnitGetOwner(EventUnit());
+    if (libNtve_gf_UnitInRegion(EventUnit(), RegionFromId(525)) == false) {
+        gv_heightLayer[UnitGetOwner(EventUnit())] = 0;
+    }
+    else {
+        if (gv_heightLayer[lv_n] == 1) {
+            if ((gv_isPropeling[lv_n] == true) || (CreepIsPresent(UnitGetPosition(gv_slideHeroes[lv_n])) == true)) {
+                lv_moveOffset = lv_moveOffset * gv_propelFactor;
+            }
+            else {
+            }
+            gf_IceBanelingFall(UnitGetOwner(EventUnit()), lv_moveOffset, UnitGetFacing(gv_slideFacings[UnitGetOwner(EventUnit())]), 8.0);
+        }
+        else {
+        }
+    }
+    return true;
+}
+
+void gt_lvl24HeightLayer0_Init() {
+    gt_lvl24HeightLayer0 = TriggerCreate("gt_lvl24HeightLayer0_Func");
+    TriggerEnable(gt_lvl24HeightLayer0, false);
+    TriggerAddEventUnitRegion(gt_lvl24HeightLayer0, null, RegionFromId(513), false);
+}
+
+bool gt_lvl24HeightLayer1_Func(bool testConds, bool runActions) {
+    if (testConds) {
+        if (!(UnitGetOwner(EventUnit()) != 15)) {
+            return false;
+        }
+        if (!(UnitGetOwner(EventUnit()) != 0)) {
+            return false;
+        }
+        if (!(gv_slideHeroes[UnitGetOwner(EventUnit())] == EventUnit())) {
+            return false;
+        }
+    }
+    if (!runActions) {
+        return true;
+    }
+    if (libNtve_gf_UnitInRegion(EventUnit(), RegionFromId(525)) == false) {
+        gv_heightLayer[UnitGetOwner(EventUnit())] = 1;
+    }
+    else {
+    }
+    return true;
+}
+
+void gt_lvl24HeightLayer1_Init() {
+    gt_lvl24HeightLayer1 = TriggerCreate("gt_lvl24HeightLayer1_Func");
+    TriggerEnable(gt_lvl24HeightLayer1, false);
+    TriggerAddEventUnitRegion(gt_lvl24HeightLayer1, null, RegionFromId(513), true);
+}
+
+bool gt_lvl24Catapult01_Func(bool testConds, bool runActions) {
+    if (!runActions) {
+        return true;
+    }
+    gf_CatapultAnimIfAliveAndNotInFlight(UnitFromId(5685), 2, 3.8, EventUnit());
+    gf_CatapultAliveUnit(EventUnit(), 6.0, 2.0, 270.0, 0.15, false, 0.4, -1.0);
+    return true;
+}
+
+void gt_lvl24Catapult01_Init() {
+    gt_lvl24Catapult01 = TriggerCreate("gt_lvl24Catapult01_Func");
+    TriggerEnable(gt_lvl24Catapult01, false);
+    TriggerAddEventUnitRegion(gt_lvl24Catapult01, null, RegionFromId(504), true);
+}
+
+bool gt_lvl24Catapult02_Func(bool testConds, bool runActions) {
+    if (!runActions) {
+        return true;
+    }
+    gf_CatapultAnimIfAliveAndNotInFlight(UnitFromId(5688), 2, 3.8, EventUnit());
+    gf_CatapultAliveUnit(EventUnit(), 6.0, 2.0, 180.0, 0.15, false, 0.4, -1.0);
+    return true;
+}
+
+void gt_F4F55E50_Init() {
+    gt_lvl24Catapult02 = TriggerCreate("gt_lvl24Catapult02_Func");
+    TriggerEnable(gt_lvl24Catapult02, false);
+    // TriggerAddEventUnitRegion(gt_lvl24Catapult02, null, RegionFromId(519), true);
+}
+
+bool gt_lvl24Catapult03_Func(bool testConds, bool runActions) {
+    if (!runActions) {
+        return true;
+    }
+    gf_CatapultAnimIfAliveAndNotInFlight(UnitFromId(5687), 2, 3.8, EventUnit());
+    gf_CatapultAliveUnit(EventUnit(), 6.0, 2.0, 0.0, 0.15, false, 0.4, -1.0);
+    return true;
+}
+
+void gt_FBAFFFC6_Init() {
+    gt_lvl24Catapult03 = TriggerCreate("gt_lvl24Catapult03_Func");
+    TriggerEnable(gt_lvl24Catapult03, false);
+    // TriggerAddEventUnitRegion(gt_lvl24Catapult03, null, RegionFromId(523), true);
+}
+
+bool gt_lvl24SpeedJump_Func(bool testConds, bool runActions) {
+    if (testConds) {
+        if (!(UnitGetOwner(EventUnit()) != 15)) {
+            return false;
+        }
+        if (!(UnitGetOwner(EventUnit()) != 0)) {
+            return false;
+        }
+        if (!(gv_slideHeroes[UnitGetOwner(EventUnit())] == EventUnit())) {
+            return false;
+        }
+    }
+    if (!runActions) {
+        return true;
+    }
+    gf_CatapultIceBaneling(UnitGetOwner(EventUnit()), 10.0, 2.4, UnitGetFacing(gv_slideFacings[UnitGetOwner(EventUnit())]), 0.0, true, 0.4, -1.0, false);
+    return true;
+}
+
+void gt_C5D134C6_Init() {
+    gt_lvl24SpeedJump = TriggerCreate("gt_lvl24SpeedJump_Func");
+    TriggerEnable(gt_lvl24SpeedJump, false);
+    TriggerAddEventUnitRegion(gt_lvl24SpeedJump, null, RegionFromId(505), true);
+}
+
+bool gt_lvl24SlabSwitchDown_Func(bool testConds, bool runActions) {
+    if (!runActions) {
+        return true;
+    }
+    gf_Open_close_gate_with_time_lock(UnitFromId(5778), Order(AbilityCommand("SecurityGateStraightHorizontalLowered", 0)), 3.0);
+    return true;
+}
+
+void gt_1B433208_Init() {
+    gt_lvl24SlabSwitchDown = TriggerCreate("gt_lvl24SlabSwitchDown_Func");
+    TriggerEnable(gt_lvl24SlabSwitchDown, false);
+}
+
+bool gt_lvl24SlabSwitchUp_Func(bool testConds, bool runActions) {
+    if (!runActions) {
+        return true;
+    }
+    // gf_Open_close_gate_with_time_lock(UnitFromId(5778), Order(AbilityCommand("SecurityGateStraightHorizontal", 0)), 3.0);
+    return true;
+}
+
+void gt_lvl24SlabSwitchUp_Init() {
+    gt_lvl24SlabSwitchUp = TriggerCreate("gt_lvl24SlabSwitchUp_Func");
+    TriggerEnable(gt_lvl24SlabSwitchUp, false);
+}
+
+bool gt_finishTriggerLVL24_Func(bool testConds, bool runActions) {
+    if (!runActions) {
+        return true;
+    }
+    gf_setTriggersOnOrOffLevel24(false);
+    return true;
+}
+
+void gt_56A02387_Init() {
+    gt_finishTriggerLVL24 = TriggerCreate("gt_finishTriggerLVL24_Func");
+    TriggerEnable(gt_finishTriggerLVL24, false);
+}
