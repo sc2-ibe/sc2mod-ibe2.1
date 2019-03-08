@@ -6861,6 +6861,7 @@
     </region>
     <region id="530">
         <name value="lvl25Region"/>
+        <invisible/>
         <shape type="rect">
             <quad value="87.9787,39,117.215,71.1457"/>
         </shape>
@@ -8443,7 +8444,7 @@
         <color value="255,0,255,0"/>
         <invisible/>
         <shape type="rect">
-            <quad value="88.0361,46.2746,114.404,71.05"/>
+            <quad value="88.0361,42.5,114.404,71.05"/>
         </shape>
     </region>
     <region id="599">
