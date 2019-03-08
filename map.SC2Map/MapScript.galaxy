@@ -1902,7 +1902,9 @@ void gf_endGameSaveTeam(int lp_levelsCompleted, int lp_escape_time) {
             }
             else {
                 lv_players = lv_players + (StringExternal("Param/Value/B07A6AAA") + TextWithColor(PlayerName(lv_n), libNtve_gf_ConvertPlayerColorToColor(PlayerGetColorIndex(lv_n, false))));
-                lv_ids = lv_ids + PlayerHandle(lv_n);
+                if (PlayerType(lv_n) == c_playerTypeUser) {
+                    lv_ids = lv_ids + PlayerHandle(lv_n);
+                }
             }
             if (PlayerGroupHasPlayer(gv_playersThatHaveLeft, lv_n) == true) {
                 lv_players = lv_players + StringExternal("Param/Value/C49907AD");
@@ -9359,6 +9361,7 @@ bool gt_retireOrTryAgainButtons_Func(bool testConds, bool runActions) {
     autoD7735186_p = 1;
     for (; autoD7735186_p <= PlayerGroupCount(autoD7735186_g); autoD7735186_p += BoolToInt(lv_n == PlayerGroupPlayer(autoD7735186_g, autoD7735186_p))) {
         lv_n = PlayerGroupPlayer(autoD7735186_g, autoD7735186_p);
+        if (PlayerType(lv_n) != c_playerTypeUser) { continue; }
         if ((gv_hasSelectedAGameOverOption[lv_n] == false) && (PlayerGroupHasPlayer(gv_playersThatHaveLeft, lv_n) == false)) {
             lv_allSelected = false;
             break;
