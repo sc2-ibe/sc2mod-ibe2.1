@@ -161,7 +161,9 @@
         <Flag Index="ForcePlacement" Value="1"/>
     </ObjectUnit>
     <ObjectUnit Id="6043" Variation="1" Position="203.8435,240.3801,0" Rotation="1.5095" Scale="1,1,1" UnitType="DarkTemplarNoAttack"/>
-    <ObjectUnit Id="5685" Position="142.6367,41.0573,0" Scale="1,1,1" UnitType="catapult122"/>
+    <ObjectUnit Id="5685" Position="158,41,0" Scale="1,1,1" UnitType="catapult122">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
     <ObjectUnit Id="4160" Position="15,167,0" Rotation="3.7448" Scale="1,1,1" UnitType="DestructibleIce4x4">
         <Flag Index="CameraHidden" Value="1"/>
     </ObjectUnit>
@@ -11201,7 +11203,9 @@
     <ObjectPoint Id="1964" Position="144.4616,130.4438,0" Scale="1,1,1" Type="Normal" Name="Point 1060" Color="0,0,0,0"/>
     <ObjectPoint Id="6481" Position="190.439,19.5661,0" Scale="1,1,1" Type="Normal" Name="Point 504" Color="0,0,0,0"/>
     <ObjectPoint Id="970" Position="137.88,247.3012,0" Scale="1,1,1" Type="Normal" Name="Point 252" Color="0,0,0,0"/>
-    <ObjectPoint Id="5684" Position="142.6198,43.95,0" Scale="1,1,1" Type="Normal" Name="Point 2198lvlup" Color="0,0,0,0"/>
+    <ObjectPoint Id="5684" Position="154.5776,43.79,0" Scale="1,1,1" Type="Normal" Name="Point 2198lvlup" Color="0,0,0,0">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectPoint>
     <ObjectPoint Id="3247" Position="11.2924,101.7058,0" Scale="1,1,1" Type="Normal" Name="lvl10TS_01_89" Color="0,0,0,0">
         <Flag Index="PointHidden" Value="1"/>
     </ObjectPoint>

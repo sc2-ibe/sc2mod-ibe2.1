@@ -336,7 +336,7 @@ bool gt_lvl24Catapult01_Func(bool testConds, bool runActions) {
         return true;
     }
     gf_CatapultAnimIfAliveAndNotInFlight(UnitFromId(5685), 2, 3.8, EventUnit());
-    gf_CatapultAliveUnit(EventUnit(), 6.0, 2.0, 270.0, 0.15, false, 0.4, -1.0);
+    gf_CatapultAliveUnit(EventUnit(), 5.0, 2.0, 270.0, 0.15, true, 0.4, -1.0);
     return true;
 }
 
