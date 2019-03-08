@@ -4706,7 +4706,7 @@
     <region id="419">
         <name value="lvl20Spawn"/>
         <shape type="rect">
-            <quad value="174.762,104.5683,180.268,109.368"/>
+            <quad value="174.4235,103.6394,180.4658,106.9143"/>
         </shape>
     </region>
     <region id="420">

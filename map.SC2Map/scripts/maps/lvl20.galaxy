@@ -97,10 +97,17 @@ bool gt_initLevel20_Func(bool testConds, bool runActions) {
     ActorSend(libNtve_gf_MainActorofUnit(UnitLastCreated()), libNtve_gf_SetTintColor(Color(0.0, 65.1, 100.0), 2.0, 0.0));
     UnitSetPropertyFixed(UnitLastCreated(), c_unitPropMovementSpeed, 4.0);
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(5322)), c_orderQueueReplace);
-    UnitCreate(1, "RedstoneLavaCritter", 0, 15, PointFromId(5326), 180.0);
+    // UnitCreate(1, "RedstoneLavaCritter", 0, 15, PointFromId(5326), 180.0);
+    UnitCreate(1, "RedstoneLavaCritter", 0, 15, PointFromName("Point 1886"), 180.0);
     ActorSend(libNtve_gf_MainActorofUnit(UnitLastCreated()), libNtve_gf_SetTintColor(Color(0.0, 65.1, 100.0), 2.0, 0.0));
     UnitSetPropertyFixed(UnitLastCreated(), c_unitPropMovementSpeed, 4.0);
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(5328)), c_orderQueueReplace);
+    // UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(5328)), c_orderQueueReplace);
+    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromName("Point 1879")), c_orderQueueAddToEnd);
+    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromName("Point 1880")), c_orderQueueAddToEnd);
+    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromName("Point 1881")), c_orderQueueAddToEnd);
+    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromName("Point 1882")), c_orderQueueAddToEnd);
+    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromName("Point 1883")), c_orderQueueAddToEnd);
+    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromName("Point 1884")), c_orderQueueAddToEnd);
     if (gf_difficultyIsExtreme()) {
         gf_CreatePatrolUnitWithRandomStartPoint("CarrionBug", PointFromId(5899), PointFromId(5898));
     }
