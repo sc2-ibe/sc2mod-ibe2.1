@@ -4342,7 +4342,7 @@
         <Flag Index="HeightOffset" Value="1"/>
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="973" Variation="1" Position="146.2,242.2998,6.7705" Rotation="2.85" Scale="0.68,0.68,0.6796" Type="ShakurasTree">
+    <ObjectDoodad Id="973" Variation="1" Position="145,242.5,6.8876" Rotation="2.85" Scale="0.68,0.68,0.6796" Type="ShakurasTree">
         <Flag Index="HeightOffset" Value="1"/>
         <Flag Index="HeightAbsolute" Value="1"/>
         <Flag Index="ForcePlacement" Value="1"/>
