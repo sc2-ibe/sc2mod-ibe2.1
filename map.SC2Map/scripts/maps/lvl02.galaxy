@@ -307,3 +307,483 @@ void gt_FABD7F7E_Init() {
     TriggerEnable(gt_lvl02Patrol02, false);
     TriggerAddEventUnitRangePoint(gt_lvl02Patrol02, null, PointFromId(405), gv_pointDistance, true);
 }
+
+bool gt_lvl02Patrol03_Func(bool testConds, bool runActions) {
+    if (testConds) {
+        if (!(UnitGetOwner(EventUnit()) == 15)) {
+            return false;
+        }
+    }
+    if (!runActions) {
+        return true;
+    }
+    // UnitSetPropertyFixed(EventUnit(), c_unitPropMovementSpeed, RandomFixed(5.0, 10.0));
+    if (RandomInt(1, 1) == 1) {
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(416)), c_orderQueueReplace);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(482)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(483)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(484)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(485)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(486)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(487)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(488)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(489)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(490)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(491)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(492)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(493)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(494)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(472)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(471)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(495)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(496)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(477)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(497)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(481)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(476)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(450)), c_orderQueueAddToEnd);
+    }
+    else {
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(451)), c_orderQueueReplace);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(455)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(456)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(457)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(458)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(459)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(460)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(461)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(462)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(463)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(464)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(465)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(466)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(467)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(468)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(469)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(470)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(474)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(475)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(418)), c_orderQueueAddToEnd);
+    }
+    return true;
+}
+
+void gt_lvl02Patrol03_Init() {
+    gt_lvl02Patrol03 = TriggerCreate("gt_lvl02Patrol03_Func");
+    TriggerEnable(gt_lvl02Patrol03, false);
+    TriggerAddEventUnitRangePoint(gt_lvl02Patrol03, null, PointFromId(416), gv_pointDistance, true);
+    TriggerAddEventUnitRangePoint(gt_lvl02Patrol03, null, PointFromId(451), gv_pointDistance, true);
+}
+
+bool gt_lvl02Patrol04_Func(bool testConds, bool runActions) {
+    if (testConds) {
+        if (!(UnitGetOwner(EventUnit()) == 15)) {
+            return false;
+        }
+    }
+    if (!runActions) {
+        return true;
+    }
+    // UnitSetPropertyFixed(EventUnit(), c_unitPropMovementSpeed, RandomFixed(5.0, 10.0));
+    if (DistanceBetweenPoints(UnitGetPosition(EventUnit()), PointFromId(416)) < (gv_pointDistance * 2)) {
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(450)), c_orderQueueReplace);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(476)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(481)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(497)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(477)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(496)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(495)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(471)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(472)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(494)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(493)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(492)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(491)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(490)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(489)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(488)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(487)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(486)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(485)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(484)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(483)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(482)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(416)), c_orderQueueAddToEnd);
+    }
+    else {
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(418)), c_orderQueueReplace);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(475)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(474)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(470)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(469)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(468)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(467)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(466)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(465)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(464)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(463)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(462)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(461)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(460)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(459)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(458)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(457)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(456)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(455)), c_orderQueueAddToEnd);
+        UnitIssueOrder(EventUnit(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(451)), c_orderQueueAddToEnd);
+    }
+    return true;
+}
+
+void gt_lvl02Patrol04_Init() {
+    gt_lvl02Patrol04 = TriggerCreate("gt_lvl02Patrol04_Func");
+    TriggerEnable(gt_lvl02Patrol04, false);
+    TriggerAddEventUnitRangePoint(gt_lvl02Patrol04, null, PointFromId(418), gv_pointDistance, true);
+    TriggerAddEventUnitRangePoint(gt_lvl02Patrol04, null, PointFromId(450), gv_pointDistance, true);
+}
+
+bool gt_lvl02PeriodicPatrol01Loop_Func(bool testConds, bool runActions) {
+    fixed lv_wait;
+    if (!runActions) {
+        return true;
+    }
+    if (gf_difficultyIsExtreme()) {
+        lv_wait = 3.5;
+    }
+    else {
+        lv_wait = 6.5;
+    }
+    while (gv_currentLevel == 2) {
+        TriggerExecute(gt_lvl02PeriodicPatrol01, true, false);
+        if (gf_difficultyIsExtreme() && gv_lvl02_bearsCounter < 5) {
+            Wait(1.3, c_timeGame);
+            gv_lvl02_bearsCounter += 1;
+        }
+        else {
+            Wait(lv_wait, c_timeGame);
+        }
+    }
+    return true;
+}
+
+void gt_lvl02PeriodicPatrol01Loop_Init() {
+    gt_lvl02PeriodicPatrol01Loop = TriggerCreate("gt_lvl02PeriodicPatrol01Loop_Func");
+    TriggerEnable(gt_lvl02PeriodicPatrol01Loop, false);
+}
+
+bool gt_lvl02PeriodicPatrol01_Func(bool testConds, bool runActions) {
+    int auto9DA7417B_ae;
+    int auto9DA7417B_ai;
+    fixed auto4D8D5F3A_at;
+    fixed auto21565372_at;
+    fixed autoF8608EF4_at;
+    int autoED0BB611_ae;
+    int autoED0BB611_ai;
+    unit[4] lv_units;
+    int lv_unitNum;
+    int[4] lv_routeForUnit;
+    int lv_row;
+    int lv_gap;
+    int lv_route;
+    point[5] lv_routes;
+    if (!runActions) {
+        return true;
+    }
+    lv_routes[0] = PointFromId(582);
+    lv_routes[1] = PointFromId(581);
+    lv_routes[2] = PointFromId(580);
+    lv_routes[3] = PointFromId(579);
+    lv_routes[4] = PointFromId(578);
+    UnitCreate(1, "UrsadakCalfSmall", 0, 15, PointFromId(571), 270.0);
+    lv_units[0] = UnitLastCreated();
+    UnitCreate(1, "UrsadakCalfSmall", 0, 15, PointFromId(572), 270.0);
+    lv_units[1] = UnitLastCreated();
+    UnitCreate(1, "UrsadakCalfSmall", 0, 15, PointFromId(570), 270.0);
+    lv_units[2] = UnitLastCreated();
+    UnitCreate(1, "UrsadakCalfSmall", 0, 15, PointFromId(573), 270.0);
+    lv_units[3] = UnitLastCreated();
+    lv_gap = RandomInt(0, 4);
+    if (lv_gap == 0) {
+        lv_route = lv_route + 1;
+    }
+    else {
+    }
+    UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(574)), c_orderQueueReplace);
+    UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(575)), c_orderQueueAddToEnd);
+    UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(619)), c_orderQueueAddToEnd);
+    UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(854)), c_orderQueueAddToEnd);
+    UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), lv_routes[lv_route]), c_orderQueueAddToEnd);
+    lv_routeForUnit[lv_unitNum] = lv_route;
+    lv_unitNum = lv_unitNum + 1;
+    lv_route = lv_route + 1;
+    auto9DA7417B_ae = 3;
+    auto9DA7417B_ai = 1;
+    lv_row = 1;
+    for (; ((auto9DA7417B_ai >= 0) && (lv_row <= auto9DA7417B_ae)) || ((auto9DA7417B_ai <= 0) && (lv_row >= auto9DA7417B_ae)); lv_row += auto9DA7417B_ai) {
+        if (lv_gap == lv_row) {
+            lv_route = lv_route + 1;
+            autoF8608EF4_at = 0;
+            while ((!((((PointGetY(UnitGetPosition(lv_units[0])) >= PointGetY(PointFromId(575))) && ((DistanceBetweenPoints(UnitGetPosition(lv_units[lv_unitNum]), PointFromId(574)) + DistanceBetweenPoints(PointFromId(574), UnitGetPosition(lv_units[0]))) >= (1.1 + (lv_row * 1.1)))) || ((PointGetY(UnitGetPosition(lv_units[0])) < PointGetY(PointFromId(575))) && (((DistanceBetweenPoints(UnitGetPosition(lv_units[lv_unitNum]), PointFromId(574)) + DistanceBetweenPoints(PointFromId(574), PointFromId(575))) + DistanceBetweenPoints(PointFromId(575), UnitGetPosition(lv_units[0]))) >= (1.1 + (lv_row * 1.1))))) && true)) && (autoF8608EF4_at <= 1.0)) {
+                Wait(0.0, c_timeGame);
+                autoF8608EF4_at = autoF8608EF4_at + 0.0;
+            }
+        }
+        else {
+            if ((lv_row > lv_gap) && (lv_gap != 0)) {
+                auto21565372_at = 0;
+                while ((!(((PointGetY(UnitGetPosition(lv_units[0])) >= PointGetY(PointFromId(575))) && ((DistanceBetweenPoints(UnitGetPosition(lv_units[lv_unitNum]), PointFromId(574)) + DistanceBetweenPoints(PointFromId(574), UnitGetPosition(lv_units[0]))) >= (1.1 + (lv_row * 1.1)))) || ((PointGetY(UnitGetPosition(lv_units[0])) < PointGetY(PointFromId(575))) && (((DistanceBetweenPoints(UnitGetPosition(lv_units[lv_unitNum]), PointFromId(574)) + DistanceBetweenPoints(PointFromId(574), PointFromId(575))) + DistanceBetweenPoints(PointFromId(575), UnitGetPosition(lv_units[0]))) >= (1.1 + (lv_row * 1.1)))))) && (auto21565372_at <= 1.0)) {
+                    Wait(0.0, c_timeGame);
+                    auto21565372_at = auto21565372_at + 0.0;
+                }
+            }
+            else {
+                auto4D8D5F3A_at = 0;
+                while ((!(((PointGetY(UnitGetPosition(lv_units[0])) >= PointGetY(PointFromId(575))) && ((DistanceBetweenPoints(UnitGetPosition(lv_units[lv_unitNum]), PointFromId(574)) + DistanceBetweenPoints(PointFromId(574), UnitGetPosition(lv_units[0]))) >= (lv_row * 1.1))) || ((PointGetY(UnitGetPosition(lv_units[0])) < PointGetY(PointFromId(575))) && ((DistanceBetweenPoints(UnitGetPosition(lv_units[lv_unitNum]), PointFromId(574)) + DistanceBetweenPoints(PointFromId(574), UnitGetPosition(lv_units[0]))) >= (lv_row * 1.1))))) && (auto4D8D5F3A_at <= 1.0)) {
+                    Wait(0.0, c_timeGame);
+                    auto4D8D5F3A_at = auto4D8D5F3A_at + 0.0;
+                }
+            }
+        }
+        UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(574)), c_orderQueueReplace);
+        UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(575)), c_orderQueueAddToEnd);
+        UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(619)), c_orderQueueAddToEnd);
+        UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(854)), c_orderQueueAddToEnd);
+        UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), lv_routes[lv_route]), c_orderQueueAddToEnd);
+        lv_routeForUnit[lv_unitNum] = lv_route;
+        lv_unitNum = lv_unitNum + 1;
+        lv_route = lv_route + 1;
+    }
+    while (!(DistanceBetweenPoints(UnitGetPosition(lv_units[3]), lv_routes[lv_routeForUnit[3]]) <= 0.01)) {
+        Wait(0.0625, c_timeGame);
+    }
+    autoED0BB611_ae = 3;
+    autoED0BB611_ai = 1;
+    lv_unitNum = 0;
+    for (; ((autoED0BB611_ai >= 0) && (lv_unitNum <= autoED0BB611_ae)) || ((autoED0BB611_ai <= 0) && (lv_unitNum >= autoED0BB611_ae)); lv_unitNum += autoED0BB611_ai) {
+        // UnitSetPropertyFixed(lv_units[lv_unitNum], c_unitPropMovementSpeed, 1.8);
+        if (lv_routeForUnit[lv_unitNum] == 0) {
+            UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(587)), c_orderQueueReplace);
+        }
+        else if (lv_routeForUnit[lv_unitNum] == 1) {
+            UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(586)), c_orderQueueReplace);
+        }
+        else if (lv_routeForUnit[lv_unitNum] == 2) {
+            UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(585)), c_orderQueueReplace);
+        }
+        else if (lv_routeForUnit[lv_unitNum] == 3) {
+            UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(584)), c_orderQueueReplace);
+        }
+        else if (lv_routeForUnit[lv_unitNum] == 4) {
+            UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(583)), c_orderQueueReplace);
+        }
+        if (lv_unitNum == 0) {
+            UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(588)), c_orderQueueAddToEnd);
+            UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(614)), c_orderQueueAddToEnd);
+            UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(615)), c_orderQueueAddToEnd);
+            UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(616)), c_orderQueueAddToEnd);
+            UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(617)), c_orderQueueAddToEnd);
+            UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(618)), c_orderQueueAddToEnd);
+        }
+        else if (lv_unitNum == 1) {
+            UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(589)), c_orderQueueAddToEnd);
+            UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(608)), c_orderQueueAddToEnd);
+            UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(609)), c_orderQueueAddToEnd);
+            UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(610)), c_orderQueueAddToEnd);
+            UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(611)), c_orderQueueAddToEnd);
+            UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(612)), c_orderQueueAddToEnd);
+            UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(613)), c_orderQueueAddToEnd);
+        }
+        else if (lv_unitNum == 2) {
+            UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(590)), c_orderQueueAddToEnd);
+            UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(600)), c_orderQueueAddToEnd);
+            UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(601)), c_orderQueueAddToEnd);
+            UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(602)), c_orderQueueAddToEnd);
+            UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(603)), c_orderQueueAddToEnd);
+            UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(604)), c_orderQueueAddToEnd);
+            UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(605)), c_orderQueueAddToEnd);
+            UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(606)), c_orderQueueAddToEnd);
+            UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(607)), c_orderQueueAddToEnd);
+        }
+        else if (lv_unitNum == 3) {
+            UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(591)), c_orderQueueAddToEnd);
+            UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(592)), c_orderQueueAddToEnd);
+            UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(593)), c_orderQueueAddToEnd);
+            UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(594)), c_orderQueueAddToEnd);
+            UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(595)), c_orderQueueAddToEnd);
+            UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(596)), c_orderQueueAddToEnd);
+            UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(597)), c_orderQueueAddToEnd);
+            UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(598)), c_orderQueueAddToEnd);
+            UnitIssueOrder(lv_units[lv_unitNum], OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(599)), c_orderQueueAddToEnd);
+        }
+    }
+    return true;
+}
+
+void gt_lvl02PeriodicPatrol01_Init() {
+    gt_lvl02PeriodicPatrol01 = TriggerCreate("gt_lvl02PeriodicPatrol01_Func");
+    TriggerEnable(gt_lvl02PeriodicPatrol01, false);
+}
+
+bool gt_lvl02PeriodicPatrolSpeedChange_Func(bool testConds, bool runActions) {
+    if (testConds) {
+        if (!(UnitGetOwner(EventUnit()) == 15)) {
+            return false;
+        }
+    }
+    if (!runActions) {
+        return true;
+    }
+    // UnitSetPropertyFixed(EventUnit(), c_unitPropMovementSpeed, 2.6);
+    return true;
+}
+
+void gt_lvl02PeriodicPatrolSpeedChange_Init() {
+    gt_lvl02PeriodicPatrolSpeedChange = TriggerCreate("gt_lvl02PeriodicPatrolSpeedChange_Func");
+    TriggerEnable(gt_lvl02PeriodicPatrolSpeedChange, false);
+    TriggerAddEventUnitRegion(gt_lvl02PeriodicPatrolSpeedChange, null, RegionFromId(590), true);
+}
+
+bool gt_lvl02PeriodicPatrolEnd_Func(bool testConds, bool runActions) {
+    if (testConds) {
+        if (!(UnitGetOwner(EventUnit()) == 15)) {
+            return false;
+        }
+    }
+    if (!runActions) {
+        return true;
+    }
+    UnitRemove(EventUnit());
+    return true;
+}
+
+void Y3NqO8I() {
+    gt_lvl02PeriodicPatrolEnd = TriggerCreate("gt_lvl02PeriodicPatrolEnd_Func");
+    TriggerEnable(gt_lvl02PeriodicPatrolEnd, false);
+    TriggerAddEventUnitRangePoint(gt_lvl02PeriodicPatrolEnd, null, PointFromId(599), gv_pointDistance, true);
+    TriggerAddEventUnitRangePoint(gt_lvl02PeriodicPatrolEnd, null, PointFromId(607), gv_pointDistance, true);
+    TriggerAddEventUnitRangePoint(gt_lvl02PeriodicPatrolEnd, null, PointFromId(613), gv_pointDistance, true);
+    TriggerAddEventUnitRangePoint(gt_lvl02PeriodicPatrolEnd, null, PointFromId(618), gv_pointDistance, true);
+}
+
+bool gt_lvl02Portal1_Func(bool testConds, bool runActions) {
+    if (!runActions) {
+        return true;
+    }
+    gf_TeleportAcceptableUnit(EventUnit(), PointFromId(531), 0.0);
+    return true;
+}
+
+void gt_lvl02Portal1_Init() {
+    gt_lvl02Portal1 = TriggerCreate("gt_lvl02Portal1_Func");
+    TriggerEnable(gt_lvl02Portal1, false);
+    TriggerAddEventUnitRangePoint(gt_lvl02Portal1, null, PointWithOffset(UnitGetPosition(UnitFromId(367)), 0.0, gv_PORTAL_Y_OFFSET), gv_PORTAL_RADIUS, true);
+}
+
+bool gt_lvl02Catapult1_Func(bool testConds, bool runActions) {
+    if (testConds) {
+        if (!(UnitGetOwner(EventUnit()) != 0)) {
+            return false;
+        }
+        if (!(UnitGetOwner(EventUnit()) != 15)) {
+            return false;
+        }
+        if (!(EventUnit() == gv_slideHeroes[UnitGetOwner(EventUnit())])) {
+            return false;
+        }
+    }
+    if (!runActions) {
+        return true;
+    }
+    gf_CatapultIceBaneling(UnitGetOwner(EventUnit()), 8.0, 4.0, 270.0, 0.0, true, 0.4, 0.0, false);
+    gf_CatapultAnimIfAlive(UnitFromId(82), 2, 3.5, EventUnit());
+    return true;
+}
+
+void gt_lvl02Catapult1_Init() {
+    gt_lvl02Catapult1 = TriggerCreate("gt_lvl02Catapult1_Func");
+    TriggerEnable(gt_lvl02Catapult1, false);
+    TriggerAddEventUnitRegion(gt_lvl02Catapult1, null, RegionFromId(36), true);
+}
+
+bool gt_lvl02Catapult2_Func(bool testConds, bool runActions) {
+    if (testConds) {
+        if (!(UnitGetOwner(EventUnit()) != 0)) {
+            return false;
+        }
+        if (!(UnitGetOwner(EventUnit()) != 15)) {
+            return false;
+        }
+        if (!(EventUnit() == gv_slideHeroes[UnitGetOwner(EventUnit())])) {
+            return false;
+        }
+    }
+    if (!runActions) {
+        return true;
+    }
+    gf_CatapultIceBaneling(UnitGetOwner(EventUnit()), 9.0, 3.0, 270.0, 1.9, false, 0.4, -4.0, false);
+    gf_CatapultAnimIfAlive(UnitFromId(547), 4, 3.5, EventUnit());
+    return true;
+}
+
+void gt_007BF808_Init() {
+    gt_lvl02Catapult2 = TriggerCreate("gt_lvl02Catapult2_Func");
+    TriggerEnable(gt_lvl02Catapult2, false);
+    TriggerAddEventUnitRegion(gt_lvl02Catapult2, null, RegionFromId(38), true);
+}
+
+bool gt_lvl02Catapult3_Func(bool testConds, bool runActions) {
+    if (testConds) {
+        if (!(UnitGetOwner(EventUnit()) != 0)) {
+            return false;
+        }
+        if (!(UnitGetOwner(EventUnit()) != 15)) {
+            return false;
+        }
+        if (!(EventUnit() == gv_slideHeroes[UnitGetOwner(EventUnit())])) {
+            return false;
+        }
+    }
+    if (!runActions) {
+        return true;
+    }
+    gf_CatapultIceBaneling(UnitGetOwner(EventUnit()), 11.5, 2.5, 90.0, 1.0, false, 0.4, 0.0, false);
+    gf_CatapultAnimIfAlive(UnitFromId(557), 1, 5.5, EventUnit());
+    return true;
+}
+
+void gt_lvl02Catapult3_Init() {
+    gt_lvl02Catapult3 = TriggerCreate("gt_lvl02Catapult3_Func");
+    TriggerEnable(gt_lvl02Catapult3, false);
+    TriggerAddEventUnitRegion(gt_lvl02Catapult3, null, RegionFromId(39), true);
+}
+
+bool gt_turnOffTriggersLevel02_Func(bool testConds, bool runActions) {
+    bool lv_onORoff;
+    if (!runActions) {
+        return true;
+    }
+    TriggerStop(gt_initLevel02);
+    TriggerStop(gt_lvl02PeriodicPatrol01);
+    TriggerStop(gt_lvl02PeriodicPatrol01Loop);
+    TriggerStop(gt_lvl02attackGround_2);
+    TriggerStop(gt_lvl02attackGround);
+    TriggerEnable(gt_lvl02attackGround, lv_onORoff);
+    TriggerEnable(gt_lvl02attackGround_2, lv_onORoff);
+    TriggerEnable(gt_lvl02Patrol01, lv_onORoff);
+    TriggerEnable(gt_lvl02Patrol02, lv_onORoff);
+    TriggerEnable(gt_lvl02Patrol03, lv_onORoff);
+    TriggerEnable(gt_lvl02Patrol04, lv_onORoff);
+    TriggerEnable(gt_lvl02PeriodicPatrol01, lv_onORoff);
+    TriggerEnable(gt_lvl02PeriodicPatrolEnd, lv_onORoff);
+    TriggerEnable(gt_lvl02PeriodicPatrolSpeedChange, lv_onORoff);
+    TriggerEnable(gt_lvl02Portal1, lv_onORoff);
+    TriggerEnable(gt_lvl02Catapult1, lv_onORoff);
+    TriggerEnable(gt_lvl02Catapult2, lv_onORoff);
+    TriggerEnable(gt_lvl02Catapult3, lv_onORoff);
+    return true;
+}
+
+void gt_EAD09DD0_Init() {
+    gt_turnOffTriggersLevel02 = TriggerCreate("gt_turnOffTriggersLevel02_Func");
+    TriggerEnable(gt_turnOffTriggersLevel02, false);
+}
