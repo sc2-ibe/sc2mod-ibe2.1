@@ -199,6 +199,7 @@ bool gt_lvl01attackGround_2_Func(bool testConds, bool runActions) {
 
 void gt_lvl01attackGround_2_Init() {
     if (gt_lvl01attackGround_2 != null) {
+        TriggerStop(gt_lvl01attackGround_2);
         TriggerDestroy(gt_lvl01attackGround_2);
     }
     gt_lvl01attackGround_2 = TriggerCreate("gt_lvl01attackGround_2_Func");
@@ -275,6 +276,7 @@ bool gt_turnOffTriggersLevel01_Func(bool testConds, bool runActions) {
         TriggerExecute(gt_lvl01attackGround_2, true, false);
     }
     else {
+        TriggerStop(gt_lvl01attackGround_2);
         TriggerDestroy(gt_lvl01attackGround_2);
         gt_lvl01attackGround_2 = null;
     }
