@@ -34,14 +34,16 @@ void hero_handle_order(unit munit, order mord)
     int player_owner = UnitGetOwner(munit);
     int player_ctrl = UnitGetOwner(munit);
 
-    if (OrderGetFlag(EventUnitOrder(), c_cmdUser)) {
+    if (OrderGetFlag(mord, c_cmdUser)) {
         if ((TimerGetElapsed(gv_timer_gt) - hero_ctrl[player_owner].curr_timestamp) >= 1.0) {
             hero_ctrl[player_owner].curr_timestamp = TimerGetElapsed(gv_timer_gt);
-            hero_ctrl[player_owner].ord_players[hero_ctrl[player_owner].curr_index] = OrderGetPlayer(EventUnitOrder());
+            hero_ctrl[player_owner].ord_players[hero_ctrl[player_owner].curr_index] = OrderGetPlayer(mord);
             hero_ctrl[player_owner].curr_index += 1;
             if (hero_ctrl[player_owner].curr_index >= HERO_CTRL_ORD_SIZE) {
                 hero_ctrl[player_owner].curr_index = 0;
             }
         }
+
+        player_action_performed(OrderGetPlayer(mord), true);
     }
 }
