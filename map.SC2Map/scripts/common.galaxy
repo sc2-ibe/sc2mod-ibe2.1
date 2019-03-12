@@ -1,0 +1,14 @@
+text player_name_colored(int player)
+{
+    color col;
+    text name;
+
+    if (PlayerType(player) == c_playerTypeNone) {
+        name = StringToText("Unkown Player " + IntToString(player));
+    }
+    else {
+        name = PlayerName(player);
+    }
+
+    return TextWithColor(name, libNtve_gf_ConvertPlayerColorToColor(PlayerGetColorIndex(player, false)));
+}

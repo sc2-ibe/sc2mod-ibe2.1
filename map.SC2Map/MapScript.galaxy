@@ -836,6 +836,7 @@ trigger gt_OrderIssuedOntoLavaPlatform;
 // 
 
 include "scripts/header"
+include "scripts/common"
 include "scripts/level"
 include "scripts/hero"
 include "scripts/abil"
@@ -9746,6 +9747,9 @@ bool gt_finishLevel_Func(bool testConds, bool runActions) {
     int lv_n;
     int lv_rand;
     playergroup pg_completed = PlayerGroupEmpty();
+    text msg;
+    int pl_ctrl;
+    
     if (testConds) {
         if (!(gv_transitionPhase == false)) {
             return false;
@@ -9794,6 +9798,17 @@ bool gt_finishLevel_Func(bool testConds, bool runActions) {
             else {
             }
             PlayerGroupAdd(pg_completed, gv_finishingPlayers[lv_n]);
+
+            pl_ctrl = get_player_inctrl(gv_finishingPlayers[lv_n]);
+            msg = StringToText("Challenge " + IntToString(gv_numOfLevelsFinished) + " completed by ") + player_name_colored(gv_finishingPlayers[lv_n]);
+            if (pl_ctrl != gv_finishingPlayers[lv_n]) {
+                msg += StringToText(" [ ") + player_name_colored(pl_ctrl) + StringToText(" ]");
+            }
+            UIDisplayMessage(
+                PlayerGroupActive(),
+                c_messageAreaSubtitle,
+                msg
+            );
         }
         else {
         }
@@ -9814,7 +9829,8 @@ bool gt_finishLevel_Func(bool testConds, bool runActions) {
     }
     CinematicFade(false, 1.5, c_fadeStyleNormal, Color(0.0, 0.0, 0.0), 0.0, true);
     UISetMiniMapCameraFoVVisible(false);
-    UIDisplayMessage(PlayerGroupAll(), c_messageAreaCinematic, StringExternal("Param/Value/F4B67017") + (IntToText(gv_numOfLevelsFinished) + StringExternal("Param/Value/D529CAA4")));
+    // UIDisplayMessage(PlayerGroupAll(), c_messageAreaCinematic, StringExternal("Param/Value/F4B67017") + (IntToText(gv_numOfLevelsFinished) + StringExternal("Param/Value/D529CAA4")));
+
     lv_rand = RandomInt(0, 100);
     if (lv_rand < 31) {
         SoundPlay(SoundLink("HighTemplar_Yes", -1), PlayerGroupAll(), 120.0, 0.0);
@@ -17004,17 +17020,7 @@ bool gt_OrderIssued_Func(bool testConds, bool runActions) {
         TriggerExecute(gt_onlySelect1Bane, true, true);
     }
     else {
-        if (
-            OrderGetFlag(EventUnitOrder(), c_cmdUser) &&
-            (TimerGetElapsed(gv_timer_gt) - hero_ctrl[lv_n].curr_timestamp) >= 1.0
-        ) {
-            hero_ctrl[lv_n].curr_timestamp = TimerGetElapsed(gv_timer_gt);
-            hero_ctrl[lv_n].ord_players[hero_ctrl[lv_n].curr_index] = OrderGetPlayer(EventUnitOrder());
-            hero_ctrl[lv_n].curr_index += 1;
-            if (hero_ctrl[lv_n].curr_index >= HERO_CTRL_ORD_SIZE) {
-                hero_ctrl[lv_n].curr_index = 0;
-            }
-        }
+        hero_handle_order(EventUnit(), EventUnitOrder());
 
         if (gv_inFlight[lv_n] == true) {
             UnitSetFacing(gv_slideHeroes[lv_n], gv_facingChangeInJump[lv_n], 0.3);
