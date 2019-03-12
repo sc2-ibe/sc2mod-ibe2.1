@@ -577,7 +577,7 @@
     <ObjectUnit Id="1884" Position="80,128,0" Rotation="4.0046" Scale="1,1,1" UnitType="DestructibleIce4x4">
         <Flag Index="CameraHidden" Value="1"/>
     </ObjectUnit>
-    <ObjectUnit Id="3920" Variation="5" Position="18,143.5,0" Rotation="1.588" Scale="1,1,1" UnitType="PortalDestination">
+    <ObjectUnit Id="3920" Variation="5" Position="17.5,142.5,0" Rotation="1.588" Scale="1,1,1" UnitType="PortalDestination">
         <Flag Index="ForcePlacement" Value="1"/>
     </ObjectUnit>
     <ObjectUnit Id="4647" Position="100,117,0" Scale="1,1,1" UnitType="MonlythForceFieldStatue"/>
@@ -10408,7 +10408,9 @@
     </ObjectPoint>
     <ObjectPoint Id="5132" Position="208.57,108.612,0" Scale="1,1,1" Type="Normal" Name="lvl19NoTurnIce1_7" Color="0,0,0,0"/>
     <ObjectPoint Id="3735" Position="172.9345,180.8063,0" Scale="1,1,1" Type="Normal" Name="lvl09KarakPath_3" Color="0,0,0,0"/>
-    <ObjectPoint Id="4202" Position="18,143,0" Scale="1,1,1" Type="Normal" Name="Point 1496" Color="0,0,0,0"/>
+    <ObjectPoint Id="4202" Position="17.8654,142.7897,0" Scale="1,1,1" Type="Normal" Name="Point 1496" Color="0,0,0,0">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectPoint>
     <ObjectPoint Id="6310" Position="198.8684,28.866,0" Scale="1,1,1" Type="Normal" Name="lvl0TS02_49" Color="0,0,0,0"/>
     <ObjectPoint Id="573" Position="83,245.5,0" Scale="1,1,1" Type="Normal" Name="Point 109" Color="0,0,0,0"/>
     <ObjectPoint Id="5179" Position="193.5661,113.6083,0" Scale="1,1,1" Type="Normal" Name="Point 1748" Color="0,0,0,0"/>

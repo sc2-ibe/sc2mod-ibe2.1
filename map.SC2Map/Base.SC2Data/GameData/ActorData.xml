@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="us-ascii"?>
 <Catalog>
+    <CActorDoodad id="DecalProtoss">
+        <DoodadFlags index="DefaultToModelAABBBounds" value="0"/>
+    </CActorDoodad>
     <CActorDoodad id="ProtossSummoning">
         <On index="0" Terms="ActorCreation" Send="$Stand PlayForever,RandomStartOffset"/>
         <On index="1" removed="1"/>
@@ -2216,6 +2219,7 @@
     </CActorUnit>
     <CActorDoodad id="TempleStoneInlaywAnims">
         <EditorCategories value=""/>
+        <DoodadFlags index="DefaultToModelAABBBounds" value="0"/>
     </CActorDoodad>
     <CActorSiteOpAction id="SOpIceTerrainTextureSwap">
         <AcceptedTransfers index="Animator" value="1"/>
