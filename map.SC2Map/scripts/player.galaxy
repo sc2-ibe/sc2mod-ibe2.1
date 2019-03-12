@@ -60,7 +60,7 @@ void player_check_inactive()
 
         inactivity_time = TimerGetElapsed(gv_entireGameTimer) - players_inactive_status[player].last_action_time;
         if (inactivity_time >= AFK_TIME_LIMIT) {
-            msg = player_name_colored(player) + StringToText(" has been inactive for ") + TextTimeFormat(StringToText("<sec2/>s"), FixedToInt(inactivity_time));
+            msg = player_name_colored(player) + StringToText(" has been inactive for ") + TextTimeFormat(StringToText("<sectotal/>s"), FixedToInt(inactivity_time));
             msg += StringToText(". Granting control.");
             UIDisplayMessage(
                 PlayerGroupActive(),
