@@ -1,4 +1,4 @@
-const int TEST_LEVEL = 1;
+const int TEST_LEVEL = 4;
 bool gv_dbg_autorevive = false;
 bool gv_dbg_fastuitransitions = true;
 bool gv_dbg_skipvote = false;

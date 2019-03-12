@@ -1126,7 +1126,7 @@
             <blockTextureSet i="1022" tileSet="0"/>
             <blockTextureSet i="1023" tileSet="0"/>
         </blockTextureSetList>
-        <cliffCellList num="16384" numOccupied="3292">
+        <cliffCellList num="16384" numOccupied="3288">
             <cc i="17" f="1" cid="0" cvar="2"/>
             <cc i="19" f="1" cid="0" cvar="1"/>
             <cc i="20" f="1" cid="0" cvar="0"/>
@@ -3064,8 +3064,8 @@
             <cc i="10101" f="1" cid="0" cvar="0"/>
             <cc i="10113" f="1" cid="0" cvar="2"/>
             <cc i="10114" f="1" cid="0" cvar="3"/>
-            <cc i="10136" f="1" cid="0" cvar="0"/>
-            <cc i="10145" f="1" cid="0" cvar="3"/>
+            <cc i="10136" f="1" cid="0" cvar="1"/>
+            <cc i="10145" f="1" cid="0" cvar="0"/>
             <cc i="10166" f="1" cid="0" cvar="1"/>
             <cc i="10167" f="1" cid="0" cvar="3"/>
             <cc i="10168" f="1" cid="0" cvar="3"/>
@@ -3088,15 +3088,15 @@
             <cc i="10241" f="1" cid="0" cvar="2"/>
             <cc i="10242" f="1" cid="0" cvar="0"/>
             <cc i="10243" f="1" cid="0" cvar="0"/>
-            <cc i="10264" f="1" cid="0" cvar="3"/>
+            <cc i="10264" f="1" cid="0" cvar="1"/>
             <cc i="10265" f="1" cid="0" cvar="0"/>
-            <cc i="10266" f="1" cid="0" cvar="2"/>
-            <cc i="10267" f="1" cid="0" cvar="3"/>
-            <cc i="10268" f="1" cid="0" cvar="2"/>
-            <cc i="10269" f="1" cid="0" cvar="0"/>
+            <cc i="10266" f="1" cid="0" cvar="0"/>
+            <cc i="10267" f="1" cid="0" cvar="1"/>
+            <cc i="10268" f="1" cid="0" cvar="0"/>
+            <cc i="10269" f="1" cid="0" cvar="3"/>
             <cc i="10270" f="1" cid="0" cvar="2"/>
             <cc i="10271" f="1" cid="0" cvar="3"/>
-            <cc i="10272" f="1" cid="0" cvar="3"/>
+            <cc i="10272" f="1" cid="0" cvar="2"/>
             <cc i="10273" f="1" cid="0" cvar="0"/>
             <cc i="10293" f="1" cid="0" cvar="2"/>
             <cc i="10294" f="1" cid="0" cvar="3"/>
@@ -3121,11 +3121,12 @@
             <cc i="10356" f="1" cid="0" cvar="2"/>
             <cc i="10370" f="1" cid="0" cvar="1"/>
             <cc i="10371" f="1" cid="0" cvar="0"/>
-            <cc i="10391" f="1" cid="0" cvar="3"/>
-            <cc i="10392" f="1" cid="0" cvar="0"/>
-            <cc i="10393" f="1" cid="0" cvar="0"/>
-            <cc i="10400" f="1" cid="0" cvar="1"/>
-            <cc i="10401" f="1" cid="0" cvar="0"/>
+            <cc i="10390" f="1" cid="0" cvar="2"/>
+            <cc i="10391" f="1" cid="0" cvar="1"/>
+            <cc i="10392" f="1" cid="0" cvar="3"/>
+            <cc i="10393" f="1" cid="0" cvar="1"/>
+            <cc i="10400" f="1" cid="0" cvar="3"/>
+            <cc i="10401" f="1" cid="0" cvar="2"/>
             <cc i="10421" f="1" cid="0" cvar="1"/>
             <cc i="10422" f="1" cid="0" cvar="2"/>
             <cc i="10423" f="1" cid="0" cvar="0"/>
@@ -3153,11 +3154,9 @@
             <cc i="10497" f="1" cid="0" cvar="0"/>
             <cc i="10498" f="1" cid="0" cvar="0"/>
             <cc i="10499" f="1" cid="0" cvar="0"/>
-            <cc i="10518" f="1" cid="0" cvar="0"/>
-            <cc i="10519" f="1" cid="0" cvar="1"/>
-            <cc i="10520" f="1" cid="0" cvar="1"/>
-            <cc i="10521" f="1" cid="0" cvar="2"/>
-            <cc i="10528" f="1" cid="0" cvar="1"/>
+            <cc i="10517" f="1" cid="0" cvar="1"/>
+            <cc i="10518" f="1" cid="0" cvar="2"/>
+            <cc i="10528" f="1" cid="0" cvar="2"/>
             <cc i="10550" f="1" cid="0" cvar="1"/>
             <cc i="10554" f="1" cid="0" cvar="0"/>
             <cc i="10555" f="1" cid="0" cvar="0"/>
@@ -3184,10 +3183,12 @@
             <cc i="10625" f="1" cid="0" cvar="1"/>
             <cc i="10626" f="1" cid="0" cvar="2"/>
             <cc i="10627" f="1" cid="0" cvar="1"/>
-            <cc i="10646" f="1" cid="0" cvar="2"/>
-            <cc i="10652" f="1" cid="0" cvar="2"/>
-            <cc i="10653" f="1" cid="0" cvar="0"/>
-            <cc i="10654" f="1" cid="0" cvar="1"/>
+            <cc i="10643" f="1" cid="0" cvar="2"/>
+            <cc i="10644" f="1" cid="0" cvar="0"/>
+            <cc i="10645" f="1" cid="0" cvar="1"/>
+            <cc i="10652" f="1" cid="0" cvar="0"/>
+            <cc i="10653" f="1" cid="0" cvar="1"/>
+            <cc i="10654" f="1" cid="0" cvar="3"/>
             <cc i="10655" f="1" cid="0" cvar="1"/>
             <cc i="10656" f="1" cid="0" cvar="2"/>
             <cc i="10677" f="1" cid="0" cvar="1"/>
@@ -3215,11 +3216,9 @@
             <cc i="10754" f="1" cid="0" cvar="1"/>
             <cc i="10755" f="1" cid="0" cvar="2"/>
             <cc i="10770" f="1" cid="0" cvar="2"/>
-            <cc i="10771" f="1" cid="0" cvar="3"/>
-            <cc i="10773" f="1" cid="0" cvar="0"/>
-            <cc i="10774" f="1" cid="0" cvar="2"/>
+            <cc i="10771" f="1" cid="0" cvar="0"/>
             <cc i="10779" f="1" cid="0" cvar="0"/>
-            <cc i="10780" f="1" cid="0" cvar="1"/>
+            <cc i="10780" f="1" cid="0" cvar="3"/>
             <cc i="10805" f="1" cid="0" cvar="1"/>
             <cc i="10808" f="1" cid="0" cvar="0"/>
             <cc i="10843" f="1" cid="0" cvar="3"/>
@@ -3239,11 +3238,8 @@
             <cc i="10878" f="1" cid="0" cvar="3"/>
             <cc i="10880" f="1" cid="0" cvar="3"/>
             <cc i="10881" f="1" cid="0" cvar="1"/>
-            <cc i="10898" f="1" cid="0" cvar="3"/>
-            <cc i="10899" f="1" cid="0" cvar="2"/>
-            <cc i="10900" f="1" cid="0" cvar="1"/>
-            <cc i="10901" f="1" cid="0" cvar="3"/>
-            <cc i="10907" f="1" cid="0" cvar="0"/>
+            <cc i="10898" f="1" cid="0" cvar="0"/>
+            <cc i="10907" f="1" cid="0" cvar="1"/>
             <cc i="10933" f="1" cid="0" cvar="2"/>
             <cc i="10934" f="1" cid="0" cvar="2"/>
             <cc i="10935" f="1" cid="0" cvar="2"/>
@@ -3262,8 +3258,8 @@
             <cc i="11005" f="1" cid="0" cvar="0"/>
             <cc i="11006" f="1" cid="0" cvar="0"/>
             <cc i="11007" f="1" cid="0" cvar="0"/>
-            <cc i="11026" f="1" cid="0" cvar="0"/>
-            <cc i="11027" f="1" cid="0" cvar="2"/>
+            <cc i="11026" f="1" cid="0" cvar="2"/>
+            <cc i="11027" f="1" cid="0" cvar="0"/>
             <cc i="11035" f="1" cid="0" cvar="1"/>
             <cc i="11099" f="1" cid="0" cvar="3"/>
             <cc i="11100" f="1" cid="0" cvar="0"/>
@@ -3284,7 +3280,7 @@
             <cc i="11130" f="1" cid="0" cvar="1"/>
             <cc i="11132" f="1" cid="0" cvar="3"/>
             <cc i="11133" f="1" cid="0" cvar="0"/>
-            <cc i="11155" f="1" cid="0" cvar="2"/>
+            <cc i="11155" f="1" cid="0" cvar="1"/>
             <cc i="11156" f="1" cid="0" cvar="0"/>
             <cc i="11162" f="1" cid="0" cvar="1"/>
             <cc i="11163" f="1" cid="0" cvar="0"/>

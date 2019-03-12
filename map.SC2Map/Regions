@@ -360,31 +360,31 @@
     <region id="104">
         <name value="lvl04TriggerFlameRegion"/>
         <shape type="circle">
-            <center value="77.4233,151.2915"/>
+            <center value="102.6635,142.648"/>
             <radius value="0.4343"/>
         </shape>
         <shape type="circle">
-            <center value="77.9301,151.0627"/>
+            <center value="103.1704,142.4191"/>
             <radius value="0.4343"/>
         </shape>
         <shape type="circle">
-            <center value="78.4304,150.86"/>
+            <center value="103.6706,142.2165"/>
             <radius value="0.4343"/>
         </shape>
         <shape type="circle">
-            <center value="78.957,150.5593"/>
+            <center value="104.1972,141.9157"/>
             <radius value="0.4343"/>
         </shape>
         <shape type="circle">
-            <center value="79.3312,150.3103"/>
+            <center value="104.5715,141.6667"/>
             <radius value="0.3518"/>
         </shape>
         <shape type="circle">
-            <center value="79.554,150.1655"/>
+            <center value="104.7941,141.522"/>
             <radius value="0.2907"/>
         </shape>
         <shape type="circle">
-            <center value="76.5732,151.8225"/>
+            <center value="101.8134,143.179"/>
             <radius value="0.7216"/>
         </shape>
     </region>
@@ -411,13 +411,13 @@
     <region id="111">
         <name value="lvl04SlabSwitch02"/>
         <shape type="rect">
-            <quad value="95.552,137.2741,97.4978,138.7687"/>
+            <quad value="95.6008,157.7795,97.5466,159.2741"/>
         </shape>
     </region>
     <region id="112">
         <name value="lvl04Switch04"/>
         <shape type="circle">
-            <center value="61.4868,173.6015"/>
+            <center value="63.986,163.4353"/>
             <radius value="0.5998"/>
         </shape>
     </region>
@@ -438,7 +438,7 @@
     <region id="115">
         <name value="lvl04SwitchOuter04"/>
         <shape type="circle">
-            <center value="61.536,173.5751"/>
+            <center value="63.9895,163.4245"/>
             <radius value="1"/>
         </shape>
     </region>
