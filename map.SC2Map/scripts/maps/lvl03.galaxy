@@ -1091,3 +1091,27 @@ void gt_turnOffTriggersLevel03_Init() {
     gt_turnOffTriggersLevel03 = TriggerCreate("gt_turnOffTriggersLevel03_Func");
     TriggerEnable(gt_turnOffTriggersLevel03, false);
 }
+
+trigger auto_gf_6589416A_Trigger = null;
+
+// void gf_lvl03AttackGround03() {
+//     if (auto_gf_6589416A_Trigger == null) {
+//         auto_gf_6589416A_Trigger = TriggerCreate("auto_gf_6589416A_TriggerFunc");
+//     }
+//     TriggerExecute(auto_gf_6589416A_Trigger, false, false);
+// }
+
+// bool auto_gf_6589416A_TriggerFunc(bool testConds, bool runActions) {
+//     fixed lv_duration;
+//     lv_duration = 1.0;
+//     // last flame
+//     gf_CreateLineFlame(PointFromId(1086), 225.0, 0.37, 2.5, 9.2, lv_duration, 0.3125, 0.375, 0.3, RegionEntireMap(), 1.0, 1.31, 1.0);
+//     // 1st flame
+//     gf_CreateLineFlame(PointFromId(1085), 135.0, 0.37, 2.5, 9.2, lv_duration, 0.3125, 0.375, 0.3, RegionEntireMap(), 1.0, 1.31, 1.0);
+//     // before crossroad
+//     gf_CreateLineFlame(PointFromId(1084), 225.0, 0.37, 2.5, 9.2, lv_duration, 0.3125, 0.375, 0.3, RegionEntireMap(), 1.0, 1.31, 1.0);
+//     // normal way last bears
+//     gf_CreateLineFlame(PointFromId(1114), 230.0, 0.37, 2.5, 9.2, lv_duration, 0.3125, 0.375, 0.3, RegionEntireMap(), 1.0, 1.31, 1.0);
+//     Wait(2.0, c_timeGame);
+//     return true;
+// }
