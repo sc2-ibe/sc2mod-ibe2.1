@@ -24,19 +24,20 @@ bool gt_initLevel13_Func(bool testConds, bool runActions) {
     gf_addFinishRegion(RegionFromId(290));
     gv_currentLevelFinishTrigger = gt_finishTriggerLVL13;
     gv_randomIntsForLevel[0] = RandomInt(0, 1);
-    gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(292));
-    gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(293));
-    gf_NewTerrainDetectionRegionForLevel(8, RegionFromId(294));
     UnitCreate(1, "UrsadakFemale", 0, 15, PointFromId(4313), 90.0);
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4314)), c_orderQueueReplace);
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4315)), c_orderQueueAddToEnd);
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4312)), c_orderQueueAddToEnd);
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4313)), c_orderQueueAddToEnd);
-    UnitCreate(1, "UrsadakMale", 0, 15, PointFromId(4317), 90.0);
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4316)), c_orderQueueReplace);
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4319)), c_orderQueueAddToEnd);
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4318)), c_orderQueueAddToEnd);
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4317)), c_orderQueueAddToEnd);
+
+    if (gf_difficultyIsExtreme()) {
+        UnitCreate(1, "UrsadakMale", 0, 15, PointFromId(4317), 90.0);
+        UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4316)), c_orderQueueReplace);
+        UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4319)), c_orderQueueAddToEnd);
+        UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4318)), c_orderQueueAddToEnd);
+        UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(4317)), c_orderQueueAddToEnd);
+    }
+
     lv_rows = 5;
     lv_cols = 7;
     auto58CF143E_ae = lv_rows - 1;
@@ -360,6 +361,11 @@ bool gt_lvl13Spikes2_Func(bool testConds, bool runActions) {
     if (!runActions) {
         return true;
     }
+
+    if (UnitGetType(EventUnit()) == "spikes") {
+        return false;
+    }
+
     if (gf_difficultyIsExtreme()) {
         lv_wait1 = 1.5;
         lv_wait2 = 0.5;
