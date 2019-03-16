@@ -9723,7 +9723,11 @@ bool gt_startCurrentLevel_Func(bool testConds, bool runActions) {
     gv_transitionPhase = false;
     gs_chal_start(gv_currentLevel);
     Wait(0.5, c_timeGame);
-    if (((gv_numOfLevelsFinished == 10) || (gv_numOfLevelsFinished == 20)) || (((gv_numOfLevelsFinished == 5) || (gv_numOfLevelsFinished == 15)) && (gv_numOfPlayers >= 8))) {
+    if (
+        ((gv_numOfLevelsFinished == 10) || (gv_numOfLevelsFinished == 20)) || (
+            ((gv_numOfLevelsFinished == 5) || (gv_numOfLevelsFinished == 15)) && (gv_numOfPlayers >= 5)
+        )
+    ) {
         auto5F1EB700_g = gv_currentGamePlayerGroup;
         auto5F1EB700_p = 1;
         for (; auto5F1EB700_p <= PlayerGroupCount(auto5F1EB700_g); auto5F1EB700_p += BoolToInt(lv_n == PlayerGroupPlayer(auto5F1EB700_g, auto5F1EB700_p))) {
