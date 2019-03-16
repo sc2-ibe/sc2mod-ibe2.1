@@ -15720,9 +15720,6 @@ bool gt_initLevel27_Func(bool testConds, bool runActions) {
     gf_addFinishRegion(RegionFromId(579));
     gv_currentLevelFinishTrigger = gt_finishTriggerLVL27;
     gv_randomIntsForLevel[0] = RandomInt(0, 1);
-    gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(292));
-    gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(293));
-    gf_NewTerrainDetectionRegionForLevel(8, RegionFromId(294));
     auto21DA0F02_ae = 3;
     auto21DA0F02_ai = 1;
     lv_i = 0;
