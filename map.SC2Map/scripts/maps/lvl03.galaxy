@@ -530,6 +530,7 @@ bool gt_initLevel03Extra3_Func(bool testConds, bool runActions) {
                 libNtve_gf_HeightOfRegion(lv_region) - (lv_i / lv_numOfUnitsMinus1) * libNtve_gf_HeightOfRegion(lv_region)
             );
             gf_CreateBlueZealotAtPoint(lv_point);
+            UnitSetPropertyFixed(UnitLastCreated(), c_unitPropMovementSpeed, gv_iceBanelingSpeedOnIceEst / 2.8);
             UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointWithOffset(lv_point, libNtve_gf_WidthOfRegion(lv_region), 0.0)), c_orderQueueAddToEnd);
             Wait(0.85, c_timeGame);
         }
