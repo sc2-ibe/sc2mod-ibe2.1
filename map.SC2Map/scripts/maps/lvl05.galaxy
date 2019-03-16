@@ -50,23 +50,30 @@ bool gt_initLevel05_Func(bool testConds, bool runActions) {
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(2062)), c_orderQueueReplace);
     UnitCreate(1, "UrsadakMaleExotic", 0, 15, PointFromId(2061), 180.0);
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(2060)), c_orderQueueReplace);
-    if (gf_difficultyIsExtreme()) {
-        lv_zColor = 3;
-    }
-    else {
-        lv_zColor = 2;
-    }
-    gf_CreateColoredZealotAtPoint(lv_zColor, gf_EquallySpacedPointOnLine(PointFromId(2016), PointFromId(2017), 3, 0));
+
+    // if (gf_difficultyIsExtreme()) {
+    //     lv_zColor = 3;
+    // }
+    // else {
+    //     lv_zColor = 2;
+    // }
+    lv_zColor = 2;
+    // gf_CreateColoredZealotAtPoint(lv_zColor, gf_EquallySpacedPointOnLine(PointFromId(2016), PointFromId(2017), 3, 0));
+    UnitCreate(1, "CarrionBug", 0, 15, gf_EquallySpacedPointOnLine(PointFromId(2016), PointFromId(2017), 3, 0), 270.0);
     gv_triggeredLevelUnits[0] = UnitLastCreated();
     UnitSetCustomValue(UnitLastCreated(), 0, AngleBetweenPoints(PointFromId(2016), PointFromId(2018)));
     UnitSetCustomValue(UnitLastCreated(), 1, AngleBetweenPoints(PointFromId(2016), PointFromId(2017)));
-    gf_CreateColoredZealotAtPoint(lv_zColor, gf_EquallySpacedPointOnLine(PointFromId(2016), PointFromId(2017), 3, 1));
+    // gf_CreateColoredZealotAtPoint(lv_zColor, gf_EquallySpacedPointOnLine(PointFromId(2016), PointFromId(2017), 3, 1));
+    UnitCreate(1, "CarrionBug", 0, 15, gf_EquallySpacedPointOnLine(PointFromId(2016), PointFromId(2017), 3, 1), 270.0);
     gv_triggeredLevelUnits[1] = UnitLastCreated();
-    gf_CreateColoredZealotAtPoint(lv_zColor, gf_EquallySpacedPointOnLine(PointFromId(2016), PointFromId(2017), 3, 2));
+    // gf_CreateColoredZealotAtPoint(lv_zColor, gf_EquallySpacedPointOnLine(PointFromId(2016), PointFromId(2017), 3, 2));
+    UnitCreate(1, "CarrionBug", 0, 15, gf_EquallySpacedPointOnLine(PointFromId(2016), PointFromId(2017), 3, 2), 270.0);
     gv_triggeredLevelUnits[2] = UnitLastCreated();
-    gf_CreateColoredZealotAtPoint(lv_zColor, gf_EquallySpacedPointOnLine(PointFromId(2016), PointFromId(2017), 3, 3));
-    gv_triggeredLevelUnits[3] = UnitLastCreated();
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(1517)), c_orderQueueReplace);
+    // gf_CreateColoredZealotAtPoint(lv_zColor, gf_EquallySpacedPointOnLine(PointFromId(2016), PointFromId(2017), 3, 3));
+    // UnitCreate(1, "CarrionBug", 0, 15, gf_EquallySpacedPointOnLine(PointFromId(2016), PointFromId(2017), 3, 3), 270.0);
+    // gv_triggeredLevelUnits[3] = UnitLastCreated();
+    // UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(1517)), c_orderQueueReplace);
+
     UnitCreate(1, "UrsadakFemaleExotic", 0, 15, PointFromId(2050), 180.0);
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(2049)), c_orderQueueReplace);
     if (gf_difficultyIsExtreme()) {
@@ -172,7 +179,7 @@ bool gt_lvl05ExtraPeriodic_Func(bool testConds, bool runActions) {
     else {
         gf_rotateIceWheelStick(0, -7.0, 2.5, true);
     }
-    gf_wiperIceWheelStick(1, 30.0, 240.0, 5.0, true);
+    gf_wiperIceWheelStick(1, 30.0, 240.0, 4.5, true);
     gf_rotateIceWheelDoubleEntry(2, 3.6, 3.2, 60.0, PointFromName("lvl05_cc1"));
 
     if ((gv_statusIntsForLevel[0] == 0) && (libNtve_gf_UnitInRegion(gv_triggeredLevelUnits[0], RegionFromId(37)) == true)) {
@@ -188,7 +195,7 @@ bool gt_lvl05ExtraPeriodic_Func(bool testConds, bool runActions) {
     if (gv_statusIntsForLevel[0] == 0) {
         if (gv_statusIntsForLevel[1] == 0) {
             if (gf_DistanceBetweenPointAndLine(UnitGetPosition(gv_triggeredLevelUnits[lv_h]), PointFromId(2016), PointFromId(2018)) >= (-0.05)) {
-                autoB8004E65_ae = 3;
+                autoB8004E65_ae = 2;
                 autoB8004E65_ai = 1;
                 lv_h = 0;
                 for (; ((autoB8004E65_ai >= 0) && (lv_h <= autoB8004E65_ae)) || ((autoB8004E65_ai <= 0) && (lv_h >= autoB8004E65_ae)); lv_h += autoB8004E65_ai) {
@@ -202,13 +209,13 @@ bool gt_lvl05ExtraPeriodic_Func(bool testConds, bool runActions) {
                 UnitIssueOrder(gv_triggeredLevelUnits[lv_h], OrderTargetingPoint(AbilityCommand("move", 0), PointWithOffsetPolar(UnitGetPosition(gv_triggeredLevelUnits[lv_h]), 2.0, 270.0)), c_orderQueueReplace);
                 lv_h = 2;
                 UnitIssueOrder(gv_triggeredLevelUnits[lv_h], OrderTargetingPoint(AbilityCommand("move", 0), PointWithOffsetPolar(UnitGetPosition(gv_triggeredLevelUnits[lv_h]), 2.0, 180.0)), c_orderQueueReplace);
-                lv_h = 3;
-                UnitIssueOrder(gv_triggeredLevelUnits[lv_h], OrderTargetingPoint(AbilityCommand("move", 0), PointWithOffsetPolar(UnitGetPosition(gv_triggeredLevelUnits[lv_h]), 2.0, 180.0)), c_orderQueueReplace);
+                // lv_h = 3;
+                // UnitIssueOrder(gv_triggeredLevelUnits[lv_h], OrderTargetingPoint(AbilityCommand("move", 0), PointWithOffsetPolar(UnitGetPosition(gv_triggeredLevelUnits[lv_h]), 2.0, 180.0)), c_orderQueueReplace);
             }
         }
         else if (gv_statusIntsForLevel[1] == 1) {
             if (AbsF(gf_DistanceBetweenPointAndLine(UnitGetPosition(gv_triggeredLevelUnits[lv_h]), PointFromId(2016), PointFromId(2018))) >= lv_distanceFromLineToMoveOutwards) {
-                auto689C551C_ae = 3;
+                auto689C551C_ae = 2;
                 auto689C551C_ai = 1;
                 lv_h = 0;
                 for (; ((auto689C551C_ai >= 0) && (lv_h <= auto689C551C_ae)) || ((auto689C551C_ai <= 0) && (lv_h >= auto689C551C_ae)); lv_h += auto689C551C_ai) {
@@ -222,15 +229,15 @@ bool gt_lvl05ExtraPeriodic_Func(bool testConds, bool runActions) {
                 UnitIssueOrder(gv_triggeredLevelUnits[lv_h], OrderTargetingPoint(AbilityCommand("move", 0), PointWithOffsetPolar(UnitGetPosition(gv_triggeredLevelUnits[lv_h]), 2.0, 180.0)), c_orderQueueReplace);
                 lv_h = 2;
                 UnitIssueOrder(gv_triggeredLevelUnits[lv_h], OrderTargetingPoint(AbilityCommand("move", 0), PointWithOffsetPolar(UnitGetPosition(gv_triggeredLevelUnits[lv_h]), 2.0, 270.0)), c_orderQueueReplace);
-                lv_h = 3;
-                UnitIssueOrder(gv_triggeredLevelUnits[lv_h], OrderTargetingPoint(AbilityCommand("move", 0), PointWithOffsetPolar(UnitGetPosition(gv_triggeredLevelUnits[lv_h]), 2.0, 270.0)), c_orderQueueReplace);
+                // lv_h = 3;
+                // UnitIssueOrder(gv_triggeredLevelUnits[lv_h], OrderTargetingPoint(AbilityCommand("move", 0), PointWithOffsetPolar(UnitGetPosition(gv_triggeredLevelUnits[lv_h]), 2.0, 270.0)), c_orderQueueReplace);
             }
         }
     }
     else if (gv_statusIntsForLevel[0] == 1) {
         if (gv_statusIntsForLevel[1] == 0) {
             if (gf_DistanceBetweenPointAndLine(UnitGetPosition(gv_triggeredLevelUnits[lv_h]), PointFromId(2016), PointFromId(2018)) >= (-0.05)) {
-                auto55D3B911_ae = 3;
+                auto55D3B911_ae = 2;
                 auto55D3B911_ai = 1;
                 lv_h = 0;
                 for (; ((auto55D3B911_ai >= 0) && (lv_h <= auto55D3B911_ae)) || ((auto55D3B911_ai <= 0) && (lv_h >= auto55D3B911_ae)); lv_h += auto55D3B911_ai) {
@@ -244,13 +251,13 @@ bool gt_lvl05ExtraPeriodic_Func(bool testConds, bool runActions) {
                 UnitIssueOrder(gv_triggeredLevelUnits[lv_h], OrderTargetingPoint(AbilityCommand("move", 0), PointWithOffsetPolar(UnitGetPosition(gv_triggeredLevelUnits[lv_h]), 2.0, 0.0)), c_orderQueueReplace);
                 lv_h = 2;
                 UnitIssueOrder(gv_triggeredLevelUnits[lv_h], OrderTargetingPoint(AbilityCommand("move", 0), PointWithOffsetPolar(UnitGetPosition(gv_triggeredLevelUnits[lv_h]), 2.0, 90.0)), c_orderQueueReplace);
-                lv_h = 3;
-                UnitIssueOrder(gv_triggeredLevelUnits[lv_h], OrderTargetingPoint(AbilityCommand("move", 0), PointWithOffsetPolar(UnitGetPosition(gv_triggeredLevelUnits[lv_h]), 2.0, 90.0)), c_orderQueueReplace);
+                // lv_h = 3;
+                // UnitIssueOrder(gv_triggeredLevelUnits[lv_h], OrderTargetingPoint(AbilityCommand("move", 0), PointWithOffsetPolar(UnitGetPosition(gv_triggeredLevelUnits[lv_h]), 2.0, 90.0)), c_orderQueueReplace);
             }
         }
         else if (gv_statusIntsForLevel[1] == 1) {
             if (AbsF(gf_DistanceBetweenPointAndLine(UnitGetPosition(gv_triggeredLevelUnits[lv_h]), PointFromId(2016), PointFromId(2018))) >= lv_distanceFromLineToMoveOutwards) {
-                auto76480678_ae = 3;
+                auto76480678_ae = 2;
                 auto76480678_ai = 1;
                 lv_h = 0;
                 for (; ((auto76480678_ai >= 0) && (lv_h <= auto76480678_ae)) || ((auto76480678_ai <= 0) && (lv_h >= auto76480678_ae)); lv_h += auto76480678_ai) {
@@ -264,8 +271,8 @@ bool gt_lvl05ExtraPeriodic_Func(bool testConds, bool runActions) {
                 UnitIssueOrder(gv_triggeredLevelUnits[lv_h], OrderTargetingPoint(AbilityCommand("move", 0), PointWithOffsetPolar(UnitGetPosition(gv_triggeredLevelUnits[lv_h]), 2.0, 90.0)), c_orderQueueReplace);
                 lv_h = 2;
                 UnitIssueOrder(gv_triggeredLevelUnits[lv_h], OrderTargetingPoint(AbilityCommand("move", 0), PointWithOffsetPolar(UnitGetPosition(gv_triggeredLevelUnits[lv_h]), 2.0, 0.0)), c_orderQueueReplace);
-                lv_h = 3;
-                UnitIssueOrder(gv_triggeredLevelUnits[lv_h], OrderTargetingPoint(AbilityCommand("move", 0), PointWithOffsetPolar(UnitGetPosition(gv_triggeredLevelUnits[lv_h]), 2.0, 0.0)), c_orderQueueReplace);
+                // lv_h = 3;
+                // UnitIssueOrder(gv_triggeredLevelUnits[lv_h], OrderTargetingPoint(AbilityCommand("move", 0), PointWithOffsetPolar(UnitGetPosition(gv_triggeredLevelUnits[lv_h]), 2.0, 0.0)), c_orderQueueReplace);
             }
         }
     }
