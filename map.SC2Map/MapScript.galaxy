@@ -10320,14 +10320,14 @@ bool gt_lvl0ExtraPeriodic_Func(bool testConds, bool runActions) {
             lv_p = PlayerGroupPlayer(autoD2E9585A_g, autoD2E9585A_p);
             gv_groundHeight[lv_p] = WorldHeight(c_heightMapGround, UnitGetPosition(gv_slideHeroes[lv_p]));
         }
-        if (gf_difficultyIsExtreme()) {
-            lv_gap = 28.0;
-            lv_speed = 5.0;
-        }
-        else {
-            lv_gap = 49.0;
-            lv_speed = 3.0;
-        }
+        // if (gf_difficultyIsExtreme()) {
+        //     lv_gap = 28.0;
+        //     lv_speed = 5.0;
+        // }
+        // else {
+        // }
+        lv_gap = 49.0;
+        lv_speed = 3.0;
         if (gv_iceWheelAngles[0] < 90.0) {
             gv_statusIntsForLevel[0] = 0;
         }

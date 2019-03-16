@@ -7479,6 +7479,7 @@
     </region>
     <region id="626">
         <name value="lvl0Section1"/>
+        <invisible/>
         <shape type="rect">
             <quad value="184.8537,9.7844,217.073,60.6435"/>
         </shape>
@@ -7486,7 +7487,7 @@
     <region id="627">
         <name value="lvl0Spawn"/>
         <shape type="rect">
-            <quad value="184.7475,10.8415,189.2507,16.1943"/>
+            <quad value="195.4392,54.6032,201.5634,57.3974"/>
         </shape>
     </region>
     <region id="628">
@@ -7784,6 +7785,7 @@
     </region>
     <region id="641">
         <name value="lvl0Reveal1"/>
+        <invisible/>
         <shape type="rect">
             <quad value="170.794,0.0283,223.0688,75.9538"/>
         </shape>

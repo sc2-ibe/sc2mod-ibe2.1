@@ -8617,7 +8617,7 @@
     <ObjectPoint Id="5896" Position="216.9045,75.1164,0" Scale="1,1,1" Type="Normal" Name="Point 2352" Color="0,0,0,0"/>
     <ObjectPoint Id="2549" Position="165.3281,156.051,0" Scale="1,1,1" Type="Normal" Name="Point 1221" Color="0,0,0,0"/>
     <ObjectPoint Id="6253" Position="195.1477,46.2927,0" Scale="1,1,1" Type="Normal" Name="lvl0IceTS01_62" Color="0,0,0,0"/>
-    <ObjectPoint Id="1680" Position="201.3991,57.1386,0" Scale="1,1,1" Type="Normal" Name="lvl0Bonus2" Color="0,0,0,0"/>
+    <ObjectPoint Id="1680" Position="186,14.5,0" Scale="1,1,1" Type="Normal" Name="lvl0Bonus2" Color="0,0,0,0"/>
     <ObjectPoint Id="4257" Position="25.8793,180.8876,0" Scale="1,1,1" Type="Normal" Name="lvl12P2_7" Color="0,0,0,0"/>
     <ObjectPoint Id="3676" Position="180.734,211.3095,0" Scale="1,1,1" Type="Normal" Name="lvl09Patrol05_11" Color="0,0,0,0"/>
     <ObjectPoint Id="5319" Position="180.5744,88.9277,0" Scale="1,1,1" Type="Normal" Name="Point 1875" Color="0,0,0,0"/>
