@@ -2,6 +2,8 @@ bool gt_initLevel20_Func(bool testConds, bool runActions) {
     bool lv_onORoff;
     int lv_numHostiles;
     bool lv_permaOn;
+    string utype;
+
     lv_onORoff = true;
     if (!runActions) {
         return true;
@@ -12,25 +14,6 @@ bool gt_initLevel20_Func(bool testConds, bool runActions) {
     gf_addFinishRegion(RegionFromId(420));
     gv_currentLevelFinishTrigger = gt_finishTriggerLVL20;
     gv_randomIntsForLevel[0] = RandomInt(0, 1);
-
-    // gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(405));
-    // gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(415));
-    // gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(414));
-    // gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(550));
-    // gf_NewTerrainDetectionRegionForLevel(1, RegionFromId(406));
-    // gf_NewTerrainDetectionRegionForLevel(1, RegionFromId(412));
-    // gf_NewTerrainDetectionRegionForLevel(2, RegionFromId(409));
-    // gf_NewTerrainDetectionRegionForLevel(2, RegionFromId(410));
-    // gf_NewTerrainDetectionRegionForLevel(0, RegionFromId(411));
-    gf_NewTerrainDetectionRegionForLevel(5, RegionFromId(408));
-    // gf_NewTerrainDetectionRegionForLevel(8, RegionFromId(416));
-
-    // gf_NewEmptyTriangleStripForLevel(0, RegionFromId(413));
-    // gf_AddPointNameRangeToTriangleStrip(gv_currentMaxTriangleStripIndex, "Point ", 1708, 1798);
-    // gf_NewEmptyTriangleStripForLevel(1, RegionFromId(407));
-    // gf_AddPointNameRangeToTriangleStrip(gv_currentMaxTriangleStripIndex, "lvl19NoTurnIce1_", 1, 13);
-    // gf_NewEmptyTriangleStripForLevel(0, RegionFromId(417));
-    // gf_AddPointNameRangeToTriangleStrip(gv_currentMaxTriangleStripIndex, "Point ", 1799, 1844);
 
     if (gv_numOfPlayers <= 3) {
         lv_permaOn = true;
@@ -93,14 +76,26 @@ bool gt_initLevel20_Func(bool testConds, bool runActions) {
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5334)), c_orderQueueReplace);
     gf_CreateColoredZealotAtPoint(1, PointFromId(5331));
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5332)), c_orderQueueReplace);
-    UnitCreate(1, "RedstoneLavaCritter", 0, 15, PointFromId(5321), 180.0);
-    ActorSend(libNtve_gf_MainActorofUnit(UnitLastCreated()), libNtve_gf_SetTintColor(Color(0.0, 65.1, 100.0), 2.0, 0.0));
-    UnitSetPropertyFixed(UnitLastCreated(), c_unitPropMovementSpeed, 4.0);
+
+    if (gf_difficultyIsExtreme() || true) {
+        UnitCreate(1, "RedstoneLavaCritter", 0, 15, PointFromId(5321), 180.0);
+        ActorSend(libNtve_gf_MainActorofUnit(UnitLastCreated()), libNtve_gf_SetTintColor(Color(0.0, 65.1, 100.0), 2.0, 0.0));
+        UnitSetPropertyFixed(UnitLastCreated(), c_unitPropMovementSpeed, 4.0);
+    }
+    else {
+        UnitCreate(1, "UrsadakFemaleExotic", 0, 15, PointFromId(5321), 180.0);
+    }
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(5322)), c_orderQueueReplace);
-    // UnitCreate(1, "RedstoneLavaCritter", 0, 15, PointFromId(5326), 180.0);
-    UnitCreate(1, "RedstoneLavaCritter", 0, 15, PointFromName("Point 1886"), 180.0);
-    ActorSend(libNtve_gf_MainActorofUnit(UnitLastCreated()), libNtve_gf_SetTintColor(Color(0.0, 65.1, 100.0), 2.0, 0.0));
-    UnitSetPropertyFixed(UnitLastCreated(), c_unitPropMovementSpeed, 4.0);
+
+    if (gf_difficultyIsExtreme() || true) {
+        // UnitCreate(1, "RedstoneLavaCritter", 0, 15, PointFromId(5326), 180.0);
+        UnitCreate(1, "RedstoneLavaCritter", 0, 15, PointFromName("Point 1886"), 180.0);
+        ActorSend(libNtve_gf_MainActorofUnit(UnitLastCreated()), libNtve_gf_SetTintColor(Color(0.0, 65.1, 100.0), 2.0, 0.0));
+        UnitSetPropertyFixed(UnitLastCreated(), c_unitPropMovementSpeed, 4.0);
+    }
+    else {
+        UnitCreate(1, "UrsadakFemaleExotic", 0, 15, PointFromName("Point 1886"), 180.0);
+    }
     // UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromId(5328)), c_orderQueueReplace);
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromName("Point 1879")), c_orderQueueAddToEnd);
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromName("Point 1880")), c_orderQueueAddToEnd);
@@ -108,6 +103,7 @@ bool gt_initLevel20_Func(bool testConds, bool runActions) {
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromName("Point 1882")), c_orderQueueAddToEnd);
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromName("Point 1883")), c_orderQueueAddToEnd);
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 0), PointFromName("Point 1884")), c_orderQueueAddToEnd);
+
     if (gf_difficultyIsExtreme()) {
         gf_CreatePatrolUnitWithRandomStartPoint("CarrionBug", PointFromId(5899), PointFromId(5898));
     }

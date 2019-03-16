@@ -2239,7 +2239,7 @@
         <Flag Index="ForcePlacement" Value="1"/>
         <Flag Index="NoDoodadFootprint" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="6106" Variation="7" Position="196.2204,72.955,6.8435" Rotation="0.0634" Scale="0.9931,0.9931,0.9931" Type="BelShirTree">
+    <ObjectDoodad Id="6106" Variation="7" Position="197.5,71,6.528" Rotation="0.0634" Scale="0.9931,0.9931,0.9931" Type="BelShirTree">
         <Flag Index="HeightAbsolute" Value="1"/>
         <Flag Index="ForcePlacement" Value="1"/>
         <Flag Index="NoDoodadFootprint" Value="1"/>
@@ -2264,7 +2264,7 @@
     <ObjectDoodad Id="5049" Variation="1" Position="190.5,235.5,7.9575" Rotation="2.583" Scale="1.1855,1.1855,1.1855" Type="AiurTree">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="6111" Variation="2" Position="204.5,78.5,7.0493" Rotation="5.444" Scale="0.9113,0.9113,0.9113" Type="BelShirTree">
+    <ObjectDoodad Id="6111" Variation="2" Position="205,76,6.8613" Rotation="5.444" Scale="0.9113,0.9113,0.9113" Type="BelShirTree">
         <Flag Index="HeightAbsolute" Value="1"/>
         <Flag Index="ForcePlacement" Value="1"/>
         <Flag Index="NoDoodadFootprint" Value="1"/>
@@ -2785,7 +2785,7 @@
         <Flag Index="ForcePlacement" Value="1"/>
         <Flag Index="NoDoodadFootprint" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="6107" Variation="7" Position="192.9375,71.7734,6.8532" Rotation="3.3281" Scale="1.1166,1.1166,1.1166" Type="BelShirTree">
+    <ObjectDoodad Id="6107" Variation="7" Position="195.5,66,6.0942" Rotation="3.3281" Scale="1.1166,1.1166,1.1166" Type="BelShirTree">
         <Flag Index="HeightAbsolute" Value="1"/>
         <Flag Index="ForcePlacement" Value="1"/>
         <Flag Index="NoDoodadFootprint" Value="1"/>
@@ -6225,7 +6225,7 @@
     <ObjectDoodad Id="1505" Variation="2" Position="121.675,49.9853,11.9836" Rotation="3.8137" Scale="0.8557,0.8557,0.8557" Type="CliffGlacierTall">
         <Flag Index="HeightAbsolute" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="6109" Variation="3" Position="202.1423,76.0747,6.8435" Rotation="1.6535" Scale="1.1801,1.1801,1.1801" Type="BelShirTree">
+    <ObjectDoodad Id="6109" Variation="3" Position="209.5,70,7.1127" Rotation="1.6535" Scale="1.1801,1.1801,1.1801" Type="BelShirTree">
         <Flag Index="HeightAbsolute" Value="1"/>
         <Flag Index="ForcePlacement" Value="1"/>
         <Flag Index="NoDoodadFootprint" Value="1"/>
@@ -6634,7 +6634,7 @@
         <Flag Index="ForcePlacement" Value="1"/>
         <Flag Index="NoDoodadFootprint" Value="1"/>
     </ObjectDoodad>
-    <ObjectDoodad Id="6108" Variation="3" Position="200.052,72.1152,6.8395" Rotation="0.0722" Scale="1.1435,1.1435,1.1435" Type="BelShirTree">
+    <ObjectDoodad Id="6108" Variation="3" Position="208.5,70,6.9338" Rotation="0.0722" Scale="1.1435,1.1435,1.1435" Type="BelShirTree">
         <Flag Index="HeightAbsolute" Value="1"/>
         <Flag Index="ForcePlacement" Value="1"/>
         <Flag Index="NoDoodadFootprint" Value="1"/>
