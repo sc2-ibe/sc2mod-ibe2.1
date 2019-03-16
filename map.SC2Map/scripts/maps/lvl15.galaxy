@@ -10,8 +10,7 @@ bool gt_initLevel15_Func(bool testConds, bool runActions) {
     gf_addFinishRegion(RegionFromId(313));
     gv_currentLevelFinishTrigger = gt_finishTriggerLVL15;
     gv_randomIntsForLevel[0] = RandomInt(0, 1);
-    gf_NewEmptyTriangleStripForLevel(0, RegionFromId(451));
-    gf_AddPointNameRangeToTriangleStrip(gv_currentMaxTriangleStripIndex, "Point ", 2023, 2074);
+    gf_NewTerrainDetectionRegionForLevel(6, RegionFromId(676));
     // if (gf_difficultyIsExtreme()) {
     //     gf_NewSlabSwitch(UnitFromId(4662), RegionFromId(328), false, gt_lvl15SlabDown01, gt_lvl15SlabUp01, false);
     // }

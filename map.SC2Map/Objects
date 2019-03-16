@@ -642,7 +642,7 @@
     <ObjectUnit Id="2415" Position="110.5,129.5,0" Rotation="4.119" Scale="1,1,1" UnitType="PathingBlocker1x1">
         <Flag Index="ForcePlacement" Value="1"/>
     </ObjectUnit>
-    <ObjectUnit Id="6519" Position="56.5,102.5,0" Rotation="0.0356" Scale="1,1,1" UnitType="BraxisAlphaDestructible1x1"/>
+    <ObjectUnit Id="6519" Position="56.5,115.5,0" Rotation="0.0354" Scale="1,1,1" Name="lvl15 secret debris" UnitType="BraxisAlphaDestructible1x1"/>
     <ObjectUnit Id="2180" Variation="5" Position="128.68,125.73,0" Rotation="1.5881" Scale="1,1,1" UnitType="PortalDestination">
         <Flag Index="ForcePlacement" Value="1"/>
     </ObjectUnit>
