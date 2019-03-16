@@ -16,10 +16,9 @@ bool gt_initLevel26_Func(bool testConds, bool runActions) {
     UnitCreate(1, "Lyote", 0, 15, PointFromId(5903), 270.0);
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5973)), c_orderQueueReplace);
     UnitCreate(1, "Lyote", 0, 15, PointFromId(5977), 270.0);
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5974)), c_orderQueueAddToEnd);
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5975)), c_orderQueueAddToEnd);
     UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5976)), c_orderQueueAddToEnd);
-    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5977)), c_orderQueueAddToEnd);
+    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5975)), c_orderQueueAddToEnd);
+    UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5974)), c_orderQueueAddToEnd);
     if (gf_difficultyIsExtreme()) {
         UnitCreate(1, "RedstoneLavaCritter", 0, 15, PointFromId(327), 180.0);
         UnitIssueOrder(UnitLastCreated(), OrderTargetingPoint(AbilityCommand("move", 1), PointFromId(5888)), c_orderQueueReplace);
