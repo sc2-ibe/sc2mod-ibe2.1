@@ -14,6 +14,7 @@
         <Collide index="Ground" value="0"/>
         <Collide index="ForceField" value="0"/>
         <Collide index="Locust" value="0"/>
+        <Collide index="Small" value="0"/>
         <Speed value="2.8007"/>
         <BehaviorArray index="0" removed="1"/>
     </CUnit>
@@ -1119,6 +1120,7 @@
         <Collide index="Ground" value="0"/>
         <Collide index="ForceField" value="0"/>
         <Collide index="Locust" value="0"/>
+        <Collide index="Small" value="0"/>
         <Speed value="3.5"/>
         <Radius value="0.6875"/>
         <SeparationRadius value="0.3125"/>
@@ -1151,6 +1153,7 @@
         <Collide index="Ground" value="0"/>
         <Collide index="ForceField" value="0"/>
         <Collide index="Locust" value="0"/>
+        <Collide index="Small" value="0"/>
         <Radius value="0.75"/>
         <MinimapRadius value="0.75"/>
         <BehaviorArray index="0" removed="1"/>
@@ -1163,6 +1166,7 @@
         <Collide index="Ground" value="0"/>
         <Collide index="ForceField" value="0"/>
         <Collide index="Locust" value="0"/>
+        <Collide index="Small" value="0"/>
         <Speed value="2"/>
         <Radius value="0.3125"/>
         <SeparationRadius value="0.3125"/>
@@ -1751,6 +1755,7 @@
         <Collide index="Ground" value="0"/>
         <Collide index="ForceField" value="0"/>
         <Collide index="Locust" value="0"/>
+        <Collide index="Small" value="0"/>
         <BehaviorArray index="0" removed="1"/>
     </CUnit>
     <CUnit id="KarakFemale2" parent="Critter">
@@ -1762,6 +1767,7 @@
         <Collide index="Ground" value="0"/>
         <Collide index="ForceField" value="0"/>
         <Collide index="Locust" value="0"/>
+        <Collide index="Small" value="0"/>
         <Speed value="2.8007"/>
         <Radius value="0.125"/>
         <BehaviorArray index="0" removed="1"/>
@@ -1772,6 +1778,7 @@
         <FlagArray index="Untargetable" value="1"/>
         <Collide index="ForceField" value="0"/>
         <Collide index="Locust" value="0"/>
+        <Collide index="Small" value="0"/>
         <Speed value="3.8007"/>
         <Radius value="0.5625"/>
         <BehaviorArray index="0" removed="1"/>
@@ -1783,6 +1790,7 @@
         <Collide index="Ground" value="0"/>
         <Collide index="ForceField" value="0"/>
         <Collide index="Locust" value="0"/>
+        <Collide index="Small" value="0"/>
         <MinimapRadius value="0.375"/>
         <BehaviorArray index="0" removed="1"/>
     </CUnit>
@@ -1864,6 +1872,7 @@
         <Collide index="TinyCritter" value="0"/>
         <Collide index="ForceField" value="0"/>
         <Collide index="Locust" value="0"/>
+        <Collide index="Small" value="0"/>
         <Speed value="3.5"/>
         <AbilArray index="1" Link="RedstoneLavaCritterBurrow"/>
         <AbilArray index="2" Link="move"/>
@@ -1880,6 +1889,7 @@
         <Collide index="Ground" value="0"/>
         <Collide index="ForceField" value="0"/>
         <Collide index="Locust" value="0"/>
+        <Collide index="Small" value="0"/>
         <Fidget>
             <ChanceArray index="Anim" value="0"/>
             <ChanceArray index="Idle" value="0"/>
@@ -1952,6 +1962,7 @@
         <Collide index="Ground" value="0"/>
         <Collide index="ForceField" value="0"/>
         <Collide index="Locust" value="0"/>
+        <Collide index="Small" value="0"/>
         <BehaviorArray index="0" removed="1"/>
     </CUnit>
     <CUnit id="UrsadakCalfSmall" parent="Critter">
@@ -1963,6 +1974,7 @@
         <Collide index="Ground" value="0"/>
         <Collide index="ForceField" value="0"/>
         <Collide index="Locust" value="0"/>
+        <Collide index="Small" value="0"/>
         <Speed value="2.5"/>
         <Radius value="0.4375"/>
         <SeparationRadius value="0.4375"/>
@@ -1980,6 +1992,7 @@
         <Collide index="Ground" value="0"/>
         <Collide index="ForceField" value="0"/>
         <Collide index="Locust" value="0"/>
+        <Collide index="Small" value="0"/>
         <Speed value="2.5"/>
         <Radius value="0.4375"/>
         <SeparationRadius value="0.4375"/>
@@ -1998,6 +2011,7 @@
         <Collide index="Ground" value="0"/>
         <Collide index="ForceField" value="0"/>
         <Collide index="Locust" value="0"/>
+        <Collide index="Small" value="0"/>
         <MinimapRadius value="0.8125"/>
         <BehaviorArray index="0" removed="1"/>
     </CUnit>
@@ -2010,6 +2024,7 @@
         <Collide index="Ground" value="0"/>
         <Collide index="ForceField" value="0"/>
         <Collide index="Locust" value="0"/>
+        <Collide index="Small" value="0"/>
         <MinimapRadius value="0.8125"/>
         <BehaviorArray index="0" removed="1"/>
     </CUnit>
@@ -2057,6 +2072,7 @@
         <Collide index="Ground" value="0"/>
         <Collide index="ForceField" value="0"/>
         <Collide index="Locust" value="0"/>
+        <Collide index="Small" value="0"/>
         <Mover value="Fly"/>
         <Speed value="2.5"/>
         <Radius value="0.5"/>
