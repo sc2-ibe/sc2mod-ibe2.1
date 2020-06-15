@@ -9923,7 +9923,7 @@ bool gt_initFinalLevel0_Func(bool testConds, bool runActions) {
     gv_currentLevelRegion = RegionFromId(626);
     gv_currentSpawnRegion = RegionFromId(627);
     gv_currentMinimapRegion = null;
-    gv_currentLevel_ignoreTerrainHeight = true;
+    // gv_currentLevel_ignoreTerrainHeight = true;
     VisEnable(c_visTypeMask, true);
     VisEnable(c_visTypeFog, true);
     autoD4A31BFD_g = PlayerGroupActive();

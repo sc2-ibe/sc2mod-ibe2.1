@@ -7759,7 +7759,7 @@
     <region id="637">
         <name value="lvl0SlabSwitch1"/>
         <shape type="diamond">
-            <center value="216.5024,57.534"/>
+            <center value="213.302,69.539"/>
             <width value="1.5996"/>
             <height value="1.955"/>
         </shape>
@@ -7767,13 +7767,13 @@
     <region id="638">
         <name value="lvl0Cata01"/>
         <shape type="rect">
-            <quad value="203.9387,55.9426,205.07,58.0573"/>
+            <quad value="201.4807,70.4128,202.612,72.5275"/>
         </shape>
     </region>
     <region id="639">
         <name value="lvl0Cata02"/>
         <shape type="rect">
-            <quad value="209.9096,46.9472,211.041,49.103"/>
+            <quad value="203.8474,70.0876,204.9787,72.2434"/>
         </shape>
     </region>
     <region id="640">
@@ -8076,9 +8076,6 @@
         <shape type="circle">
             <center value="219.699,49.0104"/>
             <radius value="8.7031"/>
-        </shape>
-        <shape type="rect">
-            <quad value="210.074,46.9602,212.2844,49.1091"/>
         </shape>
         <shape type="circle">
             <center value="219.7817,48.4631"/>
