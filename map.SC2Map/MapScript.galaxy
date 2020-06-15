@@ -2,7 +2,6 @@ include "TriggerLibs/NativeLib"
 include "Lib197EC33E"
 include "TriggerLibs/SwarmCampaignLib"
 include "TriggerLibs/SwarmCampaignDataHelperLib"
-include "lib/repexport"
 include "scripts/globals"
 include "TextureMap"
 
@@ -836,14 +835,12 @@ trigger gt_OrderIssuedOntoLavaPlatform;
 // 
 
 include "Libsfcm"
+include "Libsfgs"
 
 include "scripts/header"
 include "scripts/common"
 include "scripts/level"
-include "scripts/hero"
 include "scripts/abil"
-include "scripts/game_result"
-include "scripts/game_state"
 
 // 
 
@@ -3934,7 +3931,7 @@ void gf_checkSwitchesAndPortals() {
                     gf_AdjustUnitHeightOnOrOffSlabSwitch(gv_slideHeroes[lv_n], gv_slabSwitches[lv_s].lv_unit, true);
                     lv_onHowManySwitches = lv_onHowManySwitches + 1;
 
-                    gs_player_button(lv_n, gv_slabSwitches[lv_s].lv_switchRegion);
+                    sf_gs_player_button(gv_slideHeroes[lv_n], gv_slabSwitches[lv_s].lv_switchRegion);
                 }
                 else {
                 }
@@ -3947,7 +3944,7 @@ void gf_checkSwitchesAndPortals() {
                     if (libNtve_gf_UnitInRegion(gv_slideHeroes[lv_n], gv_stoneInlaySwitches[lv_s].lv_innerRegion) == true) {
                         lv_numOfBanesOnInlaySwitch[lv_s] = lv_numOfBanesOnInlaySwitch[lv_s] + 1;
                         lv_onHowManySwitches = lv_onHowManySwitches + 1;
-                        gs_player_button(lv_n, gv_stoneInlaySwitches[lv_s].lv_innerRegion);
+                        sf_gs_player_button(gv_slideHeroes[lv_n], gv_stoneInlaySwitches[lv_s].lv_innerRegion);
                     }
                     else {
                         if (libNtve_gf_UnitInRegion(gv_slideHeroes[lv_n], gv_stoneInlaySwitches[lv_s].lv_outerRegion) == true) {
@@ -3975,7 +3972,7 @@ void gf_checkSwitchesAndPortals() {
                         lv_numOfBanesOnLightSwitch[lv_s] = lv_numOfBanesOnLightSwitch[lv_s] + 1;
                         lv_onHowManySwitches = lv_onHowManySwitches + 1;
 
-                        gs_player_button(lv_n, gv_lightSwitches[lv_s].lv_switchInnerRegion);
+                        sf_gs_player_button(gv_slideHeroes[lv_n], gv_lightSwitches[lv_s].lv_switchInnerRegion);
                     }
                     else {
                     }
@@ -4798,7 +4795,7 @@ void gf_pickupChrono(int lp_player, unit lp_chronoLevelup) {
         UnitSetPropertyFixed(gv_slideHeroes[lv_n], c_unitPropLevel, UnitGetPropertyFixed(gv_slideHeroes[lv_n], c_unitPropLevel, c_unitPropCurrent) + 1.0);
         gv_playerStatsPersistent[lv_n].lv_bonus_levelups = (gv_playerStatsPersistent[lv_n].lv_bonus_levelups) + 1;
         gv_TeamVictoryStatsCurrent.lv_bonus_levelups = (gv_TeamVictoryStatsCurrent.lv_bonus_levelups) + 1;
-        gs_player_powerup(lp_player);
+        sf_gs_hero_powerup(gv_slideHeroes[lp_player]);
         PlayerCreateEffectUnit(0, "Feedback", gv_slideHeroes[lv_n]);
         UnitRemove(lp_chronoLevelup);
     }
@@ -7108,14 +7105,12 @@ void gf_PlayerRevivePlayer(int lp_revivingPlayer, int lp_playerToRevive, bool lp
         }
 
         if (lp_allowART && gv_advancedRevivingOn[lv_n]) {
-            gs_player_revive(lv_m, lv_n, IBE_STAT_PROFILE_ABIL_ART_REVIVE);
+            sf_gs_hero_abil_use(gv_slideHeroes[lp_revivingPlayer], libsfgs_ge_sfGameresHeroAbility_ARTRevive);
         }
         else if (lp_essence) {
-            gs_player_revive(lv_m, lv_n, IBE_STAT_PROFILE_ABIL_THROW_ESSENCE_REVIVE);
+            sf_gs_hero_abil_use(gv_slideHeroes[lp_revivingPlayer], libsfgs_ge_sfGameresHeroAbility_ThrowEssenceRevive);
         }
-        else {
-            gs_player_revive(lv_m, lv_n, -1);
-        }
+        sf_gs_hero_revive(gv_slideHeroes[lp_revivingPlayer], gv_slideHeroes[lp_playerToRevive]);
         
         TriggerExecute(gt_updateScoresInUI, true, false);
         lv_random = RandomInt(0, 2);
@@ -7953,8 +7948,55 @@ bool gt_initOnlyOnce_Func(bool testConds, bool runActions) {
     gf_setTriggersOnOrOffLevel15(false);
     TimerStart(gv_entireGameTimer, 524287.0, false, c_timeReal);
     TimerStart(gv_timer_gt, c_timerDurationInfinite, false, c_timeGame);
-    gs_init();
+    
+    sf_gs_init();
+    // abilities
+    TriggerCreate("gs_on_abil_use");
+    TriggerAddEventUnitAbility(TriggerFind("gs_on_abil_use"), null, AbilityCommand("PowerBoost", 0), c_unitAbilStageComplete, true);
+    TriggerAddEventUnitAbility(TriggerFind("gs_on_abil_use"), null, AbilityCommand("Propel", 0), c_unitAbilStageComplete, true);
+    TriggerAddEventUnitAbility(TriggerFind("gs_on_abil_use"), null, AbilityCommand("ThrowEssence", 0), c_unitAbilStageComplete, true);
+    TriggerAddEventUnitAbility(TriggerFind("gs_on_abil_use"), null, AbilityCommand("ART", 0), c_unitAbilStageComplete, true);
+    TriggerAddEventUnitAbility(TriggerFind("gs_on_abil_use"), null, AbilityCommand("Shade", 0), c_unitAbilStageComplete, true);
+    TriggerAddEventUnitAbility(TriggerFind("gs_on_abil_use"), null, AbilityCommand("ShadeUse", 0), c_unitAbilStageComplete, true);
+    
     TriggerExecute(gt_initGame, true, false);
+    return true;
+}
+
+bool gs_on_abil_use(bool test_conds, bool run_actions)
+{
+    int player;
+    string abil_name;
+    int abil_id = -1;
+
+    player = UnitGetOwner(EventUnit());
+    abil_name = AbilityCommandGetAbility(EventUnitAbility());
+
+    if (abil_name == "PowerBoost") {
+        abil_id = libsfgs_ge_sfGameresHeroAbility_LandBoost;
+    }
+    else if (abil_name == "Propel") {
+        abil_id = libsfgs_ge_sfGameresHeroAbility_IceBoostCreep;
+    }
+    else if (abil_name == "ThrowEssence") {
+        abil_id = libsfgs_ge_sfGameresHeroAbility_ThrowEssence;
+    }
+    else if (abil_name == "ART") {
+        abil_id = libsfgs_ge_sfGameresHeroAbility_ART;
+    }
+    else if (abil_name == "Shade") {
+        abil_id = libsfgs_ge_sfGameresHeroAbility_ShadeCreate;
+    }
+    else if (abil_name == "ShadeUse") {
+        abil_id = libsfgs_ge_sfGameresHeroAbility_ShadeUse;
+    }
+
+    if (abil_id == -1) {
+        return false;
+    }
+
+    sf_gs_hero_abil_use(gv_slideHeroes[player], abil_id);
+
     return true;
 }
 
@@ -7977,7 +8019,7 @@ bool gt_initGame_Func(bool testConds, bool runActions) {
         return true;
     }
 
-    gs_reset();
+    sf_gs_reset();
     
     DialogDestroyAll();
     gf_fadeScreenIn_Out(false, 0.0, false);
@@ -8084,7 +8126,7 @@ bool gt_initGame_Func(bool testConds, bool runActions) {
     TriggerEnable(gt_showPlayerNameWhenReviveCircleClicked, true);
     TriggerEnable(gt_gameLoop, true);
 
-    gs_start();
+    sf_gs_start(1, gv_ibe21ver, gv_selectedDifficulty, gv_selectedSpeed + 1, gv_currentGamePlayerGroup);
     
     TimerStart(gv_currentGameTimer, 524287.0, false, c_timeReal);
     if (gv_debugLevel >= 0) {
@@ -8117,6 +8159,7 @@ bool gt_initSlideHeroes_Func(bool testConds, bool runActions) {
     gv_transitionPhase = true;
     auto80BBDF49_g = gv_currentGamePlayerGroup;
     auto80BBDF49_p = 1;
+    UnitGroupClear(gv_allSlideHeroes);
     for (; auto80BBDF49_p <= PlayerGroupCount(auto80BBDF49_g); auto80BBDF49_p += BoolToInt(lv_n == PlayerGroupPlayer(auto80BBDF49_g, auto80BBDF49_p))) {
         lv_n = PlayerGroupPlayer(auto80BBDF49_g, auto80BBDF49_p);
         libNtve_gf_CreateUnitsWithDefaultFacing(1, "IceBaneling", c_unitCreateIgnorePlacement, lv_n, RegionRandomPoint(RegionFromId(2)));
@@ -9376,7 +9419,7 @@ bool gt_gameOverCheck_Func(bool testConds, bool runActions) {
         }
         if (lv_gameOver == true) {
             gf_endGameSaveTeam(gv_numOfLevelsFinished, 0);
-            gs_fail();
+            sf_gs_fail(gv_allSlideHeroes);
             autoF1C16EA7_g = PlayerGroupActive();
             autoF1C16EA7_p = 1;
             for (; autoF1C16EA7_p <= PlayerGroupCount(autoF1C16EA7_g); autoF1C16EA7_p += BoolToInt(lv_n == PlayerGroupPlayer(autoF1C16EA7_g, autoF1C16EA7_p))) {
@@ -9722,7 +9765,7 @@ bool gt_startCurrentLevel_Func(bool testConds, bool runActions) {
     gv_numOfLevelsStarted_TOTAL += 1;
     Wait(0.5, c_timeGame);
     gv_transitionPhase = false;
-    gs_chal_start(gv_currentLevel);
+    sf_gs_chal_start(gv_currentLevel);
     Wait(0.5, c_timeGame);
     if (
         ((gv_numOfLevelsFinished == 10) || (gv_numOfLevelsFinished == 20)) || (
@@ -9760,6 +9803,7 @@ bool gt_finishLevel_Func(bool testConds, bool runActions) {
     int lv_n;
     int lv_rand;
     playergroup pg_completed = PlayerGroupEmpty();
+    unitgroup ug_completed = UnitGroupEmpty();
     text msg;
     int pl_ctrl;
     
@@ -9811,8 +9855,9 @@ bool gt_finishLevel_Func(bool testConds, bool runActions) {
             else {
             }
             PlayerGroupAdd(pg_completed, gv_finishingPlayers[lv_n]);
+            UnitGroupAdd(ug_completed, gv_slideHeroes[gv_finishingPlayers[lv_n]]);
 
-            pl_ctrl = get_player_inctrl(gv_finishingPlayers[lv_n]);
+            pl_ctrl = sf_player_get_ctrl(gv_slideHeroes[gv_finishingPlayers[lv_n]]);
             msg = StringToText("Challenge " + IntToString(gv_numOfLevelsFinished) + " completed by ") + player_name_colored(gv_finishingPlayers[lv_n]);
             if (pl_ctrl != gv_finishingPlayers[lv_n]) {
                 msg += StringToText(" [ ") + player_name_colored(pl_ctrl) + StringToText(" ]");
@@ -9826,7 +9871,7 @@ bool gt_finishLevel_Func(bool testConds, bool runActions) {
         else {
         }
     }
-    gs_chal_finish(gv_currentLevel, pg_completed);
+    sf_gs_chal_finish(gv_currentLevel, ug_completed);
     
     auto9CE6526E_g = PlayerGroupActive();
     auto9CE6526E_p = 1;
@@ -10814,15 +10859,16 @@ bool gt_Victory_Func(bool testConds, bool runActions) {
     gv_numOfLevelsFinished = gv_numOfLevelsFinished + 1;
     gv_numOfLevelsFinished_TOTAL = gv_numOfLevelsFinished_TOTAL + 1;
 
-    gs_chal_finish(gv_currentLevel, null);
-    gs_victory();
-
     autoCE71E819_g = PlayerGroupActive();
     autoCE71E819_p = 1;
     for (; autoCE71E819_p <= PlayerGroupCount(autoCE71E819_g); autoCE71E819_p += BoolToInt(lv_n == PlayerGroupPlayer(autoCE71E819_g, autoCE71E819_p))) {
         lv_n = PlayerGroupPlayer(autoCE71E819_g, autoCE71E819_p);
         gv_playerStatsPersistent[lv_n].lv_levels_completed__team = (gv_playerStatsPersistent[lv_n].lv_levels_completed__team) + 1;
     }
+
+    sf_gs_chal_finish(gv_currentLevel, gv_allSlideHeroes);
+    sf_gs_victory(gv_allSlideHeroes, TimerGetElapsed(gv_currentGameTimer));
+    
     gf_endGameSaveTeam(28, lv_escapeTime);
     gf_convertIntegerToUnits(lv_escapeTime, 3, "ShapeTorus4", "ShapeTorus2", "ShapeTorus22", "ShapeTorus222");
     gf_convertIntegerToUnits(lv_escapeTime, 2, "ShapeTorus3", "ShapeTorus2", "ShapeTorus22", "ShapeTorus222");
@@ -16066,7 +16112,7 @@ bool gt_onDeath_Func(bool testConds, bool runActions) {
                 }
             }
         }
-        gs_player_death(lv_n);
+        sf_gs_hero_death(gv_slideHeroes[lv_n]);
         gv_playerStats[lv_n][0] = gv_playerStats[lv_n][0] + 1;
         if (PlayerGroupHasPlayer(gv_playersThatHaveLeft, lv_n) == false) {
             gv_playerStatsPersistent[lv_n].lv_deaths = (gv_playerStatsPersistent[lv_n].lv_deaths) + 1;
@@ -16109,7 +16155,10 @@ bool gt_OrderIssued_Func(bool testConds, bool runActions) {
         TriggerExecute(gt_onlySelect1Bane, true, true);
     }
     else {
-        hero_handle_order(EventUnit(), EventUnitOrder());
+        if (OrderGetFlag(EventUnitOrder(), c_cmdUser)) {
+            sf_afk_action_performed(OrderGetPlayer(EventUnitOrder()), true);
+        }
+        sf_player_register_order(EventUnit(), EventUnitOrder());
 
         if (gv_inFlight[lv_n] == true) {
             UnitSetFacing(gv_slideHeroes[lv_n], gv_facingChangeInJump[lv_n], 0.3);
@@ -17019,6 +17068,7 @@ void InitMap() {
     lxe1RKf();
     initTextureMap();
     libsfcm_InitLib();
+    libsfgs_InitLib();
     lv_init();
     ab_init();
 
