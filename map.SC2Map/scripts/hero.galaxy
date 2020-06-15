@@ -44,6 +44,6 @@ void hero_handle_order(unit munit, order mord)
             }
         }
 
-        player_action_performed(OrderGetPlayer(mord), true);
+        sf_afk_action_performed(OrderGetPlayer(mord), true);
     }
 }

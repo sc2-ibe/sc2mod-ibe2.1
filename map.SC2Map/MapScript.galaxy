@@ -835,10 +835,11 @@ trigger gt_OrderIssuedOntoLavaPlatform;
 
 // 
 
+include "Libsfcm"
+
 include "scripts/header"
 include "scripts/common"
 include "scripts/level"
-include "scripts/player"
 include "scripts/hero"
 include "scripts/abil"
 include "scripts/game_result"
@@ -8162,7 +8163,7 @@ void gt_initSlideHeroes_Init() {
 }
 
 bool gt_showPlayerNameWhenReviveCircleClicked_Func(bool testConds, bool runActions) {
-    player_action_performed(EventPlayer(), false);
+    sf_afk_action_performed(EventPlayer(), false);
 
     if (testConds) {
         if (!(UnitGetOwner(EventUnit()) != 0)) {
@@ -8261,7 +8262,7 @@ bool gt_updateTimerLoop_Func(bool testConds, bool runActions) {
     }
     while (true) {
         libNtve_gf_SetDialogItemText(gv_customUI.lv_gameTimer, TextTimeFormat(StringToText("<hour2/>:<min2/>:<sec2/>"), FixedToInt(TimerGetElapsed(gv_currentGameTimer))), PlayerGroupAll());
-        player_check_inactive();
+        sf_afk_check_inactive();
         Wait(1.0, c_timeReal);
     }
     return true;
@@ -8285,7 +8286,7 @@ bool gt_menuButtons_Func(bool testConds, bool runActions) {
         return true;
     }
 
-    player_action_performed(EventPlayer(), false);
+    sf_afk_action_performed(EventPlayer(), false);
     
     if (EventDialogControl() == gv_menuButton) {
         gf_ToggleCommandsDialog(EventPlayer());
@@ -17017,6 +17018,7 @@ void InitMap() {
     TITYwiN();
     lxe1RKf();
     initTextureMap();
+    libsfcm_InitLib();
     lv_init();
     ab_init();
 
