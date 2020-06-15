@@ -16104,7 +16104,7 @@ bool gt_OrderIssued_Func(bool testConds, bool runActions) {
         return true;
     }
     lv_n = UnitGetOwner(EventUnit());
-    if (UnitGroupCount(UnitGroupSelected(EventPlayer()), c_unitCountAlive) > 1) {
+    if (false && UnitGroupCount(UnitGroupSelected(EventPlayer()), c_unitCountAlive) > 1) {
         TriggerExecute(gt_onlySelect1Bane, true, true);
     }
     else {
