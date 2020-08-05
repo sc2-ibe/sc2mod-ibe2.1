@@ -8192,6 +8192,9 @@ bool gt_initSlideHeroes_Func(bool testConds, bool runActions) {
         UnitSetState(UnitLastCreated(), c_unitStateRadarable, false);
         gv_slideFacings[lv_n] = UnitLastCreated();
     }
+    for (lv_n = 1; lv_n <= PlayerGroupCount(PlayerGroupActive()); lv_n += 1) {
+        UnitControlGroupAddUnits(lv_n, 4, gv_allSlideHeroes);
+    }
     if (gv_DEBUG_ON == true) {
         TriggerExecute(gt_debug, true, false);
     }
