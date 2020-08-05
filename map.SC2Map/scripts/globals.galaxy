@@ -234,6 +234,7 @@ struct gs_TriangleStrip {
     region lv_requiredRegion;
 };
 
+
 int gv_debugLevel;
 timer gv_entireGameTimer;
 timer gv_timer_gt;

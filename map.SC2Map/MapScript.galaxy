@@ -3,6 +3,7 @@ include "Lib197EC33E"
 include "TriggerLibs/SwarmCampaignLib"
 include "TriggerLibs/SwarmCampaignDataHelperLib"
 include "scripts/globals"
+include "scripts/common/controlGroup"
 include "TextureMap"
 
 static int mapTextXY(int x, int y) {
@@ -21,6 +22,7 @@ void DbgAtUnit(unit cUnit, string txt) {
     TextTagSetFontSize(TextTagLastCreated(), 24);
     TextTagAttachToUnit(TextTagLastCreated(), cUnit, 1.5);
 }
+
 
 void DbgText(text msg) {
     TriggerDebugOutput(1, msg, false);
@@ -8018,7 +8020,7 @@ bool gt_initGame_Func(bool testConds, bool runActions) {
     if (!runActions) {
         return true;
     }
-
+    
     sf_gs_reset();
     
     DialogDestroyAll();
@@ -8152,6 +8154,7 @@ bool gt_initSlideHeroes_Func(bool testConds, bool runActions) {
     int auto80BBDF49_p;
     int lv_m;
     int lv_n;
+
     lv_n = 1;
     if (!runActions) {
         return true;
@@ -8179,10 +8182,6 @@ bool gt_initSlideHeroes_Func(bool testConds, bool runActions) {
             UnitAbilityShow(UnitLastCreated(), "PowerBoost", true);
         }
         UnitAbilityShow(UnitLastCreated(), "ShadeUse", false);
-
-        UnitControlGroupAddUnits(lv_n, 1, UnitLastCreatedGroup());
-        UnitControlGroupAddUnits(lv_n, 2, UnitLastCreatedGroup());
-        UnitControlGroupAddUnits(lv_n, 3, UnitLastCreatedGroup());
         gv_slideHeroes[lv_n] = UnitLastCreated();
         UnitGroupAdd(gv_allSlideHeroes, gv_slideHeroes[lv_n]);
         UnitAbilityShow(gv_slideHeroes[lv_n], "Switch", false);
@@ -8191,12 +8190,13 @@ bool gt_initSlideHeroes_Func(bool testConds, bool runActions) {
         UnitSetState(UnitLastCreated(), c_unitStateSelectable, false);
         UnitSetState(UnitLastCreated(), c_unitStateRadarable, false);
         gv_slideFacings[lv_n] = UnitLastCreated();
-    }
+    }       
+    restoreControlGroups(gv_allSlideHeroes);
     if (gv_DEBUG_ON == true) {
         TriggerExecute(gt_debug, true, false);
     }
     else {
-    }
+    } 
     return true;
 }
 
@@ -9195,7 +9195,6 @@ bool gt_restartGame_Func(bool testConds, bool runActions) {
         gv_reviveCircles[lv_n] = null;
     }
     gf_RemoveAllTempUnitsInEntireMap();
-    gv_allSlideHeroes = null;
     gv_numOfLevelsFinished = 0;
     IntLoopBegin(1, 8);
     for (; !(IntLoopDone()); IntLoopStep()) {
@@ -9372,6 +9371,8 @@ bool gt_gameOverCheck_Func(bool testConds, bool runActions) {
     int auto4E8A79AF_p;
     int lv_n;
     bool lv_gameOver;
+    int playerId;
+    int secondPlayerId;
     lv_gameOver = true;
     if (testConds) {
         if (!(UnitGetOwner(EventUnit()) != 0)) {
@@ -9469,6 +9470,7 @@ bool gt_gameOverCheck_Func(bool testConds, bool runActions) {
             // gv_gameOverButtons.lv_Retire = DialogControlLastCreated();
             DialogSetVisible(DialogLastCreated(), PlayerGroupAll(), true);
             TriggerEnable(gt_retireOrTryAgainButtons, true);
+            storeControlGroups();
         }
         else {
             TriggerEnable(gt_gameOverCheck, true);
