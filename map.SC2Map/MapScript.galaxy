@@ -8018,7 +8018,7 @@ bool gt_initGame_Func(bool testConds, bool runActions) {
     if (!runActions) {
         return true;
     }
-
+    
     sf_gs_reset();
     
     DialogDestroyAll();
@@ -8152,6 +8152,13 @@ bool gt_initSlideHeroes_Func(bool testConds, bool runActions) {
     int auto80BBDF49_p;
     int lv_m;
     int lv_n;
+    int pplGroup;
+    int currentGroup;
+    int currentPpl;
+    int maxGroups;
+    unitgroup grp;
+    unit theUnit;
+    maxGroups = 10;
     lv_n = 1;
     if (!runActions) {
         return true;
@@ -8180,9 +8187,9 @@ bool gt_initSlideHeroes_Func(bool testConds, bool runActions) {
         }
         UnitAbilityShow(UnitLastCreated(), "ShadeUse", false);
 
-        UnitControlGroupAddUnits(lv_n, 1, UnitLastCreatedGroup());
-        UnitControlGroupAddUnits(lv_n, 2, UnitLastCreatedGroup());
-        UnitControlGroupAddUnits(lv_n, 3, UnitLastCreatedGroup());
+       // UnitControlGroupAddUnits(lv_n, 1, UnitLastCreatedGroup());
+       // UnitControlGroupAddUnits(lv_n, 2, UnitLastCreatedGroup());
+       // UnitControlGroupAddUnits(lv_n, 3, UnitLastCreatedGroup());
         gv_slideHeroes[lv_n] = UnitLastCreated();
         UnitGroupAdd(gv_allSlideHeroes, gv_slideHeroes[lv_n]);
         UnitAbilityShow(gv_slideHeroes[lv_n], "Switch", false);
@@ -8192,9 +8199,19 @@ bool gt_initSlideHeroes_Func(bool testConds, bool runActions) {
         UnitSetState(UnitLastCreated(), c_unitStateRadarable, false);
         gv_slideFacings[lv_n] = UnitLastCreated();
     }
-    for (lv_n = 1; lv_n <= PlayerGroupCount(PlayerGroupActive()); lv_n += 1) {
-        UnitControlGroupAddUnits(lv_n, 4, gv_allSlideHeroes);
-    }
+     for (pplGroup = 1; pplGroup <= PlayerGroupCount(PlayerGroupActive()); pplGroup += 1) {
+         for (currentGroup = 1; currentGroup < maxGroups; currentGroup += 1) {
+           for (currentPpl = 1; currentPpl < 10; currentPpl += 1) {
+               //print_i(pplGroup);
+               //print_i(currentGroup);
+               //print_i(currentPpl);
+               Dbg(IntToString(gv_controlGroups[pplGroup].group[currentGroup].players[currentPpl]));
+                 theUnit = gv_slideHeroes[gv_controlGroups[pplGroup].group[currentGroup].players[currentPpl]];
+             UnitControlGroupAddUnit(pplGroup,currentGroup,theUnit);
+            } 
+         }
+     }
+
     if (gv_DEBUG_ON == true) {
         TriggerExecute(gt_debug, true, false);
     }
@@ -9375,6 +9392,14 @@ bool gt_gameOverCheck_Func(bool testConds, bool runActions) {
     int auto4E8A79AF_p;
     int lv_n;
     bool lv_gameOver;
+    int playerId;
+    int secondPlayerId;
+    int pplGroup;
+    int currentGroup;
+    int maxGroups;
+    int currentppl;
+    unitgroup grp;
+    maxGroups = 10;
     lv_gameOver = true;
     if (testConds) {
         if (!(UnitGetOwner(EventUnit()) != 0)) {
@@ -9472,6 +9497,16 @@ bool gt_gameOverCheck_Func(bool testConds, bool runActions) {
             // gv_gameOverButtons.lv_Retire = DialogControlLastCreated();
             DialogSetVisible(DialogLastCreated(), PlayerGroupAll(), true);
             TriggerEnable(gt_retireOrTryAgainButtons, true);
+            for (pplGroup = 1; pplGroup <= PlayerGroupCount(gv_currentGamePlayerGroup); pplGroup += 1) {
+                for (currentGroup = 1; currentGroup < 10; currentGroup += 1) {
+                    gv_controlGroups[pplGroup].player=pplGroup;
+                    gv_controlGroups[pplGroup].group[currentGroup].controlGroup=currentGroup;
+                    grp = UnitControlGroup(pplGroup,currentGroup);
+                    for (currentppl = 1; currentppl <= UnitGroupCount(UnitControlGroup(pplGroup,currentGroup), c_unitCountAll); currentppl += 1) {
+                        gv_controlGroups[pplGroup].group[currentGroup].players[currentppl]=UnitGetOwner(UnitGroupUnit(grp,currentppl));
+                    }
+                }
+            }
         }
         else {
             TriggerEnable(gt_gameOverCheck, true);
