@@ -21,6 +21,42 @@ void DbgAtUnit(unit cUnit, string txt) {
     TextTagSetFontSize(TextTagLastCreated(), 24);
     TextTagAttachToUnit(TextTagLastCreated(), cUnit, 1.5);
 }
+void storeControlGroups(){
+    int pplGroup;
+    int currentGroup;
+    int maxGroups;
+    int currentppl;
+    unitgroup grp;
+    maxGroups = 10;
+    for (pplGroup = 1; pplGroup <= PlayerGroupCount(gv_currentGamePlayerGroup); pplGroup += 1) {
+        for (currentGroup = 0; currentGroup < maxGroups; currentGroup += 1) {
+            gv_controlGroups[pplGroup].player=pplGroup;
+            gv_controlGroups[pplGroup].group[currentGroup].controlGroup=currentGroup;
+            grp = UnitControlGroup(pplGroup,currentGroup);
+            for (currentppl = 1; currentppl <= UnitGroupCount(UnitControlGroup(pplGroup,currentGroup), c_unitCountAll); currentppl += 1) {
+                gv_controlGroups[pplGroup].group[currentGroup].players[currentppl]=UnitGetOwner(UnitGroupUnit(grp,currentppl));
+            }
+        }
+    }
+}
+
+void restoreControlGroups(){
+    int pplGroup;
+    int currentGroup;
+    int currentPpl;
+    int maxGroups;
+    unitgroup grp;
+    unit theUnit;
+    maxGroups = 10;
+    for (pplGroup = 1; pplGroup <= PlayerGroupCount(gv_currentGamePlayerGroup); pplGroup += 1) {
+        for (currentGroup = 0; currentGroup < maxGroups; currentGroup += 1) {
+            for (currentPpl = 1; currentPpl < maxGroups; currentPpl += 1) {
+                theUnit = gv_slideHeroes[gv_controlGroups[pplGroup].group[currentGroup].players[currentPpl]];
+                UnitControlGroupAddUnit(pplGroup,currentGroup,theUnit);
+            }
+        }
+    }
+}
 
 void DbgText(text msg) {
     TriggerDebugOutput(1, msg, false);
@@ -8152,13 +8188,7 @@ bool gt_initSlideHeroes_Func(bool testConds, bool runActions) {
     int auto80BBDF49_p;
     int lv_m;
     int lv_n;
-    int pplGroup;
-    int currentGroup;
-    int currentPpl;
-    int maxGroups;
-    unitgroup grp;
-    unit theUnit;
-    maxGroups = 10;
+
     lv_n = 1;
     if (!runActions) {
         return true;
@@ -8199,24 +8229,13 @@ bool gt_initSlideHeroes_Func(bool testConds, bool runActions) {
         UnitSetState(UnitLastCreated(), c_unitStateRadarable, false);
         gv_slideFacings[lv_n] = UnitLastCreated();
     }
-     for (pplGroup = 1; pplGroup <= PlayerGroupCount(PlayerGroupActive()); pplGroup += 1) {
-         for (currentGroup = 1; currentGroup < maxGroups; currentGroup += 1) {
-           for (currentPpl = 1; currentPpl < 10; currentPpl += 1) {
-               //print_i(pplGroup);
-               //print_i(currentGroup);
-               //print_i(currentPpl);
-               Dbg(IntToString(gv_controlGroups[pplGroup].group[currentGroup].players[currentPpl]));
-                 theUnit = gv_slideHeroes[gv_controlGroups[pplGroup].group[currentGroup].players[currentPpl]];
-             UnitControlGroupAddUnit(pplGroup,currentGroup,theUnit);
-            } 
-         }
-     }
+    restoreControlGroups();
 
     if (gv_DEBUG_ON == true) {
         TriggerExecute(gt_debug, true, false);
     }
     else {
-    }
+    } 
     return true;
 }
 
@@ -9394,12 +9413,6 @@ bool gt_gameOverCheck_Func(bool testConds, bool runActions) {
     bool lv_gameOver;
     int playerId;
     int secondPlayerId;
-    int pplGroup;
-    int currentGroup;
-    int maxGroups;
-    int currentppl;
-    unitgroup grp;
-    maxGroups = 10;
     lv_gameOver = true;
     if (testConds) {
         if (!(UnitGetOwner(EventUnit()) != 0)) {
@@ -9497,16 +9510,7 @@ bool gt_gameOverCheck_Func(bool testConds, bool runActions) {
             // gv_gameOverButtons.lv_Retire = DialogControlLastCreated();
             DialogSetVisible(DialogLastCreated(), PlayerGroupAll(), true);
             TriggerEnable(gt_retireOrTryAgainButtons, true);
-            for (pplGroup = 1; pplGroup <= PlayerGroupCount(gv_currentGamePlayerGroup); pplGroup += 1) {
-                for (currentGroup = 1; currentGroup < 10; currentGroup += 1) {
-                    gv_controlGroups[pplGroup].player=pplGroup;
-                    gv_controlGroups[pplGroup].group[currentGroup].controlGroup=currentGroup;
-                    grp = UnitControlGroup(pplGroup,currentGroup);
-                    for (currentppl = 1; currentppl <= UnitGroupCount(UnitControlGroup(pplGroup,currentGroup), c_unitCountAll); currentppl += 1) {
-                        gv_controlGroups[pplGroup].group[currentGroup].players[currentppl]=UnitGetOwner(UnitGroupUnit(grp,currentppl));
-                    }
-                }
-            }
+            storeControlGroups();
         }
         else {
             TriggerEnable(gt_gameOverCheck, true);
