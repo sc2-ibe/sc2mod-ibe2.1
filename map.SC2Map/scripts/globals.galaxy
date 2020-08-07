@@ -433,3 +433,4 @@ bool[gv__MAX_PLAYERS + 1] gv_playerStartingFallingIntoLava;
 int[gv__MAX_PLAYERS + 1] gv_playerCurrentLavaPlatformIndex;
 gs_LavaPlatform[gv_MAX_LAVA_PLATFORM_INDEX + 1] gv_lavaPlatforms;
 int[gv__MAX_PLAYERS + 1][201] gv_teamSortedIndexes;
+bool firstStart = true;

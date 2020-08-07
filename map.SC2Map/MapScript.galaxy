@@ -49,12 +49,19 @@ void restoreControlGroups(){
     unit theUnit;
     maxGroups = 10;
     for (pplGroup = 1; pplGroup <= PlayerGroupCount(gv_currentGamePlayerGroup); pplGroup += 1) {
-        for (currentGroup = 0; currentGroup < maxGroups; currentGroup += 1) {
-            for (currentPpl = 1; currentPpl < maxGroups; currentPpl += 1) {
-                theUnit = gv_slideHeroes[gv_controlGroups[pplGroup].group[currentGroup].players[currentPpl]];
-                UnitControlGroupAddUnit(pplGroup,currentGroup,theUnit);
+        if(firstStart==true){
+            UnitControlGroupAddUnit(pplGroup, 1, gv_slideHeroes[pplGroup]);
+            UnitControlGroupAddUnit(pplGroup, 2, gv_slideHeroes[pplGroup]);
+            UnitControlGroupAddUnit(pplGroup, 3, gv_slideHeroes[pplGroup]);
+            firstStart = false;
+        }else{
+            for (currentGroup = 0; currentGroup < maxGroups; currentGroup += 1) {
+                for (currentPpl = 1; currentPpl < maxGroups; currentPpl += 1) {
+                    theUnit = gv_slideHeroes[gv_controlGroups[pplGroup].group[currentGroup].players[currentPpl]];
+                    UnitControlGroupAddUnit(pplGroup,currentGroup,theUnit);
+                }
             }
-        }
+        } 
     }
 }
 
@@ -8216,7 +8223,6 @@ bool gt_initSlideHeroes_Func(bool testConds, bool runActions) {
             UnitAbilityShow(UnitLastCreated(), "PowerBoost", true);
         }
         UnitAbilityShow(UnitLastCreated(), "ShadeUse", false);
-
        // UnitControlGroupAddUnits(lv_n, 1, UnitLastCreatedGroup());
        // UnitControlGroupAddUnits(lv_n, 2, UnitLastCreatedGroup());
        // UnitControlGroupAddUnits(lv_n, 3, UnitLastCreatedGroup());
