@@ -234,16 +234,7 @@ struct gs_TriangleStrip {
     region lv_requiredRegion;
 };
 
-struct gs_controlGroup {
-    int controlGroup;
-    int[10] players;
-};
 
-struct gs_controlGroups {
-    int  player;
-    gs_controlGroup[10] group;
-};
-gs_controlGroups[gv__MAX_PLAYERS + 1] gv_controlGroups;
 int gv_debugLevel;
 timer gv_entireGameTimer;
 timer gv_timer_gt;
@@ -433,4 +424,3 @@ bool[gv__MAX_PLAYERS + 1] gv_playerStartingFallingIntoLava;
 int[gv__MAX_PLAYERS + 1] gv_playerCurrentLavaPlatformIndex;
 gs_LavaPlatform[gv_MAX_LAVA_PLATFORM_INDEX + 1] gv_lavaPlatforms;
 int[gv__MAX_PLAYERS + 1][201] gv_teamSortedIndexes;
-bool firstStart = true;

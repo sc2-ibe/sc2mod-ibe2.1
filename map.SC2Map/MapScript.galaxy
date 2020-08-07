@@ -3,6 +3,7 @@ include "Lib197EC33E"
 include "TriggerLibs/SwarmCampaignLib"
 include "TriggerLibs/SwarmCampaignDataHelperLib"
 include "scripts/globals"
+include "scripts/common/controlGroup"
 include "TextureMap"
 
 static int mapTextXY(int x, int y) {
@@ -21,49 +22,7 @@ void DbgAtUnit(unit cUnit, string txt) {
     TextTagSetFontSize(TextTagLastCreated(), 24);
     TextTagAttachToUnit(TextTagLastCreated(), cUnit, 1.5);
 }
-void storeControlGroups(){
-    int pplGroup;
-    int currentGroup;
-    int maxGroups;
-    int currentppl;
-    unitgroup grp;
-    maxGroups = 10;
-    for (pplGroup = 1; pplGroup <= PlayerGroupCount(gv_currentGamePlayerGroup); pplGroup += 1) {
-        for (currentGroup = 0; currentGroup < maxGroups; currentGroup += 1) {
-            gv_controlGroups[pplGroup].player=pplGroup;
-            gv_controlGroups[pplGroup].group[currentGroup].controlGroup=currentGroup;
-            grp = UnitControlGroup(pplGroup,currentGroup);
-            for (currentppl = 1; currentppl <= UnitGroupCount(UnitControlGroup(pplGroup,currentGroup), c_unitCountAll); currentppl += 1) {
-                gv_controlGroups[pplGroup].group[currentGroup].players[currentppl]=UnitGetOwner(UnitGroupUnit(grp,currentppl));
-            }
-        }
-    }
-}
 
-void restoreControlGroups(){
-    int pplGroup;
-    int currentGroup;
-    int currentPpl;
-    int maxGroups;
-    unitgroup grp;
-    unit theUnit;
-    maxGroups = 10;
-    for (pplGroup = 1; pplGroup <= PlayerGroupCount(gv_currentGamePlayerGroup); pplGroup += 1) {
-        if(firstStart==true){
-            UnitControlGroupAddUnit(pplGroup, 1, gv_slideHeroes[pplGroup]);
-            UnitControlGroupAddUnit(pplGroup, 2, gv_slideHeroes[pplGroup]);
-            UnitControlGroupAddUnit(pplGroup, 3, gv_slideHeroes[pplGroup]);
-            firstStart = false;
-        }else{
-            for (currentGroup = 0; currentGroup < maxGroups; currentGroup += 1) {
-                for (currentPpl = 1; currentPpl < maxGroups; currentPpl += 1) {
-                    theUnit = gv_slideHeroes[gv_controlGroups[pplGroup].group[currentGroup].players[currentPpl]];
-                    UnitControlGroupAddUnit(pplGroup,currentGroup,theUnit);
-                }
-            }
-        } 
-    }
-}
 
 void DbgText(text msg) {
     TriggerDebugOutput(1, msg, false);
@@ -8223,9 +8182,6 @@ bool gt_initSlideHeroes_Func(bool testConds, bool runActions) {
             UnitAbilityShow(UnitLastCreated(), "PowerBoost", true);
         }
         UnitAbilityShow(UnitLastCreated(), "ShadeUse", false);
-       // UnitControlGroupAddUnits(lv_n, 1, UnitLastCreatedGroup());
-       // UnitControlGroupAddUnits(lv_n, 2, UnitLastCreatedGroup());
-       // UnitControlGroupAddUnits(lv_n, 3, UnitLastCreatedGroup());
         gv_slideHeroes[lv_n] = UnitLastCreated();
         UnitGroupAdd(gv_allSlideHeroes, gv_slideHeroes[lv_n]);
         UnitAbilityShow(gv_slideHeroes[lv_n], "Switch", false);
@@ -8234,9 +8190,8 @@ bool gt_initSlideHeroes_Func(bool testConds, bool runActions) {
         UnitSetState(UnitLastCreated(), c_unitStateSelectable, false);
         UnitSetState(UnitLastCreated(), c_unitStateRadarable, false);
         gv_slideFacings[lv_n] = UnitLastCreated();
-    }
-    restoreControlGroups();
-
+    }       
+    restoreControlGroups(gv_allSlideHeroes);
     if (gv_DEBUG_ON == true) {
         TriggerExecute(gt_debug, true, false);
     }
@@ -9240,7 +9195,6 @@ bool gt_restartGame_Func(bool testConds, bool runActions) {
         gv_reviveCircles[lv_n] = null;
     }
     gf_RemoveAllTempUnitsInEntireMap();
-    gv_allSlideHeroes = null;
     gv_numOfLevelsFinished = 0;
     IntLoopBegin(1, 8);
     for (; !(IntLoopDone()); IntLoopStep()) {
