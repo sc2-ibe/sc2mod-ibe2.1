@@ -883,7 +883,7 @@ void gf_initDialogUIElements() {
     DialogCreate(1000, 400, c_anchorTopRight, 0, 0, true);
     DialogSetImageVisible(DialogLastCreated(), false);
     libNtve_gf_CreateDialogItemLabel(DialogLastCreated(), 300, 70, c_anchorTopRight, 0, 0, StringExternal("Param/Value/17E01443"), ColorWithAlpha(0, 0, 0, 0), false, 2.0);
-    libNtve_gf_SetDialogItemStyle(DialogControlLastCreated(), "TimerText", PlayerGroupAll());
+    libNtve_gf_SetDialogItemStyle(DialogControlLastCreated(), "TimerTextCustom", PlayerGroupAll());
     gv_customUI.lv_gameTimer = DialogControlLastCreated();
     DialogCreate(138, 216, c_anchorBottomRight, 452, 11, true);
     gv_menuDialog = DialogLastCreated();

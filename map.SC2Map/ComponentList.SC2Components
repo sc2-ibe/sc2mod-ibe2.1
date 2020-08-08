@@ -10,4 +10,5 @@
     <DataComponent Type="text" Locale="koKR">GameText</DataComponent>
     <DataComponent Type="attr">Attributes</DataComponent>
     <DataComponent Type="regi">Regions</DataComponent>
+    <DataComponent Type="font">UI/FontStyles.SC2Style</DataComponent>
 </Components>
