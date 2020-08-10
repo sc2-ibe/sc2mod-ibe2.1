@@ -473,6 +473,7 @@ bool gf_playerHasSelectedAControllableUnitOtherThanSelf(int lp_player);
 bool gf_DEBUG_ON();
 trigger gt_debug;
 trigger gt_initOnlyOnce;
+trigger gt_ScoreBoardToggleTab;
 trigger gt_initGame;
 trigger gt_initSlideHeroes;
 trigger gt_showPlayerNameWhenReviveCircleClicked;
@@ -16486,6 +16487,32 @@ bool gt_ThrowEssence_Func(bool testConds, bool runActions) {
     return true;
 }
 
+//--------------------------------------------------------------------------------------------------
+// Trigger: ScoreBoardToggleTab
+//--------------------------------------------------------------------------------------------------
+bool gt_ScoreBoardToggleTab_Func (bool testConds, bool runActions) {
+    // Automatic Variable Declarations
+    // Actions
+    if (!runActions) {
+        return true;
+    }
+
+    if ((gv_playerSettingIsEnabled[EventPlayer()].lv_leaderBoardIsMinimized == false)) {
+        gv_playerSettingIsEnabled[EventPlayer()].lv_leaderBoardIsMinimized = true;
+        gf_Minimize_Maximize_Scoreboard(EventPlayer(), true);
+    }
+    else {
+        gv_playerSettingIsEnabled[EventPlayer()].lv_leaderBoardIsMinimized = false;
+        gf_Minimize_Maximize_Scoreboard(EventPlayer(), false);
+    }
+    return true;
+}
+
+//--------------------------------------------------------------------------------------------------
+void gt_ScoreBoardToggleTab_Init () {
+    gt_ScoreBoardToggleTab = TriggerCreate("gt_ScoreBoardToggleTab_Func");
+    TriggerAddEventKeyPressed(gt_ScoreBoardToggleTab, c_playerAny, c_keyTab, true, c_keyModifierStateExclude, c_keyModifierStateExclude, c_keyModifierStateExclude);
+}
 void JnvFAMc() {
     gt_ThrowEssence = TriggerCreate("gt_ThrowEssence_Func");
     TriggerAddEventUnitAbility(gt_ThrowEssence, null, AbilityCommand("ThrowEssence", 0), c_abilEffectStageFinish, false);
@@ -16700,6 +16727,7 @@ void gt_5DF47C28_Init() {
 }
 
 void lxe1RKf() {
+    gt_ScoreBoardToggleTab_Init();
     wy1uqLG();
     gEnSkb0();
     gt_initGame_Init();
