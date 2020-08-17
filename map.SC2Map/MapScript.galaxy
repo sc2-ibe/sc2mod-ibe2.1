@@ -10368,7 +10368,7 @@ bool gt_lvl0ExtraPeriodic_Func(bool testConds, bool runActions) {
         autoD2E9585A_p = 1;
         for (; autoD2E9585A_p <= PlayerGroupCount(autoD2E9585A_g); autoD2E9585A_p += BoolToInt(lv_p == PlayerGroupPlayer(autoD2E9585A_g, autoD2E9585A_p))) {
             lv_p = PlayerGroupPlayer(autoD2E9585A_g, autoD2E9585A_p);
-            gv_groundHeight[lv_p] = WorldHeight(c_heightMapGround, UnitGetPosition(gv_slideHeroes[lv_p]));
+            //gv_groundHeight[lv_p] = WorldHeight(c_heightMapGround, UnitGetPosition(gv_slideHeroes[lv_p]));
         }
         // if (gf_difficultyIsExtreme()) {
         //     lv_gap = 28.0;
@@ -10434,7 +10434,7 @@ bool gt_lvl0ExtraPeriodicFINAL_Func(bool testConds, bool runActions) {
     autoBAA10CE1_p = 1;
     for (; autoBAA10CE1_p <= PlayerGroupCount(autoBAA10CE1_g); autoBAA10CE1_p += BoolToInt(lv_p == PlayerGroupPlayer(autoBAA10CE1_g, autoBAA10CE1_p))) {
         lv_p = PlayerGroupPlayer(autoBAA10CE1_g, autoBAA10CE1_p);
-        gv_groundHeight[lv_p] = WorldHeight(c_heightMapGround, UnitGetPosition(gv_slideHeroes[lv_p]));
+        //gv_groundHeight[lv_p] = WorldHeight(c_heightMapGround, UnitGetPosition(gv_slideHeroes[lv_p]));
         if (WorldHeight(c_heightMapGround, UnitGetPosition(gv_slideHeroes[lv_p])) <= 7.05) {
             if (gv_playerStartingFallingIntoLava[lv_p] == false) {
                 UnitSetCustomValue(gv_slideHeroes[lv_p], 11, 0.1875);
